@@ -21,6 +21,9 @@ The [agent-focused answer index](answers/README.md) links all topics, the [decis
 |---|---|---|---|---|
 | `ep-masterclass` | [Episodic Pivots Masterclass: Complete EP Trading System for NSE/BSE](https://www.youtube.com/watch?v=okLjHxgiDqE) — TradeTM, 2025-11-28. Chirag Kedia (theory), Anurag Krishnan (live sims) | 3:31:07 | 362 | [notes.md](videos/ep-masterclass/notes.md) |
 | `ep-unfiltered-deep-dive` | [Episodic Pivot Trading: The Unfiltered Deep Dive Indian Traders Need](https://www.youtube.com/watch?v=_ru5Z-DJkCA) — TradeTM, 2026-05-15. Round-table: Chirag Kedia, Anurag Krishnan; host Aishwarya | 2:18:11 | 213 | [notes.md](videos/ep-unfiltered-deep-dive/notes.md) |
+| `nitin-ranjan-swing-trading` | [Swing Trading Masterclass](https://youtu.be/_G508yzwhWg) — Nitin Ranjan with Ankur Patel on market timing, setups, sizing and trade management | 3:05:47 | 54 | [notes.md](videos/nitin-ranjan-swing-trading/notes.md) |
+| `manas-arora-trading-execution` | [Why Execution Beats Analysis in Trading](https://www.youtube.com/watch?v=ZxeaNvB6JNQ) — Ankur Patel interviews Manas Arora about continuation and reversal swing trades | 1:21:39 | 38 | [notes.md](videos/manas-arora-trading-execution/notes.md) |
+| `kiran-bhosale-techno-funda-trading` | [Kiran Bhosale’s Techno Funda Trading Masterclass](https://youtu.be/QXve5QBA5jY) — Ankur Patel interviews Kiran Bhosale about screening, forward P/E and trading earnings and sector catalysts | 2:48:03 | 71 | [notes.md](videos/kiran-bhosale-techno-funda-trading/notes.md) |
 
 ### TradeTM study notes
 
