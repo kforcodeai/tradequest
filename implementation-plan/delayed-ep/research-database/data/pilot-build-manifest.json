@@ -1,0 +1,92 @@
+{
+  "release_id": "pilot-5347e7dc0a9eae1dca21",
+  "database": "data/delayed_ep.sqlite",
+  "database_sha256": "673ed784f132e05338245b7df3d1c1323ef6772fa5bc2e669a5eafd1042bfacf",
+  "selected_counts": {
+    "WINNER": 2,
+    "LOSER": 2,
+    "NON_TRIGGER": 2,
+    "BLOCKED": 2,
+    "DATA_MISSING": 2
+  },
+  "case_documents": [
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-V04_PILOT_POST_EARNINGS_CONTINUATION-run-TRENT-2023-08-09",
+      "markdown": "cases/01-winner-trent-2023-08-09.md",
+      "markdown_sha256": "d5155b37e4988039219de752453e0c99a574ea5d924dab0c2c6b944be51c35ab",
+      "chart": "cases/01-winner-trent-2023-08-09.png",
+      "chart_sha256": "6d38e22fde94a2d43eff44babddbbec22b218a3507adf1d2b8b206add4b8e848"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-V04_PILOT_POST_EARNINGS_CONTINUATION-run-COCHINSHIP-2024-05-24",
+      "markdown": "cases/02-winner-cochinship-2024-05-24.md",
+      "markdown_sha256": "2ca789fa2a7aedb1461fb67d4907511d76b78a583e0a76bae9bd6574457aea68",
+      "chart": "cases/02-winner-cochinship-2024-05-24.png",
+      "chart_sha256": "e4258cbe8066bb16f876869c340f4eb575fb5821f9df42ea73644f55c357699c"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-V04_PILOT_POST_EARNINGS_CONTINUATION-run-PERSISTENT-2023-01-18",
+      "markdown": "cases/03-loser-persistent-2023-01-18.md",
+      "markdown_sha256": "f1da1a82adf433ed489f0e7b1b9cf2f277804eaaadaff43ffebe4dc41f74a2a5",
+      "chart": "cases/03-loser-persistent-2023-01-18.png",
+      "chart_sha256": "c01a34e6a70629c5ed8be5f2d74ceac4866f82c2a50af8b91a1bdcf544473a07"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-V04_PILOT_POST_EARNINGS_CONTINUATION-run-TCS-2023-07-12",
+      "markdown": "cases/04-loser-tcs-2023-07-12.md",
+      "markdown_sha256": "d9f435ec5f2e1adad028547b1f5897c6091f14bf3e0a63c98c420a4914695230",
+      "chart": "cases/04-loser-tcs-2023-07-12.png",
+      "chart_sha256": "463d015cd6ee2f89d27dda8d2c374a16af74aba12183b3d2782cd6ee8e33b1d5"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-V04_PILOT_POST_EARNINGS_CONTINUATION-run-ZOMATO-2024-08-01",
+      "markdown": "cases/05-non-trigger-zomato-2024-08-01.md",
+      "markdown_sha256": "526a714d6161807318a4d78e001d0ee0329bdb791acbe954f81693217d880bb8",
+      "chart": "cases/05-non-trigger-zomato-2024-08-01.png",
+      "chart_sha256": "fee8892ba91948a550f49a723a5d6130c5e8e084793a6b8dd0cabec883ea7fcc"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-V04_PILOT_POST_EARNINGS_CONTINUATION-run-TCS-2025-01-09",
+      "markdown": "cases/06-non-trigger-tcs-2025-01-09.md",
+      "markdown_sha256": "db3d2133d3a8cc1bb606599d409af1738b2bd43169f61910278dc12361d4c993",
+      "chart": "cases/06-non-trigger-tcs-2025-01-09.png",
+      "chart_sha256": "2ab92b5b0212bcc0a343ea71e63408b137cbcaabbf8cb32314684f3f7907e993"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-V04_PILOT_POST_EARNINGS_CONTINUATION-run-KPITTECH-2024-01-30",
+      "markdown": "cases/07-blocked-kpittech-2024-01-30.md",
+      "markdown_sha256": "02d3bf842aa604b35379ba0d553addf92159421e2ab18c2070fd6c509c9698df",
+      "chart": "cases/07-blocked-kpittech-2024-01-30.png",
+      "chart_sha256": "1e225c41d64563e1ce095111cb5bf9535839e246a07cc33c09b5a79009793682"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-V04_PILOT_POST_EARNINGS_CONTINUATION-run-PERSISTENT-2024-10-22",
+      "markdown": "cases/08-blocked-persistent-2024-10-22.md",
+      "markdown_sha256": "a67d72f396643cb641a2ab9d7ae9f7df08e7e752faf7b2542b57192861edcbdc",
+      "chart": "cases/08-blocked-persistent-2024-10-22.png",
+      "chart_sha256": "69a09abd113b687956083cf0a2008b5f6ba0ec99f414aab0822f27bc0f90debf"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-DATA_QUALIFICATION-run-PERSISTENT-2023-10-18",
+      "markdown": "cases/09-data-missing-persistent-2023-10-18.md",
+      "markdown_sha256": "d3de48f83b2ff32d0d8fec30d4dace082c261c57a36a9ebc3a4561a5a6139c52",
+      "chart": "cases/09-data-missing-persistent-2023-10-18.png",
+      "chart_sha256": "c241c48ccadbd2243db9b1b7e393024bb070b6650d036afec7d8c9c5fdf59e6b"
+    },
+    {
+      "case_id": "pilot-5347e7dc0a9eae1dca21-DATA_QUALIFICATION-run-TCS-2025-04-10",
+      "markdown": "cases/10-data-missing-tcs-2025-04-10.md",
+      "markdown_sha256": "fd5ef5ac6f53e42c0aea4d91cbe2123ef90d1cdcfa996283d846fa4d618b7d85",
+      "chart": "cases/10-data-missing-tcs-2025-04-10.png",
+      "chart_sha256": "2a5ca40c3669b090b95d01e283abae1a04b0d50bb6990540de31069bfc622369"
+    }
+  ],
+  "daily_counts": {
+    "NO_SETUP": 22,
+    "WINNER": 2,
+    "LOSER": 14,
+    "BLOCKED": 2,
+    "NON_TRIGGER": 4
+  },
+  "bars": 3842
+}

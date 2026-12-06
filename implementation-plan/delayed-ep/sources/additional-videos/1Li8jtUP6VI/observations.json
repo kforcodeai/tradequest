@@ -1,0 +1,1216 @@
+{
+  "as_of": "2026-11-15",
+  "source_id": "TM08",
+  "observations": [
+    {
+      "id": "OE-O01",
+      "source_id": "TM08",
+      "topic": "SELECTED_PANEL_AND_CAUSAL_RANKING",
+      "evidence_start_seconds": 117,
+      "evidence_end_seconds": 262,
+      "first_caption_index": 24,
+      "last_caption_index": 49,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o01",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q04",
+        "DEP-Q05",
+        "DEP-Q06",
+        "DEP-Q08",
+        "DEP-Q09",
+        "DEP-Q23",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP02",
+        "DP03",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE01",
+        "OE04",
+        "OE11",
+        "OE12"
+      ],
+      "research_dimension_ids": [
+        "RD01",
+        "RD08",
+        "RD34",
+        "RD43",
+        "RD44"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O02",
+      "source_id": "TM08",
+      "topic": "FINITE_ATTENTION_AND_ORDER_SEQUENCING",
+      "evidence_start_seconds": 262,
+      "evidence_end_seconds": 389,
+      "first_caption_index": 49,
+      "last_caption_index": 76,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o02",
+      "affected_questions": [
+        "DEP-Q11",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q28",
+        "DEP-Q39",
+        "DEP-Q45",
+        "DEP-Q48",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP09",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "OE01"
+      ],
+      "research_dimension_ids": [
+        "RD24",
+        "RD34",
+        "RD48"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O03",
+      "source_id": "TM08",
+      "topic": "FUNDAMENTAL_CONVICTION_AND_CHART_PREFERENCE",
+      "evidence_start_seconds": 389,
+      "evidence_end_seconds": 578,
+      "first_caption_index": 76,
+      "last_caption_index": 118,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o03",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q46",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q54",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE04",
+        "OE12"
+      ],
+      "research_dimension_ids": [
+        "RD03",
+        "RD05",
+        "RD07",
+        "RD34",
+        "RD43",
+        "RD46"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O04",
+      "source_id": "TM08",
+      "topic": "MOMENTUM_STRENGTH_VERSUS_ENTRY_LOCATION",
+      "evidence_start_seconds": 578,
+      "evidence_end_seconds": 639,
+      "first_caption_index": 118,
+      "last_caption_index": 131,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o04",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q22",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q26"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "OE01",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD18",
+        "RD19",
+        "RD20",
+        "RD21",
+        "RD25"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O05",
+      "source_id": "TM08",
+      "topic": "ANCHOR_NEAR_ORIGIN_AND_STRUCTURAL_INVALIDATION",
+      "evidence_start_seconds": 639,
+      "evidence_end_seconds": 763,
+      "first_caption_index": 131,
+      "last_caption_index": 156,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o05",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q29"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "OE02",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD13",
+        "RD18",
+        "RD19",
+        "RD20",
+        "RD25"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O06",
+      "source_id": "TM08",
+      "topic": "PARTIAL_BAR_ANTICIPATION_AND_CONFIRMATION",
+      "evidence_start_seconds": 763,
+      "evidence_end_seconds": 886,
+      "first_caption_index": 156,
+      "last_caption_index": 182,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o06",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q24",
+        "DEP-Q42",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP04",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE02",
+        "OE11"
+      ],
+      "research_dimension_ids": [
+        "RD18",
+        "RD19",
+        "RD20",
+        "RD24"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O07",
+      "source_id": "TM08",
+      "topic": "DISCRETION_AND_CONVICTION_WITHOUT_OVERRIDE",
+      "evidence_start_seconds": 886,
+      "evidence_end_seconds": 1000,
+      "first_caption_index": 182,
+      "last_caption_index": 211,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o07",
+      "affected_questions": [
+        "DEP-Q15",
+        "DEP-Q17",
+        "DEP-Q22",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q28",
+        "DEP-Q42",
+        "DEP-Q46",
+        "DEP-Q49",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "OE04",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD20",
+        "RD25",
+        "RD26",
+        "RD43",
+        "RD46"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O08",
+      "source_id": "TM08",
+      "topic": "HISTORICAL_BAND_AND_REMAINING_HEADROOM",
+      "evidence_start_seconds": 1000,
+      "evidence_end_seconds": 1140,
+      "first_caption_index": 211,
+      "last_caption_index": 238,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o08",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q09",
+        "DEP-Q10",
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q24",
+        "DEP-Q27",
+        "DEP-Q29",
+        "DEP-Q51",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP05",
+        "DP10",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE03",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD21",
+        "RD22",
+        "RD23"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O09",
+      "source_id": "TM08",
+      "topic": "PRE_EVENT_TREND_OVERHEAD_SUPPLY_AND_HOLDING_FIT",
+      "evidence_start_seconds": 1140,
+      "evidence_end_seconds": 1260,
+      "first_caption_index": 238,
+      "last_caption_index": 261,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o09",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q09",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q23",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE04",
+        "OE06"
+      ],
+      "research_dimension_ids": [
+        "RD07",
+        "RD11",
+        "RD17",
+        "RD32"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O10",
+      "source_id": "TM08",
+      "topic": "UNRESOLVED_HISTORICAL_EXCEPTION_AND_MARKET_NARRATIVE",
+      "evidence_start_seconds": 1260,
+      "evidence_end_seconds": 1385,
+      "first_caption_index": 261,
+      "last_caption_index": 287,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o10",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q06",
+        "DEP-Q07",
+        "DEP-Q10",
+        "DEP-Q47",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP02",
+        "DP03",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE04",
+        "OE11",
+        "OE12"
+      ],
+      "research_dimension_ids": [
+        "RD01",
+        "RD06",
+        "RD37",
+        "RD44",
+        "RD45"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O11",
+      "source_id": "TM08",
+      "topic": "RETROSPECTIVE_REFERENCE_VERSUS_ARMED_INTENT",
+      "evidence_start_seconds": 1385,
+      "evidence_end_seconds": 1464,
+      "first_caption_index": 287,
+      "last_caption_index": 303,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o11",
+      "affected_questions": [
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q20",
+        "DEP-Q42",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP04",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE02",
+        "OE08"
+      ],
+      "research_dimension_ids": [
+        "RD19",
+        "RD20",
+        "RD21",
+        "RD24"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O12",
+      "source_id": "TM08",
+      "topic": "PAUSE_RECLAIM_AND_WEAK_RESPONSE",
+      "evidence_start_seconds": 1464,
+      "evidence_end_seconds": 1572,
+      "first_caption_index": 303,
+      "last_caption_index": 323,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o12",
+      "affected_questions": [
+        "DEP-Q12",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q20",
+        "DEP-Q21",
+        "DEP-Q31",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE02",
+        "OE04",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD10",
+        "RD13",
+        "RD18",
+        "RD19",
+        "RD27"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O13",
+      "source_id": "TM08",
+      "topic": "SHORT_DECISION_BUDGET_AND_PRIORITY",
+      "evidence_start_seconds": 1572,
+      "evidence_end_seconds": 1699,
+      "first_caption_index": 323,
+      "last_caption_index": 346,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o13",
+      "affected_questions": [
+        "DEP-Q11",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q28",
+        "DEP-Q39",
+        "DEP-Q45",
+        "DEP-Q48",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP09",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "OE01",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD22",
+        "RD24",
+        "RD26",
+        "RD34",
+        "RD48"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O14",
+      "source_id": "TM08",
+      "topic": "MOMENTUM_AND_LOCATION_PACKAGE_COMPARISON",
+      "evidence_start_seconds": 1699,
+      "evidence_end_seconds": 1850,
+      "first_caption_index": 346,
+      "last_caption_index": 374,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o14",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q22",
+        "DEP-Q23",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q28",
+        "DEP-Q36",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE01",
+        "OE02",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD18",
+        "RD19",
+        "RD20",
+        "RD21",
+        "RD25",
+        "RD26"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O15",
+      "source_id": "TM08",
+      "topic": "STRUCTURAL_STOP_VERSUS_PERSONAL_PERCENT_SHORTCUT",
+      "evidence_start_seconds": 1850,
+      "evidence_end_seconds": 1950,
+      "first_caption_index": 374,
+      "last_caption_index": 394,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o15",
+      "affected_questions": [
+        "DEP-Q17",
+        "DEP-Q22",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q43",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP08",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE02",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD19",
+        "RD24",
+        "RD25",
+        "RD26"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O16",
+      "source_id": "TM08",
+      "topic": "PYRAMID_PROPOSAL_WITHOUT_NEW_STRUCTURE",
+      "evidence_start_seconds": 1950,
+      "evidence_end_seconds": 2070,
+      "first_caption_index": 394,
+      "last_caption_index": 418,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o16",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q24",
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q35",
+        "DEP-Q41",
+        "DEP-Q42",
+        "DEP-Q43",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "OE05",
+        "OE07"
+      ],
+      "research_dimension_ids": [
+        "RD25",
+        "RD26",
+        "RD30",
+        "RD35"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O17",
+      "source_id": "TM08",
+      "topic": "PROSPECTIVE_TRAIL_AND_RIGHT_TAIL_TRADEOFF",
+      "evidence_start_seconds": 2070,
+      "evidence_end_seconds": 2200,
+      "first_caption_index": 418,
+      "last_caption_index": 444,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o17",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q33",
+        "DEP-Q35",
+        "DEP-Q42",
+        "DEP-Q43",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP08",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE05",
+        "OE06",
+        "OE07",
+        "OE11"
+      ],
+      "research_dimension_ids": [
+        "RD25",
+        "RD27",
+        "RD28",
+        "RD29",
+        "RD30"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O18",
+      "source_id": "TM08",
+      "topic": "ANTICIPATION_CONFIRMATION_AND_SUBJECTIVE_AGREEMENT",
+      "evidence_start_seconds": 2200,
+      "evidence_end_seconds": 2390,
+      "first_caption_index": 444,
+      "last_caption_index": 483,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o18",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE02",
+        "OE04",
+        "OE05"
+      ],
+      "research_dimension_ids": [
+        "RD18",
+        "RD19",
+        "RD20",
+        "RD24",
+        "RD43"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O19",
+      "source_id": "TM08",
+      "topic": "HINDI_NEGATION_AND_RECORDED_ENTRY_SELF_CRITIQUE",
+      "evidence_start_seconds": 2440,
+      "evidence_end_seconds": 2545,
+      "first_caption_index": 491,
+      "last_caption_index": 509,
+      "caption_file": "captions.hi.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o19",
+      "affected_questions": [
+        "DEP-Q12",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q24",
+        "DEP-Q31",
+        "DEP-Q34",
+        "DEP-Q46",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE04",
+        "OE09",
+        "OE11"
+      ],
+      "research_dimension_ids": [
+        "RD10",
+        "RD19",
+        "RD27",
+        "RD31",
+        "RD43",
+        "RD46"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O20",
+      "source_id": "TM08",
+      "topic": "LARGE_RED_BAR_IS_NOT_AUTOMATIC_SAFETY",
+      "evidence_start_seconds": 2640,
+      "evidence_end_seconds": 2760,
+      "first_caption_index": 528,
+      "last_caption_index": 551,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o20",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q31",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE02",
+        "OE05",
+        "OE09"
+      ],
+      "research_dimension_ids": [
+        "RD13",
+        "RD18",
+        "RD19",
+        "RD25",
+        "RD26",
+        "RD27"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O21",
+      "source_id": "TM08",
+      "topic": "STOP_OUT_AND_SECOND_ATTEMPT",
+      "evidence_start_seconds": 2770,
+      "evidence_end_seconds": 2890,
+      "first_caption_index": 552,
+      "last_caption_index": 574,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o21",
+      "affected_questions": [
+        "DEP-Q12",
+        "DEP-Q17",
+        "DEP-Q20",
+        "DEP-Q24",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q33",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q41",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE06",
+        "OE08",
+        "OE09"
+      ],
+      "research_dimension_ids": [
+        "RD27",
+        "RD28",
+        "RD30",
+        "RD31",
+        "RD34"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O22",
+      "source_id": "TM08",
+      "topic": "NON_TRIGGERED_INTENT_AND_RENEWED_PRIORITY",
+      "evidence_start_seconds": 2890,
+      "evidence_end_seconds": 3030,
+      "first_caption_index": 574,
+      "last_caption_index": 602,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o22",
+      "affected_questions": [
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q20",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q34",
+        "DEP-Q38",
+        "DEP-Q41",
+        "DEP-Q47",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE01",
+        "OE08",
+        "OE09"
+      ],
+      "research_dimension_ids": [
+        "RD19",
+        "RD21",
+        "RD24",
+        "RD31",
+        "RD34",
+        "RD44"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O23",
+      "source_id": "TM08",
+      "topic": "LARGE_CAP_AND_OPEN_INTEREST_NARRATIVE",
+      "evidence_start_seconds": 3030,
+      "evidence_end_seconds": 3150,
+      "first_caption_index": 602,
+      "last_caption_index": 625,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o23",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q07",
+        "DEP-Q09",
+        "DEP-Q14",
+        "DEP-Q23",
+        "DEP-Q36",
+        "DEP-Q46",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q54",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP02",
+        "DP03",
+        "DP05",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "OE04",
+        "OE11",
+        "OE12"
+      ],
+      "research_dimension_ids": [
+        "RD01",
+        "RD03",
+        "RD06",
+        "RD11",
+        "RD24",
+        "RD44",
+        "RD46"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "OE-O24",
+      "source_id": "TM08",
+      "topic": "EARLY_CUTOFF_EXCEPTIONS_AND_MISSED_ENTRIES",
+      "evidence_start_seconds": 3150,
+      "evidence_end_seconds": 3290,
+      "first_caption_index": 625,
+      "last_caption_index": 653,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "notes": "../../../19-tradetm-opening-ep-execution.md#oe-o24",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q08",
+        "DEP-Q11",
+        "DEP-Q12",
+        "DEP-Q17",
+        "DEP-Q20",
+        "DEP-Q23",
+        "DEP-Q31",
+        "DEP-Q32",
+        "DEP-Q34",
+        "DEP-Q36",
+        "DEP-Q45",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP03",
+        "DP04",
+        "DP07",
+        "DP09",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "OE08",
+        "OE09",
+        "OE10",
+        "OE11"
+      ],
+      "research_dimension_ids": [
+        "RD12",
+        "RD19",
+        "RD24",
+        "RD27",
+        "RD31",
+        "RD32",
+        "RD42"
+      ],
+      "chart_prices_and_fills_verified": false
+    }
+  ],
+  "research_hypotheses": [
+    {
+      "id": "OE-H01",
+      "source_id": "TM08",
+      "topic": "FINITE_ATTENTION_AND_PRIORITY",
+      "hypothesis": "A finite causal priority queue can improve feasible net opportunity capture versus assuming unlimited simultaneous actions.",
+      "research_dimension_ids": [
+        "RD24",
+        "RD34",
+        "RD48"
+      ],
+      "observation_ids": [
+        "OE-O01",
+        "OE-O02",
+        "OE-O03",
+        "OE-O04",
+        "OE-O13",
+        "OE-O14",
+        "OE-O22"
+      ],
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "data_gate": "Synchronized full candidate cohort and qualified latency/attention assumptions",
+      "not_preregistered_for_execution": true,
+      "baseline_change_authorized_by_source_alone": false
+    },
+    {
+      "id": "OE-H02",
+      "source_id": "TM08",
+      "topic": "ANCHOR_VERSUS_FARTHER_CONFIRMATION",
+      "hypothesis": "Causal near-origin structures may improve location enough to compensate for false starts versus farther confirmation.",
+      "research_dimension_ids": [
+        "RD18",
+        "RD19",
+        "RD20",
+        "RD21",
+        "RD25"
+      ],
+      "observation_ids": [
+        "OE-O05",
+        "OE-O06",
+        "OE-O11",
+        "OE-O12",
+        "OE-O14",
+        "OE-O15",
+        "OE-O18",
+        "OE-O20"
+      ],
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "data_gate": "Complete entry/stop grammar, authentic session mapping and sufficient intraday path evidence",
+      "not_preregistered_for_execution": true,
+      "baseline_change_authorized_by_source_alone": false
+    },
+    {
+      "id": "OE-H03",
+      "source_id": "TM08",
+      "topic": "TREND_HOLDING_FIT",
+      "hypothesis": "A lagged trend/overhead-supply and holding-fit policy may improve outcomes versus unrestricted holding without losing excessive opportunity coverage.",
+      "research_dimension_ids": [
+        "RD07",
+        "RD17",
+        "RD32"
+      ],
+      "observation_ids": [
+        "OE-O03",
+        "OE-O09",
+        "OE-O10",
+        "OE-O19",
+        "OE-O20",
+        "OE-O23"
+      ],
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "data_gate": "Historical pre-decision trend/fundamental evidence, explicit stage rubric and broader outcomes",
+      "not_preregistered_for_execution": true,
+      "baseline_change_authorized_by_source_alone": false
+    },
+    {
+      "id": "OE-H04",
+      "source_id": "TM08",
+      "topic": "HEADROOM_POLICY",
+      "hypothesis": "Dated entry-relative headroom may be a more informative feasibility condition than an unconditional band-class exclusion.",
+      "research_dimension_ids": [
+        "RD21",
+        "RD22",
+        "RD23"
+      ],
+      "observation_ids": [
+        "OE-O08"
+      ],
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "data_gate": "Historical band or operating-range state, cost/queue uncertainty and no hindsight instrument assumptions",
+      "not_preregistered_for_execution": true,
+      "baseline_change_authorized_by_source_alone": false
+    },
+    {
+      "id": "OE-H05",
+      "source_id": "TM08",
+      "topic": "STRUCTURAL_MANAGEMENT",
+      "hypothesis": "A frozen structure-based trail/add package may retain right-tail gains better than an R-only package at acceptable loss/cost levels.",
+      "research_dimension_ids": [
+        "RD28",
+        "RD30"
+      ],
+      "observation_ids": [
+        "OE-O15",
+        "OE-O16",
+        "OE-O17",
+        "OE-O21"
+      ],
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "data_gate": "Causal management state machine, fresh add qualification, aggregate risk and comparable funded replay where claimed",
+      "not_preregistered_for_execution": true,
+      "baseline_change_authorized_by_source_alone": false
+    },
+    {
+      "id": "OE-H06",
+      "source_id": "TM08",
+      "topic": "LATE_ENTRY_ELIGIBILITY",
+      "hypothesis": "A preregistered time/expiry gate may improve net outcomes enough to compensate for missed late winners.",
+      "research_dimension_ids": [
+        "RD19",
+        "RD24",
+        "RD31"
+      ],
+      "observation_ids": [
+        "OE-O18",
+        "OE-O21",
+        "OE-O22",
+        "OE-O24"
+      ],
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "data_gate": "Full eligible session population, causal clock and new-event/second-attempt conditions",
+      "not_preregistered_for_execution": true,
+      "baseline_change_authorized_by_source_alone": false
+    }
+  ],
+  "review_scope": {
+    "full_available_english_read": true,
+    "hindi_selected_critical_passages_checked": true,
+    "audio_or_charts_reviewed": false,
+    "case_event_dates_authenticated": false,
+    "historical_fills_or_bands_verified": false,
+    "existing_rules_changed": false
+  }
+}

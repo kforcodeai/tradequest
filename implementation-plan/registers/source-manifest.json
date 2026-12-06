@@ -1,0 +1,961 @@
+{
+  "as_of": "2026-11-08",
+  "git_commit": null,
+  "git_status": "not_a_git_repository_at_review",
+  "sources": [
+    {
+      "path": "README.md",
+      "sha256": "aae32dea511ea93a73e1c54e4adc216a02b9276dce8f17328970bbdd58a7851b",
+      "bytes": 5006,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "question-bank.md",
+      "sha256": "bcbde20e9d9cf01140af3e473c0c5a426e4886c357d0e82929c37bfdb3a95fcb",
+      "bytes": 141521,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "workflow/README.md",
+      "sha256": "ea79f9edbead7ec162a6a7fcdaad9fa6842f9d869fb984109639bd6b02bdbe22",
+      "bytes": 3999,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/assemble.py",
+      "sha256": "891ecc1ff538e5088f33d798033c83bbfc3d6184c54bd169c1590cef17b35c40",
+      "bytes": 13887,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "workflow/build/brief.md",
+      "sha256": "c18b14f622a8bd659cc9a3a090c9d8e459e9670ec7dd155034a07472f45a14e2",
+      "bytes": 10271,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "workflow/build/check_quotes.py",
+      "sha256": "c13187e89db175471c31b8ec3cd7b792be0103874867e760acd7ae31c36c0d90",
+      "bytes": 4329,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "workflow/build/head.md",
+      "sha256": "e01cb0569b00ccab609a84eb7d6978b60f77fe5a7220b7f52d27ed29c9244a63",
+      "bytes": 8885,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-00.md",
+      "sha256": "f78a72c7d943fe1aff71955b6a3e857c78e7610792bb9dba931058675b77b45c",
+      "bytes": 16104,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-01.md",
+      "sha256": "537116699fa3b5be179a48801c47049bc39a053f7c34562315123b4b6257a5b4",
+      "bytes": 14991,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-02.md",
+      "sha256": "ef8671e84ae1352b406a628cadda8d5c3dfd3fe59d428b75e73117928ae6d673",
+      "bytes": 17390,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-03.md",
+      "sha256": "7c64e5096443fd7ff6ba0931f6818d837de0f4a5e8f10e1275b2ce938e27c07c",
+      "bytes": 15416,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-04.md",
+      "sha256": "f8085b4a162b7d8d7cbe05d9c948fa07e2ade247c45fc267547039db90927531",
+      "bytes": 17376,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-05.md",
+      "sha256": "816319d4fa503af4461862a16603549f33d3ca4da302c4c3ce60d912f72cceba",
+      "bytes": 28826,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-06.md",
+      "sha256": "e9c0734a279c50f749e515bb84826cd897ab94b854409738fdde6618cd0c4fc3",
+      "bytes": 26309,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-07.md",
+      "sha256": "504f36df012b97f1148e17c5c46d0e0c852c230f4d8f2c77f4dc0c6d9fb73843",
+      "bytes": 17657,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-08.md",
+      "sha256": "0e34fba8e9d0f4d4658657fcbdaab3ceb26361ae1d73219276eddca108c61c17",
+      "bytes": 20281,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-09.md",
+      "sha256": "6b709d0a88240dbc5fc2baed2ead3993c8b40343dccc72ea1c245069cef5cd06",
+      "bytes": 22169,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-10.md",
+      "sha256": "7e09f293bcc6c0c8c3ebf1c1c9d053e11fc44c98ddb26f2358158a95241674a1",
+      "bytes": 20324,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-11.md",
+      "sha256": "7566a76919970590bd00441938ab703facd656da640de17687b248668eb476b7",
+      "bytes": 22982,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-12.md",
+      "sha256": "d779bba0a270d00ba8a49ec9c70d3e0b9be124c78fd8b4b3341485a4c94a57e7",
+      "bytes": 22710,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-13.md",
+      "sha256": "2f67618bb69df1e9d5f3fd2bac5072e30c417a604f195ee3b21e99ee91c88c55",
+      "bytes": 25510,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/stages/stage-14.md",
+      "sha256": "0d8bec7f3756772c69f5fa20730eda6dee95e296473211cc853604fcf2e30f6b",
+      "bytes": 22302,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/build/test_workflow.py",
+      "sha256": "8fa3d50b9fdb588a9bef1b625679bfa81ee1344027dd3c63e9091f77166e3aa3",
+      "bytes": 7546,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "workflow/ep-workflow.md",
+      "sha256": "c09ff93babeaefd6907b12256fc870bef4a05fe0c84a5115a61e743946a864f6",
+      "bytes": 325444,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "workflow/operating-guide.md",
+      "sha256": "ac32fe98b96c957d71886a5b82d46d44dd85a0ca2df275d892c268fa9fc11a40",
+      "bytes": 13402,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/review.md",
+      "sha256": "390037fce71b39d51153de84b76b133fa96e9ea824911457bba3dde3dd4df06d",
+      "bytes": 8401,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "workflow/session-checklist.md",
+      "sha256": "8cd80b9ae8bad6273747d45ad6308e811360555b280339174889b7d8466d71f1",
+      "bytes": 19243,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "answers/README.md",
+      "sha256": "8534c0a1f6103f2cffb6ff34b344b0f4c4223cb4ec0430619cd1a7995e7b8317",
+      "bytes": 9941,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "answers/agent-contract.md",
+      "sha256": "93e904cacfcedc7e30574f96e0c234c2bd67301fe29a64dde59484cdebb3ff40",
+      "bytes": 9111,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "answers/india-market-reference.md",
+      "sha256": "175418f67d17616c8aa6b223ceae22ec6f50ff186d2d5a8bb26831ba0a06d175",
+      "bytes": 8425,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "answers/policy-parameters.json",
+      "sha256": "eaa40c4d133a04389a3f83579f4f06ed9838e8e29c5e0bac4f3cae9627efcf3e",
+      "bytes": 6346,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "answers/topic-01.md",
+      "sha256": "f199c500fbde0e7a5b3c182d70f1b4a67a238790c52a5c4be1551c4cf63653da",
+      "bytes": 11943,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-02.md",
+      "sha256": "2b591d06143b492be4efef7d50f2321aa7401bcc403b9a596de36f388e6b3863",
+      "bytes": 13113,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-03.md",
+      "sha256": "e2e53c2ad0da852cd3260e677877cb69e59adc7418dfeb3bde0e1a11f5d00d2d",
+      "bytes": 23086,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-04.md",
+      "sha256": "d2ca233dfe824ddd79ed6adfe23c9d976bcb8617683901aba78e192635102a90",
+      "bytes": 10785,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-05.md",
+      "sha256": "f6b120082fb8df667586ffee7f8b9f2deb7b7f2fed6afef50ab7a91fca19ded9",
+      "bytes": 10782,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-06.md",
+      "sha256": "249e15a52b8866874e663679c50003a2a0241be6400bbcfef1e3922463112cfb",
+      "bytes": 10274,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-07.md",
+      "sha256": "ebedfc51721df16f4d689f7ca835a58b396e1568f80c3f242a977175b14f8852",
+      "bytes": 11551,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-08.md",
+      "sha256": "29faf9a4440660df2034b4ce6d1ed2d973218580f9cf0de610a53cce7bcdaa83",
+      "bytes": 11469,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-09.md",
+      "sha256": "e2b14f5b35936001f932caf1324510fd7f17c02d796d7651505650eceaf27f42",
+      "bytes": 11320,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-10.md",
+      "sha256": "86e533a56868180877069d275003f9222f1aa0fd75f5ac4020105cda0031735d",
+      "bytes": 10771,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-11.md",
+      "sha256": "ff23e83e788cb1f0580f14a165441edd35db120b079147d0073de5018e9098ea",
+      "bytes": 9851,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-12.md",
+      "sha256": "35c4505100f67624bf7382d846da7ba62d0aa67cea94350e11583f835c108ba7",
+      "bytes": 9244,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-13.md",
+      "sha256": "bc8506f1a00ed499e2d9ef7ee3887457c944d9e7a24e066410f9298c3a55737b",
+      "bytes": 10198,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-14.md",
+      "sha256": "a2d65645e3686c1da296ffa8a1f9e518563bc43b3cfd4d88e6c86427f71e82a4",
+      "bytes": 11426,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-15.md",
+      "sha256": "663e6cf5e5582fb736147b906591178d5a225add40ea62faeafd0b896b199f70",
+      "bytes": 11317,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-16.md",
+      "sha256": "7b7308a3d1c13260dcb03dd76c994cc557211f4f011d4445ebfe1224748ec5c8",
+      "bytes": 10303,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-17.md",
+      "sha256": "89312f267e598963056d67dc388d54fdd53d40bef3f041f73c9291ce60fb304d",
+      "bytes": 9846,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-18.md",
+      "sha256": "e72505964c4d79f91b2328e1c3ad4e4c0a8db87f67af7f5f0bb4ee61a7be9aaa",
+      "bytes": 11218,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-19.md",
+      "sha256": "07bdc0fdf38adc7962b0bdfdab725afed4857560caed98e12807ed3f19688595",
+      "bytes": 11374,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-20.md",
+      "sha256": "7a42033feb28aa3b4dbdd488469c142e556ff3f3159b4596a40b005e2b2817cf",
+      "bytes": 12860,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-21.md",
+      "sha256": "a5a8b51d421102645dd34b0e7f5549a4a02f69282a1d16f4e95fc490c55ec68a",
+      "bytes": 12205,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-22.md",
+      "sha256": "41de1cdd6a4d70833dd86cdc2158e5835f2ae4fc480e9b31dbee42b9d14bbb12",
+      "bytes": 12495,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-23.md",
+      "sha256": "c985c0522efd37bcc97caa4e92c39d603ba5cfb8dac07a4de47d664fc8586fb4",
+      "bytes": 11080,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-24.md",
+      "sha256": "47a47c51948666bf70df8c291f66ec1aaf7e38b03e6fbcb8addea6e249c32a42",
+      "bytes": 11885,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-25.md",
+      "sha256": "d98d4df0630e22121151943ecdb0288eaec0bee913a15cd83e74f670ab0d21b8",
+      "bytes": 11529,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-26.md",
+      "sha256": "ddff0735af1ca2f7207a3bad18b2952e7e10437f587bff1d41cd1ff422169d6b",
+      "bytes": 11232,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-27.md",
+      "sha256": "ee6567f2aeda4b1d5fa3e86e7d2ce7cbfa72afb3ffa8df775ccaf1356ddd6736",
+      "bytes": 11173,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-28.md",
+      "sha256": "4b8d1ccef082db57a9d6b7b9069ad34f15248d1a07922cf9782f3de1a5be5cc7",
+      "bytes": 11744,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-29.md",
+      "sha256": "4cf141b67d58b236ebe46dd3ba4698d710deac5bf62c3d3895471689adb5a4a0",
+      "bytes": 10824,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-30.md",
+      "sha256": "ca6da194fe164348187b4114caa23f8ac19c29e81aaa97f1ed4d81d87fb80dec",
+      "bytes": 10391,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-31.md",
+      "sha256": "a699d35290b32c72d7d429f2d8d866a195a13ca9d33004b2d37eab64e94c3a9f",
+      "bytes": 11416,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-32.md",
+      "sha256": "22a3243736e7caa4812df9d37e933e38fdd6c9b8c800db3f7fba849cd2f145db",
+      "bytes": 12404,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-33.md",
+      "sha256": "74aaa570dfa4fceb9a2ac9d9e0f6e87ae3f0e39301c1c270541b2e6a43653988",
+      "bytes": 11509,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-34.md",
+      "sha256": "acc44488d42bf8e83b958fa1fdc7cddf207326b8ba003ad595564f644113e298",
+      "bytes": 12373,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-35.md",
+      "sha256": "349995070fe35ce4a22ca9c1b355d1f500ef80064b58427b01bce6289dbdf4a5",
+      "bytes": 10798,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-36.md",
+      "sha256": "46cf52d270f7e34d03bf5f748ff6966596fb7e94dda65c4de946753525ef241b",
+      "bytes": 11225,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-37.md",
+      "sha256": "44896c66d4088901d04e5d32663f2e1d22e36dfb7c66618843035537e9d9f50d",
+      "bytes": 10913,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-38.md",
+      "sha256": "0b801278d1e4e084e902c45da2140544efc110e732ed3cc8d6a84a244487203c",
+      "bytes": 11819,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-39.md",
+      "sha256": "4214f538c7776a0d58faf33d0dd0057127119210e1165d2b063b102bfff817af",
+      "bytes": 11658,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-40.md",
+      "sha256": "ca93ba2d98fe2eb335f059ae612d3e7cb14293057c0f3dcb8191911880c77ddc",
+      "bytes": 12303,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-41.md",
+      "sha256": "9f386a2f647103ca02a07cd414e51e21ebfc79c4de5ee8451cdd6fe824d5bb99",
+      "bytes": 11196,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-42.md",
+      "sha256": "8706e7126b0033e9afb450befad23b523775a7770c0998b1d07daef75d44d8e2",
+      "bytes": 11787,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-43.md",
+      "sha256": "e75e20ca2ccd6c087770d9a78d2caa40e21434f9f7e6305e067d9ba32fb6ed02",
+      "bytes": 11216,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-44.md",
+      "sha256": "9720a53fdf31c83a2f663140553a2e3811676cc60478d4158b7b5887e554c78a",
+      "bytes": 11993,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-45.md",
+      "sha256": "dc3f5ae027bced8ae8dc94dc7c1e6189532f4194e747306c941c2fbd305ed39e",
+      "bytes": 11339,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-46.md",
+      "sha256": "1256c18c588501e48906a17106b6a9626c51b046e0652f654c7a863ae092bc1e",
+      "bytes": 12220,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-47.md",
+      "sha256": "268bd071e1accaca6659e050e385a21239b5d15983f39afd318e6b42a17804e5",
+      "bytes": 11832,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-48.md",
+      "sha256": "fcb9a5e81e092573c4465961346313a23b73c61f2c2c01dddef801332686465b",
+      "bytes": 11785,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-49.md",
+      "sha256": "6295d793b33b1c70206db6c8840ed8039200977fea07f966e2671d8ef1ed2d6d",
+      "bytes": 7513,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-50.md",
+      "sha256": "6b6d5e62c8171866f041b292b4fe83a0d3f315c672f9b223ec9f06a427ada792",
+      "bytes": 4888,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-51.md",
+      "sha256": "11bc172c29e6a4cc117fcea8815b25aa483f88bc2dddfafa90fba4b1ab5f9e72",
+      "bytes": 3951,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-52.md",
+      "sha256": "5f62b9cb9ca1520c1ee8238e68ca36811ded5188d114acd01637a50431856d18",
+      "bytes": 4339,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-53.md",
+      "sha256": "8fa19ece6c007825162fcc734a74355b7a715dc3892d8792c38f75cb3d30e9e3",
+      "bytes": 3798,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-54.md",
+      "sha256": "6b91d47098c7bc0be0464b5f690940e7b3c4f92e98728a55b89d5c19c7d0ec0c",
+      "bytes": 15042,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-55.md",
+      "sha256": "b363a83b484d1acaa1ac5e9dead856687e7e60d0226c15e049603ba7d2de57de",
+      "bytes": 15312,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-56.md",
+      "sha256": "94f8e3e2464c851eee5da38af8c0cffc45e80c7056f7346fe4bc787b748e2b85",
+      "bytes": 15185,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-57.md",
+      "sha256": "c8a5f3ec9e5fed0694c2515266a9576d70759bc621687c4e4995b6c6b3916de6",
+      "bytes": 16458,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-58.md",
+      "sha256": "7fa275fade1114fdc7c8f0d21fe7b805facf74e02815d0e41435ae230a6544ec",
+      "bytes": 16252,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-59.md",
+      "sha256": "98cd32705cdf17b363bcca05b22c4bfd0c96bfcc16e8508eb75a201eb97a8039",
+      "bytes": 16914,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-60.md",
+      "sha256": "9feacc78bb03012d18994518efb02c48f1fcdd365efd10699f3c10c67a03418d",
+      "bytes": 12586,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-61.md",
+      "sha256": "3e06ae413ff21328f977c7018777c5e62184a10c0f52ee1d00f643f05cc3dc41",
+      "bytes": 13556,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-62.md",
+      "sha256": "93a24297a795ed0fd7ece28e55af071fc6bae1a0663956703b228d305e32e826",
+      "bytes": 15670,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-63.md",
+      "sha256": "ee535070cb0e31ab8c91132773e27ea64401028d28cdcc470a1c24db44847310",
+      "bytes": 17161,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-64.md",
+      "sha256": "ccc56a5e20fcd92044e61a4b177cf4533524730dbe85f36136e0026a077a6e74",
+      "bytes": 15957,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "answers/topic-65.md",
+      "sha256": "04f1c4cd4567c1f46f1a518f8bf79f03f9da87f15d961eb544a1a0a4582b7bf8",
+      "bytes": 16592,
+      "review_scope": "implementation_notes_reviewed; targeted_body_checks_only"
+    },
+    {
+      "path": "blogs/README.md",
+      "sha256": "068f9d08468c7011475763698cbbfd149bccc40625d6c45f72377795378eadbe",
+      "bytes": 1958,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "blogs/qullamaggie/notes.md",
+      "sha256": "39d7430428b6fcf6fc20c222b956c3c3ee163c86dcff0c9673fbfc93d2c1b86d",
+      "bytes": 4051,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "blogs/source-register.md",
+      "sha256": "c4cdb4b66aadf6eef2e74112b521b4301f04c4c8fed15abdff9b8531fdbf6df4",
+      "bytes": 5171,
+      "review_scope": "reviewed_for_this_plan"
+    },
+    {
+      "path": "blogs/stockbee/notes.md",
+      "sha256": "0fa59049b59820dd531ff8038d8a205e3a254cdb252b0d6e0a89899181ff6ee1",
+      "bytes": 10609,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "blogs/what-works-in-trading/notes.md",
+      "sha256": "af813b256b1aa83b17e00e8eb141f09c341845ed90c589868b208e322e772ccb",
+      "bytes": 1117,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "guides/answer-guide.md",
+      "sha256": "f89916123fd926e623414d6e70fd1997dc3d3c0038ee23c06841ca68f2b9cff1",
+      "bytes": 7415,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "guides/notes-guide.md",
+      "sha256": "b329921a650c63d9ddcf07fb120c10592c1602705800c4007287ad787f96c54c",
+      "bytes": 2192,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "guides/transcript-guide.md",
+      "sha256": "c33096b9cd044e0132b5a705c87630b8d4239382e6cfb894e8952bb93e5a43be",
+      "bytes": 3566,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/README.md",
+      "sha256": "5f5236e170c6235b4b2403d09f29a06eaa1ca8f5af462de5908baeacba681a41",
+      "bytes": 3406,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/inconsistencies.md",
+      "sha256": "8d2457152bd8647ca3d5fe31fb0e8fcd7bcc18303f9943b5a87cc304d5243f98",
+      "bytes": 3769,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/meta.json",
+      "sha256": "0b358a6bf579a94f5d7c7c2c4a4ef0fa6445da684b8279f01f8c42f312bff894",
+      "bytes": 8838,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/notes/part1.md",
+      "sha256": "614b0e3aecbf9b014ca7dcc0f374335d42c9b66e7c33dab3fe4d8afe9954ffcc",
+      "bytes": 39733,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/notes/part2.md",
+      "sha256": "c677c08482abb8eb7286072348a251c1b4e24568e5bb27a93da8d5ea85fe602d",
+      "bytes": 37791,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/notes/part3.md",
+      "sha256": "98d3ca14e40ad0b8aad56a6b7841aeb716c2fac726e975f4209b099e2bf13526",
+      "bytes": 39284,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/notes/part4.md",
+      "sha256": "7bade5445e335da02ed591612a52d08eaffe6b672f9b338647f0e140ded77f71",
+      "bytes": 61509,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/notes/part5.md",
+      "sha256": "f9872d4e293cf5ca9025316d30ab959e44cfe19f15c99b54c0c85383ae7f741e",
+      "bytes": 59379,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/notes/part6.md",
+      "sha256": "95f9cb9f88b83dcf0a3ea7bba469fef5c22f36d72ebc9aa2f6d6c299f6181e5b",
+      "bytes": 59699,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/notes/part7.md",
+      "sha256": "d2f44db38732a764fb7cf3217d9466af5b71270711e08535b638970be25cfd8b",
+      "bytes": 40240,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/notes.md",
+      "sha256": "bba69b141b6d33236fab1a2ef37c0d671bd88697d2b2337755a7f9cd9b60289c",
+      "bytes": 360965,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/open-questions.md",
+      "sha256": "d786964bccfed366d2f0d7fc4d39aeef1c98c9a582606e5e2a2f42ccf8b77225",
+      "bytes": 33068,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/overview.md",
+      "sha256": "e2c1678c334e9baecd29dff02a565152f7c59a02d8b91712336107017c5ad6ae",
+      "bytes": 20306,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/en-clean/part1.md",
+      "sha256": "fe868be8598651b556793c3515d7e238aa537f7fd430e530f937883a6088eae7",
+      "bytes": 28288,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/en-clean/part2.md",
+      "sha256": "5fca1a69c38e4103cec2b50c1a57c79202d9b8ddb7da4fe30237ba2c08826df0",
+      "bytes": 21271,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/en-clean/part3.md",
+      "sha256": "2e514126b6e0d851f5a93d350beb089d9e7821860a8f38ff506ba9b6dfc80f06",
+      "bytes": 21181,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/en-clean/part4.md",
+      "sha256": "ef70babde0144ac4f624c5187234570db2b90a46f6813ae939898d2eb63a476b",
+      "bytes": 43513,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/en-clean/part5.md",
+      "sha256": "15c2ffde78ab465e0cec6da20ce9db3450c8b6ad15283aee11e94264cbe8cde4",
+      "bytes": 36036,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/en-clean/part6.md",
+      "sha256": "99d752c7f128a7c7cd0b03693cc98d0b9251429d3368e56ef5dbe01479da7b3d",
+      "bytes": 40171,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/en-clean/part7.md",
+      "sha256": "da2a0ee39c7172bee0088daf3c4f26516a2477bc4d4ae22cb1cd395509450ae7",
+      "bytes": 23229,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/hi/part1.md",
+      "sha256": "f5d3992f73194645389955976393568dfa4ee9fbed381828596f2b2f882b757b",
+      "bytes": 65881,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/hi/part2.md",
+      "sha256": "e57488747ef2ffafb13643c6bcb8d48f8e30f8473e709ad8f766284b4c7eca5f",
+      "bytes": 48451,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/hi/part3.md",
+      "sha256": "6974d7ae355b4f5dc441cf01da2507ba853bae98afeffc2192f60b8bd34962f3",
+      "bytes": 47826,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/hi/part4.md",
+      "sha256": "94f7118695f06c6f6858646807938b57cc000e05e3703eebddafaeb23cd418a4",
+      "bytes": 79952,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/hi/part5.md",
+      "sha256": "3d6284a7e36b7f08706b924dc026385a1379182624f388ae85657920b2770850",
+      "bytes": 70608,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/hi/part6.md",
+      "sha256": "d2b9261bc3b9ad2991ecdb0baec19cdd3fdf1086b02a0ee40bf64da43f6afec3",
+      "bytes": 71619,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/parts/hi/part7.md",
+      "sha256": "e55e91cda590ac2b11b0b0d456bb52d5f6fe54b4d1bd626d58e74f5b15592555",
+      "bytes": 38126,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/transcript.hi.md",
+      "sha256": "a7d1ec65833a2822115b2988c808660b1ea50b20db7688e28bf45a642758004b",
+      "bytes": 423707,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-masterclass/transcript.raw.json",
+      "sha256": "63fc88ab57a4e5e3831eec841b03382da4509818036491ebfd3c19123bdc10ad",
+      "bytes": 583896,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/README.md",
+      "sha256": "b00ada83b0ecdb0f535eeff9d93744febe345738d6ec064798b3c0abed16a2e5",
+      "bytes": 2998,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/inconsistencies.md",
+      "sha256": "95861820053cf67242b071477a482b161f2547625d236ad9bd14faeb3a19daf1",
+      "bytes": 2292,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/meta.json",
+      "sha256": "eefb9b6aa810fecb244d477158eff22529a797513ea966e379b57a6aeabc84ca",
+      "bytes": 6834,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/notes/part1.md",
+      "sha256": "7dfa32bedc14d60b5bb7e73c138b516841eff327822f8b685737be241ceba0af",
+      "bytes": 36782,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/notes/part2.md",
+      "sha256": "dffff4ff01dcabcb0b9fcd88c6ef26ec820013c24705641e02d6e7c296d6ad15",
+      "bytes": 57787,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/notes/part3.md",
+      "sha256": "03d55b9df754b6b4865e436f6891ff5b77360356eb4256339836d4d631855a43",
+      "bytes": 47156,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/notes/part4.md",
+      "sha256": "2c56c1268f22f1eec13956f9cf3bdaa00c766d6c1ee2df9bc173f8ce70c1daac",
+      "bytes": 35104,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/notes/part5.md",
+      "sha256": "98889fca4acbc47ad09fbf32f91c799870d6ae22eb14f6c582a9382be39e50d6",
+      "bytes": 48599,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/notes.md",
+      "sha256": "5cc867033949418de755da35c75b68b71cf5ffcfd1c4c0d95698e1a2396be7ab",
+      "bytes": 246349,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/open-questions.md",
+      "sha256": "1aefea0b4480cc18489c320f30e1e3f1211220c4bfbee3a2bee87bf224414fe4",
+      "bytes": 28817,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/overview.md",
+      "sha256": "2b96f81ccf24a3a3f8da967f590167521edc15c362b6d96bbd705c6abeb73c1c",
+      "bytes": 19130,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en/part1.md",
+      "sha256": "9e0ee0a3a4b0c9a85e20ed0ba60762b9c88d1a38b356e616386636c9e221c1bd",
+      "bytes": 22103,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en/part2.md",
+      "sha256": "f5ab2229597c4e9def09fc5d40b12430b42d631ac2da7ec648b38ba0fb1d15a8",
+      "bytes": 31336,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en/part3.md",
+      "sha256": "22b2032358ac988affc5455caf617ec6c54acb5a0f3bcb8f03f2e3ab860f04bf",
+      "bytes": 29945,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en/part4.md",
+      "sha256": "bd82a183e89e0bcc4ec828f4f2c9a6b44b36ca2e924e4e6c380e244f6ee19928",
+      "bytes": 17118,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en/part5.md",
+      "sha256": "837c2933a75eff83c214a9f4e6dba7fff90b23487d4ceec472410004c55ce106",
+      "bytes": 22818,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en-clean/part1.md",
+      "sha256": "2cae2f876471afabcc89639235b00e8f3de391e6d03e84a2c692d51788f6d483",
+      "bytes": 24719,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en-clean/part2.md",
+      "sha256": "0fa468340ba61fa6e31270b04ec3504c7de074bdee3266ca6066f6e1ba14b8d5",
+      "bytes": 34509,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en-clean/part3.md",
+      "sha256": "b2530fa6e8cc1be69198c52154f895694501006e44680cb2e9a686eaadbb8d34",
+      "bytes": 35555,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en-clean/part4.md",
+      "sha256": "84b7d07ab0454742fdce197d0cb894f1983ef3ee2f1356f4ab30029e58c2b7b6",
+      "bytes": 19482,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/parts/en-clean/part5.md",
+      "sha256": "f7286110b7d03e8b095cb791a68bc3d7dda6d40dcbb9539fcce733bb199a3b6b",
+      "bytes": 27916,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/transcript.en.md",
+      "sha256": "b4cc9753c6afcdb6bc801bb7e8befee9beb2b33fe3f9c4c536fcc719f1fab972",
+      "bytes": 123623,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "videos/ep-unfiltered-deep-dive/transcript.raw.json",
+      "sha256": "68a093d2dceb006ab2a064b3d721fc11cb1fa7aeef3e17a4aec0837ffce875a8",
+      "bytes": 174572,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "scripts/assemble.py",
+      "sha256": "a021e9481411484923353f4d3652d38a76c2c6f935205e9d817ef836fa11b128",
+      "bytes": 4240,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "scripts/check_coverage.py",
+      "sha256": "3ed49326dceb8906352cd27bd86912216c90527eaf40fa135d9da95bc391db95",
+      "bytes": 1944,
+      "review_scope": "inventory_only_not_reaudited"
+    },
+    {
+      "path": "scripts/ingest.py",
+      "sha256": "e7eff9b574fa19f13706fe11b4966c2866a92285ac0776a4493a20ef969ea5a9",
+      "bytes": 7383,
+      "review_scope": "inventory_only_not_reaudited"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "retrieved_on": "2026-11-09",
+  "reference_thread": "https://x.com/AnkurPatel59/status/2119766962167595042",
+  "source_role": "VISUAL_AND_SHORT_THREAD_FORMAT_REFERENCE_NOT_A_VALIDATED_DELAYED_EP_RULESET",
+  "original_markdown": "original-thread.md",
+  "original_markdown_sha256": "99062d78d8c6945394fc6a073ff09063a0e9bb21ca9e8cfb58d4643eac7bb9e1",
+  "images": [
+    {
+      "index": 1,
+      "url": "https://pbs.twimg.com/media/HWrr0AGacAAbwnV.jpg",
+      "file": "original-01.jpg",
+      "sha256": "b880e8da558a032d332a6a964221cafc424ff25ef2eab79d36e6f34919621275",
+      "bytes": 125463
+    },
+    {
+      "index": 2,
+      "url": "https://pbs.twimg.com/media/HWrsAKNboAAHpmq.jpg",
+      "file": "original-02.jpg",
+      "sha256": "3218c9cc65422e6a03e7d69c040eb0e9516846baaa0a1e087f9160e8e3cff167",
+      "bytes": 126812
+    },
+    {
+      "index": 3,
+      "url": "https://pbs.twimg.com/media/HWrsJc1bsAAyaEk.jpg",
+      "file": "original-03.jpg",
+      "sha256": "bbb8c77b579fa92ab65720110b2998e2886537c12672b70d7cb036a7804429e6",
+      "bytes": 132568
+    },
+    {
+      "index": 4,
+      "url": "https://pbs.twimg.com/media/HWrsTIkbwAAjo5J.jpg",
+      "file": "original-04.jpg",
+      "sha256": "e8a2c4b5630e211b5823dee4653315c9a1734c6ec7fa3be51a526804ef896dca",
+      "bytes": 143026
+    },
+    {
+      "index": 5,
+      "url": "https://pbs.twimg.com/media/HWrsxaxbQAAzceg.jpg",
+      "file": "original-05.jpg",
+      "sha256": "cd3f0965c6566b45d442671a5c406f42ab400f5a5978c3303f85405a3792f5ff",
+      "bytes": 152037
+    }
+  ]
+}

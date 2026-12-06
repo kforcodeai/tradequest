@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "version": "POC",
+  "status": "PLANNED_ENGINEERING_DEFAULTS",
+  "execution_enabled": false,
+  "actual_account_policy": null,
+  "researchers": 1,
+  "parallel_trials": 1,
+  "storage": "Local immutable run folders plus a new SQLite research ledger; existing pilot stays read-only",
+  "default_baseline": {
+    "profile": "DEP-CASEBOOK-DAILY-PILOT-1",
+    "profile_path": "../../research-database/pilot-profile.json",
+    "release": "pilot-5347e7dc0a9eae1dca21",
+    "source_draft_is_executable": false,
+    "role": "Exact existing-rule reproduction; outcome-selected development evidence"
+  },
+  "defaults": {
+    "max_rounds": 3,
+    "max_active_hypotheses": 1,
+    "max_distinct_trial_specs": 8,
+    "automatic_budget_extension": false,
+    "final_holdout_reveals": 0
+  },
+  "budget_notes": "Eight includes the baseline, changed rule/data/code/fill/cost runs and controls. Identical cached reruns reuse results and log access. Additional campaigns retain all prior exposure and trial history. The numbers are engineering defaults, not statistical proof.",
+  "required_controls": [
+    "fixed_baseline",
+    "all_population_outcomes",
+    "point_in_time_inputs",
+    "versioned_engine_data_rules",
+    "one_named_change",
+    "preregistered_hypothesis",
+    "net_costs_and_loss_guardrails",
+    "append_only_complete_history",
+    "no_final_evidence_claim_from_exposed_data"
+  ],
+  "decision_states": [
+    "REJECT",
+    "INCONCLUSIVE",
+    "PROVISIONAL_KEEP",
+    "DEFER_DATA",
+    "INVALID_RUN"
+  ],
+  "promotion_limit": "A POC may retain a development candidate; it cannot certify a final champion or enable orders",
+  "optimization_goal": "Improve measured net success rate subject to preregistered non-inferiority/economic margins for expectancy, payoff, tail loss and coverage; retain evidence where no variant improves",
+  "numeric_economic_acceptance_thresholds": null,
+  "logging_protocol": "../08-research-loop-and-logs.md",
+  "not_required": [
+    "PostgreSQL",
+    "DuckDB",
+    "Parquet",
+    "API",
+    "web_console",
+    "distributed_queue",
+    "multi_agent_team",
+    "optimizer_framework",
+    "all_48_dimensions_implemented"
+  ],
+  "existing_baseline_inputs": [
+    {
+      "path": "../../research-database/pilot-profile.json",
+      "sha256": "46d9b125cd117a4d6e5b06e97634a77a449717d5a7c9cd040eaae3589f4c9130"
+    },
+    {
+      "path": "../../research-database/tools/pilot_replay.py",
+      "sha256": "625985d241e4e3faee6cc18d0a64423168b9173a5f1a4d4555564c5c1e598cbe"
+    },
+    {
+      "path": "../../research-database/data/latest-release.json",
+      "sha256": "a41597570aceeaaab8d62f272f0487012799f8940249c51d5665e524746a84aa"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.1",
+  "updated_on": "2026-11-10",
+  "scope": "TWO_IMPLEMENTATION_PLANS_NOT_PLATFORM_BUILDS",
+  "preferred_start": "POC",
+  "shared_loop": "Freeze existing rules -> replay -> compare all outcomes -> investigate -> register one change -> replay -> retain/reject/inconclusive -> append log",
+  "shared_protocol": "08-research-loop-and-logs.md",
+  "feedback_source": {
+    "archive": "sources/review-feedback.original.md.txt",
+    "sha256": "34795b6ece32d8c127c9705f103fb302c1dc8d86da6ea1f3f6f48bdf631cbe8a"
+  },
+  "versions": [
+    {
+      "id": "POC",
+      "entrypoint": "poc/README.md",
+      "policy": "poc/policy.json",
+      "backlog": "poc/backlog.json",
+      "status": "PLANNED",
+      "implementation": "One researcher, serial Python runner, immutable files and local SQLite research ledger",
+      "required_platform_components": [],
+      "start_with_existing_pilot": true,
+      "inherits_mandatory_core": true
+    },
+    {
+      "id": "FULL",
+      "entrypoint": "full/README.md",
+      "policy": "experiment-policy.json",
+      "backlog": "backlog.json",
+      "status": "PLANNED",
+      "implementation": "Same research loop with qualified funded portfolio, independently controlled release evaluation and measured operational scaling",
+      "start_with_existing_pilot": true,
+      "automatic_live_promotion": false,
+      "inherits_mandatory_core": true
+    }
+  ],
+  "mandatory_core": {
+    "simplicity_first": true,
+    "existing_rules_first": true,
+    "steps": [
+      "freeze_existing_rules",
+      "backtest_all_declared_cases",
+      "report_each_rule_and_outcome",
+      "investigate_deeper_patterns",
+      "register_one_rule_hypothesis",
+      "backtest_changed_rules",
+      "compare_net_success_and_guardrails",
+      "append_complete_running_log"
+    ],
+    "requires_profitable_result": false,
+    "infrastructure_is_not_a_substitute": true
+  }
+}

@@ -1,0 +1,118 @@
+# Delivery plan and acceptance
+
+Build the smallest complete research slice first, then widen the questions and evidence. This is a plan to implement a system; none of the work items below is marked as delivered merely because its design exists. The existing pilot is the one implemented subsystem and remains separately scoped.
+
+## Sequence and effort
+
+Estimates are engineering judgment for one experienced engineer, with part-time domain review, after required data access. They exclude vendor procurement, large historical cleanup surprises, recurring data fees, and the calendar time needed to accumulate independent forward evidence. Ranges are not a promise of a profitable setup in a fixed number of weeks.
+
+| Phase | Deliverable | Work items | Engineer-days |
+|---|---|---|---|
+| P0 | Reconciled ontology and exposed pilot regression input | RS01, RS16 | 5–8 |
+| P1 | Immutable evidence/control foundation and qualified historical references | RS02–RS05 | 10–15 |
+| P2 | Full cohorts, research registry and causal feature snapshots | RS06–RS08 | 6–10 |
+| P3 | Compiled baseline, reference execution and funded ledger | RS09–RS11 | 10–15 |
+| P4 | Metrics, protected splits and durable trial/budget control | RS12–RS14 | 7–12 |
+| P5 | First closed research loop and bounded proposal/search interfaces | RS15, RS17, RS20 | 10–18 |
+| P6 | Review console, conditional policy and independent release decision | RS18, RS19, RS21 | 8–14 |
+| P7 | Forward shadow, recovery and research operations handoff | RS22–RS24 | 5–8 |
+| Total | Research-capable platform, subject to data and evidence gates | 24 dependency-linked items | **61–100** |
+
+This is roughly 12–20 serial working weeks of engineering, not the elapsed time to establish an edge. Run a representative data and execution spike early in P1/P3; it can substantially change the estimate. Initial research reports are useful before the full console or automatic proposal allocator exists. Manually registered hypotheses can exercise the deterministic pipeline first.
+
+## Data qualification comes before scale
+
+Build a source coverage matrix by provider, instrument population, period, resolution, event type and field. Each row records historical depth, inactive-name coverage, timestamp precision, revisions, usage rights, download limits, incremental update process, missingness, expected cost and primary evidence for those claims. Do not claim a provider covers a field because a current API endpoint exists.
+
+Minimum inputs for a credible daily first slice are historical eligible instruments/sessions, raw daily bars and actions, original authenticated event documents with usable availability bounds, and sufficient historical reference/cost assumptions to describe executable uncertainty. Start with fewer well-supported event types before adding broad semantic classification. For earnings, reconcile original period, consolidated/standalone scope and exceptional items. For orders/deals, record enforceability, duration, cancellations and denominator evidence where knowable.
+
+Intraday history, quotes, historical float/shares, consensus, vintage calendars and detailed restrictions are separate qualifications. Unsupported data-dependent dimensions remain visible and deferred. Coarser replay may proceed only with correspondingly limited claims and explicit uncertainty. Do not infer a minute-level entry, certain queue fill or complete market breadth from daily/current-master data.
+
+Vendor selection is an implementation decision based on verified samples and rights, not a requirement to purchase data now. The collector must support public/authorized sources and replaceable licensed adapters. Automated scraping is not assumed to provide complete publication history or unrestricted redistribution rights.
+
+## Qualification gates
+
+| Gate | Evidence required | Blocking result |
+|---|---|---|
+| Q0 Definition | Source-to-rule mapping, family scope, complete baseline and metric/label definitions | Unresolved executable grammar; inconsistent semantic labels |
+| Q1 Data | Frozen population, original objects/revisions, historical identity/reference coverage, clock/missingness audits | Unknown critical identity/clock, survivorship or unquantified collection selection |
+| Q2 Engine | Causal feature and action/fill/ledger fixtures, independent reconciliations, cost/unknown-path bounds | Invented fills, future observations, unexplained accounting differences |
+| Q3 Research | All trials/exposures, budgets, splits, registered comparisons and recoverable runs | Untracked search, reused final evidence or changed inputs disguised as identical trials |
+| Q4 Candidate | Preregistered net economics/risk/coverage/support criteria, robustness and complexity checks | Loss of edge under plausible costs, unacceptable tails, insufficient independent support |
+| Q5 Final | Frozen candidate, independent evaluator, one-use receipt and appropriate uncertainty | Failed/inconclusive final result; no fresh validation claim after retuning |
+| Q6 Shadow | New original receipts, decision parity, measured latency/data health and supported operating scope | Stale/incorrect inputs, unaccounted behavior or unresolved divergence |
+
+Some Q1/Q2 uncertainties may be bounded rather than fully eliminated. The gate must state the resulting claim: an event study, an assumptions-based daily strategy estimate, or a qualified executable simulation. It must not silently promote a limited result into actual fill evidence. Live trading is outside these gates for this release and still depends on the existing shared account/execution requirements.
+
+## Backlog and dependencies
+
+[backlog.json](backlog.json) is authoritative for IDs, dependencies, ownership and acceptance statements. Every item currently has `status=PLANNED` and `passed=false`. The table below is a readable projection.
+
+| Item | Work | Depends on | Acceptance evidence |
+|---|---|---|---|
+| RS01 · P0 | Freeze ontology and reconcile mental model (RC03) | — | Source-to-rule ledger resolves FT priority, separate PB/FR/DR and every baseline field; unresolved items block compilation. |
+| RS02 · P1 | Create control database and migration discipline (RC10) | RS01 | Migrations, roles, immutable version keys and backup/restore of a small empty campaign pass; no broker credentials. |
+| RS03 · P1 | Implement immutable evidence ingestion (RC01) | RS02 | Same raw input is content-deduplicated; revisions remain separate; partial collection resumes without rewriting prior releases. |
+| RS04 · P1 | Qualify historical reference inputs (RC02) | RS03 | Identity/symbol changes, sessions, actions, bands, costs and settlement have effective dates, coverage reports and explicit unknowns. |
+| RS05 · P1 | Extract and authenticate events (RC01, RC04) | RS03, RS04 | Two-source conflict, revision, date-only and after-hours fixtures retain evidence and availability precision; reviewed extraction sample passes frozen criteria. |
+| RS06 · P2 | Build full cohorts and controls (RC04) | RS05 | Both event-first and reaction-first pipelines reconcile IDs, retain no-setup/missing/blocked cases and emit a population coverage denominator. |
+| RS07 · P2 | Implement dimension and feature contracts (RC03) | RS01, RS02 | All 48 dimensions have owners, measurable tests and readiness states; invalid units, missing clocks and future dependencies are rejected. |
+| RS08 · P2 | Compute causal features and contexts (RC05) | RS04, RS06, RS07 | Prefix invariance, publication-lag perturbation, revised-filing and historical membership tests pass for qualified features. |
+| RS09 · P3 | Compile baseline and safe rule language (RC06) | RS07, RS08 | Frozen baseline produces typed intents and reason traces; incomplete grammar fails; no arbitrary eval or network from rule predicates. |
+| RS10 · P3 | Implement reference fill and protection semantics (RC07) | RS04, RS09 | Next-opportunity fills, gaps, partials, bands, unknown paths and stop timing meet adversarial reference fixtures without fictitious fills. |
+| RS11 · P3 | Implement funded cash and position ledger (RC07) | RS10 | Concurrent candidates, adds, fees, settlements, corporate actions and unresolved liquidation reconcile cash, quantities and equity. |
+| RS12 · P4 | Build metrics and controlled comparisons (RC08) | RS06, RS11 | Every metric has a denominator and source ledger; clustered uncertainty, ablations, controls and funnel reports reproduce independently. |
+| RS13 · P4 | Enforce splits and exposure boundaries (RC10, RC11) | RS02, RS06 | Purged chronological splits and event clusters are frozen; proposer cannot access final data or labels; every reveal has an audit receipt. |
+| RS14 · P4 | Implement durable trials, budgets and recovery (RC10) | RS02, RS12, RS13 | Atomic reservation, duplicate workers, expired leases, crash-after-artifact and retry exhaustion leave one verified effect and a complete budget history. |
+| RS15 · P5 | Constrain proposal and coding agents (RC09) | RS07, RS14 | Only typed proposals and permitted tools; fabricated metrics, holdout requests, unsafe code and budget overrides are rejected in sandbox tests. |
+| RS16 · P0 | Import pilot as exposed regression evidence (RC01, RC04) | RS01 | Existing DB and hashes remain unchanged; imported release retains outcome-selection and development-exposure labels, with zero final-holdout eligibility. |
+| RS17 · P5 | Run first controlled baseline/challenger loop (RC08, RC09, RC10) | RS12, RS14, RS15, RS16 | One registered hypothesis flows through data gate, replay, comparison, reject/accept/inconclusive and resumable report; no profitability pass requirement. |
+| RS18 · P6 | Build atlas and research console (RC12) | RS12, RS14, RS17 | Blinded review hides future bars; case drilldown reproduces each intent and denominator; views log partition exposure and never bypass final access. |
+| RS19 · P6 | Implement conditional market meta-policy (RC05, RC06) | RS08, RS12, RS17 | Lagged states and child rules are frozen together; funded evaluation includes no-trade, missed opportunities and selector complexity. |
+| RS20 · P5 | Allocate exploration and bounded search (RC09, RC10) | RS14, RS17 | 21/6/3 slot defaults and stopping rules enforced; all suggestions, failures and external runs recorded; optional optimizer sees training folds only. |
+| RS21 · P6 | Implement independent release decision (RC11) | RS13, RS18, RS19, RS20 | Candidate bundle frozen before one final reveal; failed or inconclusive results remain visible; signature binds code/data/rules and cannot enable orders. |
+| RS22 · P7 | Capture forward shadow and drift evidence (RC13) | RS21 | Original receipts and timestamped intents retained; frozen champion/shadow parity checked; stale data blocks signals; changes create a new version. |
+| RS23 · P7 | Exercise recovery and access controls (RC01, RC10, RC11, RC13) | RS14, RS22 | Restore run reconstructs manifests/ledger; unauthorized final access fails; restart preserves budgets; health escalation and rollback are rehearsed. |
+| RS24 · P7 | Complete acceptance and operator handoff (RC03, RC12, RC13) | RS18, RS21, RS22, RS23 | All 48 dimensions have evidence or explicit defer/unsupported reasons; reproducible end-to-end release and research handbook pass; live remains disabled. |
+
+## First end-to-end acceptance scenario
+
+Use a small independently chosen cohort for implementation acceptance, not an outcome-balanced case selection. Freeze one fully specified FT baseline and one hypothesis such as RD14. The controller must reject an incomplete rule, reserve the trial, launch qualified workers, commit evidence, reconcile the funded ledger, calculate a paired comparison and record a legitimate verdict. Deliberately repeat the request and crash a worker after artifact creation: budget and scientific output must remain consistent on resume.
+
+This scenario passes whether the strategy wins or loses. Economic results become empirical findings only when authentic data and frozen simulation assumptions are used; a fictional acceptance fixture is never inserted into the market case database as a historical example.
+
+## Meaningful implementation checks
+
+| Area | Required checks |
+|---|---|
+| Availability | Future-prefix invariance, late/revised filing, after-hours/date-only clock, partial weekly bar, cross-market time zones |
+| Population | Historical delisting/symbol changes, two-pipeline duplicates, control assignment, inactive/stale breadth names, retained exclusions |
+| Rule compilation | Incomplete source-informed profile fails, incompatible units fail, unsupported family fails, unknown inputs reason-code correctly |
+| Execution | Gap through entry/stop, target/stop ambiguity, zero/partial liquidity, circuit/auction/halt, delayed stop change, expired intent |
+| Accounting | Split/bonus/dividend and position/cash reconciliation, fees/rounding, shared cash, settled versus unsettled funds, adds/retries, unresolved terminal position |
+| Research | Frozen trial hashes, metric denominator audit, clustered sampling fixtures, purge overlap, simple-control comparisons, sparse evidence remains inconclusive |
+| Access and recovery | Forbidden final query/chart, unsafe generated code, duplicate job claims, expired lease commit, crash/retry exhaustion, budget-reservation races, restore from backup |
+| Shadow | Frozen decision parity, stale feed/revision incident, version rollback, new original receipts and monitoring rules |
+
+Engine acceptance uses hand-calculated and independently implemented reference cases, not tests that merely mirror implementation. Broader empirical backtests follow integrity qualification. Speed targets are measured on a declared data slice/hardware during the spike; do not promise a full-market intraday campaign runtime before profiling.
+
+## Decisions to resolve during implementation
+
+| ID | Decision | Proposed handling |
+|---|---|---|
+| RSD01 | Historical daily/intraday/event/reference suppliers and rights | Verify representative samples, inactive coverage and original clocks; choose adapters at Q1 |
+| RSD02 | Baseline structure/trigger/stop/management grammar | Document the most faithful explicit implementation; register ambiguous alternatives rather than silently optimizing them |
+| RSD03 | Research capital, portfolio risk and capacity assumptions | Freeze hypothetical ranges for research; keep actual account settings unset |
+| RSD04 | Minimum useful effects, tail/DD/coverage/support constraints | Set before selection using intended use and dependence-aware evidence; report a frontier if no justified single threshold exists |
+| RSD05 | Final evaluation boundary and custodian | Separate credentials/mounts or external evaluation; otherwise qualify protocol isolation and reserve forward evidence |
+| RSD06 | Simulation accelerator and dependency licensing | Qualify against reference fixtures and intended distribution; keep optional until justified |
+| RSD07 | Human review time and annotation rubric | Blind dual review on a representative slice; measure disagreement before claiming identification accuracy |
+| RSD08 | Recurring budget and operational schedule | Measure provider/compute/storage/LLM costs and set quotas; no automatic purchase or unbounded agent work |
+
+These decisions are implementation work, not a reason to stop the present planning task for permission. Routine choices can proceed with documented assumptions. Missing data or genuine required external authority blocks only the dependent claim/action.
+
+## Major feasibility risks and responses
+
+The largest risk is inadequate historical evidence: current fundamentals or symbol lists cannot recreate a point-in-time market. Response: qualify sources first, keep unknowns, and limit claims. The second is execution uncertainty around gaps/circuits and liquidity; response: credible bounds, finer evidence where needed and capacity stress. The third is adaptive overfitting; response: complete exposure/trial records, simple competitors and genuinely independent evaluation. The fourth is platform scope; response: one end-to-end slice before advanced UI/search. The fifth is irreducible sample and nonstationarity uncertainty; response: conditional support, prospective observation and a valid “do not deploy” verdict.
+
+The system is successful as research infrastructure when it can produce reproducible, falsifiable answers and refuse unjustified ones. Trading profitability is an empirical outcome to test, not an implementation acceptance criterion that developers can guarantee.

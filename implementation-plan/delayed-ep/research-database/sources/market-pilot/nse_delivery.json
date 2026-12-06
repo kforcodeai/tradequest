@@ -1,0 +1,11 @@
+{
+  "key": "nse_delivery",
+  "url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12082024.csv",
+  "captured_at": "2026-11-09T16:06:38.598189+00:00",
+  "status": 200,
+  "content_type": "text/csv",
+  "final_url": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_12082024.csv",
+  "bytes": 308155,
+  "sha256": "1ab9d5af385ae7769733fded9dcb9bbc4e9bc2ab736e3b11889040be2221157d",
+  "object_path": "objects/1ab9d5af385ae7769733fded9dcb9bbc4e9bc2ab736e3b11889040be2221157d"
+}

@@ -1,0 +1,13 @@
+{
+  "profile_id": "DEP-CASEBOOK-DATA-QUALIFICATION-1",
+  "registered_on": "2026-11-09",
+  "execution_enabled": false,
+  "research_only": true,
+  "purpose": "Two actual historical data-qualification cases; no trading P&L assigned",
+  "candidate_sources": ["Actual daily candles touching both a pre-existing hypothetical trigger and stop", "Actual daily-replay stop/entry episodes whose intraday execution requires independent verification"],
+  "required_data": "Historical one-minute OHLCV for the relevant actual session; this is a minimum chronology check, not sufficient proof of bid/ask queue execution",
+  "selection": "Two distinct authentic earnings episodes, excluding the eight chosen daily-example events; prefer different issuers and the ambiguous-sequence case when available",
+  "missingness_test": "Archive an actual unsuccessful bounded one-session history request. Label the missing field/provider/window, not the whole stock or all data vendors as unavailable.",
+  "outcome": "UNKNOWN; do not copy the daily simulator's winner/loser result into this stricter data-audit profile",
+  "registration_note": "Added after daily screening revealed only one actual trigger/stop-ambiguous case. This is an explicit supplementary audit, not a revision of the frozen daily trading rules."
+}

@@ -1,0 +1,500 @@
+{
+  "as_of": "2026-11-09",
+  "source_id": "USER-HINDI-DEP-01",
+  "claims": [
+    {
+      "id": "HT01",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P004",
+      "source_start_char": 3139,
+      "source_end_char": 3166,
+      "exact_excerpt": "ईपी बनता है एक कोई इवेंट से",
+      "english_interpretation": "Catalyst-first framing includes results, orders, products, approvals and management changes.",
+      "disposition": "CLARIFIES",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q05",
+        "DEP-Q06",
+        "DEP-Q08"
+      ],
+      "still_needed": "Keep event classes separate; do not infer a catalyst from candles alone."
+    },
+    {
+      "id": "HT02",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P014",
+      "source_start_char": 13648,
+      "source_end_char": 13669,
+      "exact_excerpt": "सबसे पहला क्राइटेरिया",
+      "english_interpretation": "Neglect before the catalyst is a stated preference.",
+      "disposition": "CLARIFIES",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q09",
+        "DEP-Q14"
+      ],
+      "still_needed": "Create a reviewed as-of neglect rubric; no numeric window is taught."
+    },
+    {
+      "id": "HT03",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P015",
+      "source_start_char": 14422,
+      "source_end_char": 14432,
+      "exact_excerpt": "40 50 100%",
+      "english_interpretation": "Avoid treating a stock that already ran substantially as a fresh neglected EP.",
+      "disposition": "CLARIFIES",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q13",
+        "DEP-Q18"
+      ],
+      "still_needed": "Do not infer information leakage or insider knowledge from prior price gains."
+    },
+    {
+      "id": "HT04",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P009",
+      "source_start_char": 8720,
+      "source_end_char": 8754,
+      "exact_excerpt": "आई ओनली गो एंड चेक अर्निंग रिएक्शन",
+      "english_interpretation": "The speaker uses earnings reaction rather than detailed fundamental analysis; fundamentals are optional assistance.",
+      "disposition": "CONFLICT_WITH_OLD_GATE",
+      "affected_questions": [
+        "DEP-Q06",
+        "DEP-Q07",
+        "DEP-Q15",
+        "DEP-Q46"
+      ],
+      "still_needed": "Separate catalyst authentication from mandatory economic materiality analysis."
+    },
+    {
+      "id": "HT05",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P017",
+      "source_start_char": 16853,
+      "source_end_char": 16876,
+      "exact_excerpt": "अगर रिएक्शन नहीं दे रहा",
+      "english_interpretation": "A visible response is central to this method; attractive accounts alone are insufficient.",
+      "disposition": "CONFLICT_WITH_QUIET_FIRST",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q02",
+        "DEP-Q05",
+        "DEP-Q16"
+      ],
+      "still_needed": "Specify the initial-response magnitude and measurement clock before automation."
+    },
+    {
+      "id": "HT06",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P039",
+      "source_start_char": 38842,
+      "source_end_char": 38887,
+      "exact_excerpt": "अगर स्टॉक रिएक्शन दे रहा है साइडवेज जा रहा है",
+      "english_interpretation": "The speaker explicitly calls reaction followed by sideways action delayed EP.",
+      "disposition": "TERMINOLOGY_CORRECTION",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q02",
+        "DEP-Q03",
+        "DEP-Q36"
+      ],
+      "still_needed": "Prioritize a V04 follow-through source profile; keep the old quiet-response V09 as a comparator."
+    },
+    {
+      "id": "HT07",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P040",
+      "source_start_char": 39893,
+      "source_end_char": 39924,
+      "exact_excerpt": "थ्री डेज टाइटनेस क्लियर टाइटनेस",
+      "english_interpretation": "Three-to-five-session examples illustrate readiness once a tight range forms.",
+      "disposition": "PARTIAL_RULE",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q20"
+      ],
+      "still_needed": "These are examples, not a universal minimum/maximum base length."
+    },
+    {
+      "id": "HT08",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P029",
+      "source_start_char": 28189,
+      "source_end_char": 28206,
+      "exact_excerpt": "6.5 के ऊपर रखा है",
+      "english_interpretation": "An apparent 6 or 6.5 move filter is described as avoiding 5%-circuit candidates.",
+      "disposition": "ASR_SCREEN_AMBIGUITY",
+      "affected_questions": [
+        "DEP-Q05",
+        "DEP-Q09"
+      ],
+      "still_needed": "Exact screened field/operator is missing; read actual band/eligibility rather than infer it from returns."
+    },
+    {
+      "id": "HT09",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P029",
+      "source_start_char": 28534,
+      "source_end_char": 28559,
+      "exact_excerpt": "50 डेज से अगर थ्री टाइम्स",
+      "english_interpretation": "The described scan uses roughly three times 50-day average volume, with two times offered as an alternative.",
+      "disposition": "CLARIFIES",
+      "affected_questions": [
+        "DEP-Q05",
+        "DEP-Q16",
+        "DEP-Q21"
+      ],
+      "still_needed": "Define prior/current inclusion, ratio units, session completeness and share-volume basis explicitly."
+    },
+    {
+      "id": "HT10",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P041",
+      "source_start_char": 40188,
+      "source_end_char": 40208,
+      "exact_excerpt": "वेरी ड्राई वॉल्यूम्स",
+      "english_interpretation": "Low volume during the post-event consolidation is highlighted qualitatively.",
+      "disposition": "PARTIAL_RULE",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q21"
+      ],
+      "still_needed": "No volume-dryness cutoff is supplied; capture raw and normalized features."
+    },
+    {
+      "id": "HT11",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P023",
+      "source_start_char": 22323,
+      "source_end_char": 22351,
+      "exact_excerpt": "देयर इज़ नो रिलेशन बिटवीन दैट",
+      "english_interpretation": "Moving-average position is not a mandatory entry relationship in the stated method.",
+      "disposition": "CONFLICT_WITH_OLD_GATE",
+      "affected_questions": [
+        "DEP-Q14",
+        "DEP-Q15"
+      ],
+      "still_needed": "The old SMA20/SMA50 entry gate is an engineering proposal, not this teaching."
+    },
+    {
+      "id": "HT12",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P022",
+      "source_start_char": 21659,
+      "source_end_char": 21668,
+      "exact_excerpt": "फोर टू 6%",
+      "english_interpretation": "The speaker suggests roughly 4–6% stops for the swing approach.",
+      "disposition": "CLARIFIES",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q28"
+      ],
+      "still_needed": "Exact structural stop price, buffer and treatment of wider/narrower setups remain undefined."
+    },
+    {
+      "id": "HT13",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P022",
+      "source_start_char": 21875,
+      "source_end_char": 21900,
+      "exact_excerpt": "2% के स्टॉप लॉस की वजह से",
+      "english_interpretation": "Overly tight stops may defeat the intended larger swing.",
+      "disposition": "CONFLICT_WITH_TIGHT_STOP_DEFAULT",
+      "affected_questions": [
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q30"
+      ],
+      "still_needed": "Do not force a structural stop to 2% or force a narrow valid setup to risk 4%."
+    },
+    {
+      "id": "HT14",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P016",
+      "source_start_char": 14974,
+      "source_end_char": 14986,
+      "exact_excerpt": "50% 80% 200%",
+      "english_interpretation": "The speaker intends potentially large multi-session moves rather than small fixed targets.",
+      "disposition": "UNVERIFIED_OPPORTUNITY_CLAIM",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q36"
+      ],
+      "still_needed": "Treat return examples as anecdotes, not target prices, win-rate evidence or minimum expected returns."
+    },
+    {
+      "id": "HT15",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P016",
+      "source_start_char": 15066,
+      "source_end_char": 15101,
+      "exact_excerpt": "10 के नीचे आ गया मैं क्लोज कर दूंगा",
+      "english_interpretation": "A mechanically tight 10-period exit is criticized for the intended longer hold.",
+      "disposition": "CONFLICT_WITH_OLD_MANAGEMENT",
+      "affected_questions": [
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q32",
+        "DEP-Q33"
+      ],
+      "still_needed": "Choose a complete independent management package; the exact replacement trail is not specified."
+    },
+    {
+      "id": "HT16",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P025",
+      "source_start_char": 24833,
+      "source_end_char": 24867,
+      "exact_excerpt": "दो या तीन दिन आपको ऐसा मौका मिलेगा",
+      "english_interpretation": "A shallow early pullback is offered as an alternative entry before a full base breakout.",
+      "disposition": "SEPARATE_VARIANT",
+      "affected_questions": [
+        "DEP-Q17",
+        "DEP-Q25",
+        "DEP-Q34"
+      ],
+      "still_needed": "Specify V05 separately; do not silently combine pullback and breakout fills."
+    },
+    {
+      "id": "HT17",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P026",
+      "source_start_char": 25867,
+      "source_end_char": 25878,
+      "exact_excerpt": "गैप फील हुआ",
+      "english_interpretation": "A filled earnings gap may remain on the swing watchlist.",
+      "disposition": "CONFLICT_WITH_AUTOMATIC_RETIREMENT",
+      "affected_questions": [
+        "DEP-Q10",
+        "DEP-Q12",
+        "DEP-Q19",
+        "DEP-Q31"
+      ],
+      "still_needed": "Watchlist survival does not cancel a held-position stop or authorize a new entry."
+    },
+    {
+      "id": "HT18",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P031",
+      "source_start_char": 30254,
+      "source_end_char": 30291,
+      "exact_excerpt": "पेपर स्टॉक में ऐसा रिएक्शन था ही नहीं",
+      "english_interpretation": "The example can work despite lack of corresponding sector participation.",
+      "disposition": "CLARIFIES",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q23"
+      ],
+      "still_needed": "Sector strength is context unless independently selected as a tested gate."
+    },
+    {
+      "id": "HT19",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P016",
+      "source_start_char": 15472,
+      "source_end_char": 15501,
+      "exact_excerpt": "मार्केट की कंडीशन अप्लाई होगी",
+      "english_interpretation": "The method remains conditional on market conditions.",
+      "disposition": "PARTIAL_RULE",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q23",
+        "DEP-Q32"
+      ],
+      "still_needed": "No executable regime definition or response to unknown regime is given."
+    },
+    {
+      "id": "HT20",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P016",
+      "source_start_char": 15955,
+      "source_end_char": 15987,
+      "exact_excerpt": "500 करोड़ 1000 करोड़ मार्केट कैप",
+      "english_interpretation": "Smaller companies are preferred for growth potential.",
+      "disposition": "PREFERENCE_NOT_UNIVERSAL_FACT",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q23"
+      ],
+      "still_needed": "No complete market-cap cutoff; large-company examples prevent a universal impossibility claim."
+    },
+    {
+      "id": "HT21",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P040",
+      "source_start_char": 39643,
+      "source_end_char": 39665,
+      "exact_excerpt": "ये आर बॉल गलत आ रहा है",
+      "english_interpretation": "The speaker explicitly flags an Niva Bupa RVOL display as incorrect.",
+      "disposition": "DATA_QUALITY_EVIDENCE",
+      "affected_questions": [
+        "DEP-Q10",
+        "DEP-Q21",
+        "DEP-Q38",
+        "DEP-Q49"
+      ],
+      "still_needed": "Quarantine the display; recompute from raw volume rather than adopting the printed number."
+    },
+    {
+      "id": "HT22",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P012",
+      "source_start_char": 11306,
+      "source_end_char": 11310,
+      "exact_excerpt": "4305",
+      "english_interpretation": "Some printed RVOL values appear scaled; transcript digits alone are not reliable ratios.",
+      "disposition": "ASR_UNIT_AMBIGUITY",
+      "affected_questions": [
+        "DEP-Q10",
+        "DEP-Q21",
+        "DEP-Q38"
+      ],
+      "still_needed": "Store display text and numerator/baseline/scale separately; do not assume 3600 means 36 or 3.6."
+    },
+    {
+      "id": "HT23",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P020",
+      "source_start_char": 19290,
+      "source_end_char": 19307,
+      "exact_excerpt": "पीएससी की वेबसाइट",
+      "english_interpretation": "The results-website name is unclear in the speech transcription.",
+      "disposition": "ASR_AMBIGUITY",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q08"
+      ],
+      "still_needed": "Use a verified exchange/authorized filing source; do not invent a URL from the syllables."
+    },
+    {
+      "id": "HT24",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P003",
+      "source_start_char": 2246,
+      "source_end_char": 2275,
+      "exact_excerpt": "20% से ज्यादा हमारे कोई स्टॉक",
+      "english_interpretation": "The opening explanation simplifies cash-market price-band behaviour.",
+      "disposition": "FACTUAL_QUALIFICATION_REQUIRED",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q19",
+        "DEP-Q27"
+      ],
+      "still_needed": "Use effective per-security price bands and dynamic ranges from official reference."
+    },
+    {
+      "id": "HT25",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P037",
+      "source_start_char": 36277,
+      "source_end_char": 36287,
+      "exact_excerpt": "6% जगह बची",
+      "english_interpretation": "Gap-day headroom is a rationale for waiting.",
+      "disposition": "ARITHMETIC_QUALIFICATION",
+      "affected_questions": [
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q29"
+      ],
+      "still_needed": "Room from entry is upper_band/entry-1, not a subtraction of percentage points."
+    },
+    {
+      "id": "HT26",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P028",
+      "source_start_char": 27339,
+      "source_end_char": 27391,
+      "exact_excerpt": "पोस्ट अर्निंग अनाउंसमेंट ड्रिफ्ट दैट मींस डिलेड डीपी",
+      "english_interpretation": "The speaker associates delayed EP with post-earnings-announcement drift.",
+      "disposition": "CONCEPTUAL_ANALOGY",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q36",
+        "DEP-Q54"
+      ],
+      "still_needed": "The analogy does not establish this entry method or transfer academic return estimates."
+    },
+    {
+      "id": "HT27",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P005",
+      "source_start_char": 4261,
+      "source_end_char": 4290,
+      "exact_excerpt": "गवर्नमेंट ने कवच स्कीम ल्च की",
+      "english_interpretation": "The HBL example attributes a new Kavach launch to the 2023 accident.",
+      "disposition": "HISTORICAL_CAUSALITY_CORRECTION",
+      "affected_questions": [
+        "DEP-Q06",
+        "DEP-Q49",
+        "DEP-Q50"
+      ],
+      "still_needed": "Official history predates 2023; verify actual contemporaneous catalyst rather than use this chronology."
+    },
+    {
+      "id": "HT28",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P007",
+      "source_start_char": 6335,
+      "source_end_char": 6343,
+      "exact_excerpt": "133% मूव",
+      "english_interpretation": "Selected large winners are teaching illustrations.",
+      "disposition": "ANECDOTE_NOT_BACKTEST",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53"
+      ],
+      "still_needed": "Reconstruct dates/adjustments/fills and include failures before measuring performance."
+    },
+    {
+      "id": "HT29",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P014",
+      "source_start_char": 13485,
+      "source_end_char": 13511,
+      "exact_excerpt": "आने वाले तीन से चार रिजल्ट",
+      "english_interpretation": "Persistence of subsequent good results is asserted qualitatively.",
+      "disposition": "UNVERIFIED_FORECAST",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q32",
+        "DEP-Q54"
+      ],
+      "still_needed": "Do not assume future fundamentals; re-evaluate each actual new release."
+    },
+    {
+      "id": "HT30",
+      "source_id": "USER-HINDI-DEP-01",
+      "source_paragraph": "P039",
+      "source_start_char": 38146,
+      "source_end_char": 38164,
+      "exact_excerpt": "टाई ट्रेन हो जाएगी",
+      "english_interpretation": "Tight-range readiness is described without a complete numerical entry grammar.",
+      "disposition": "UNRESOLVED_EXECUTION_RULE",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q22",
+        "DEP-Q30",
+        "DEP-Q40",
+        "DEP-Q55",
+        "DEP-Q58",
+        "DEP-Q60"
+      ],
+      "still_needed": "Breakout trigger, close-versus-intraday confirmation, expiry and full exits need explicit decisions."
+    }
+  ]
+}

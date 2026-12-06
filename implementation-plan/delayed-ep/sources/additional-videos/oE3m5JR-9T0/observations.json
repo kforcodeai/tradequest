@@ -1,0 +1,537 @@
+{
+  "as_of": "2026-11-09",
+  "source_id": "TM01",
+  "observations": [
+    {
+      "id": "TM-O01",
+      "source_id": "TM01",
+      "topic": "CONTEXT_AND_SHORTLIST",
+      "evidence_start_seconds": 41,
+      "evidence_end_seconds": 280,
+      "first_caption_index": 6,
+      "last_caption_index": 54,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o01",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q05",
+        "DEP-Q06",
+        "DEP-Q07"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "MT06"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O02",
+      "source_id": "TM01",
+      "topic": "ATTENTION_CAPACITY",
+      "evidence_start_seconds": 296,
+      "evidence_end_seconds": 460,
+      "first_caption_index": 57,
+      "last_caption_index": 94,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o02",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q11",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q37",
+        "DEP-Q45",
+        "DEP-Q48"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "MT06"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O03",
+      "source_id": "TM01",
+      "topic": "ENTRY_ANCHOR",
+      "evidence_start_seconds": 480,
+      "evidence_end_seconds": 600,
+      "first_caption_index": 98,
+      "last_caption_index": 121,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o03",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q22"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "MT01",
+        "MT07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O04",
+      "source_id": "TM01",
+      "topic": "INVALIDATE_PENDING_ENTRY",
+      "evidence_start_seconds": 1036,
+      "evidence_end_seconds": 1101,
+      "first_caption_index": 216,
+      "last_caption_index": 231,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o04",
+      "affected_questions": [
+        "DEP-Q12",
+        "DEP-Q19",
+        "DEP-Q20",
+        "DEP-Q41",
+        "DEP-Q42",
+        "DEP-Q44"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP08",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "MT02"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O05",
+      "source_id": "TM01",
+      "topic": "VOLUME_CLOCK_SCOPE",
+      "evidence_start_seconds": 1301,
+      "evidence_end_seconds": 1358,
+      "first_caption_index": 276,
+      "last_caption_index": 288,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o05",
+      "affected_questions": [
+        "DEP-Q10",
+        "DEP-Q21",
+        "DEP-Q38",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "MT01",
+        "MT07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O06",
+      "source_id": "TM01",
+      "topic": "STOP_METHOD_VARIANTS",
+      "evidence_start_seconds": 1380,
+      "evidence_end_seconds": 1395,
+      "first_caption_index": 292,
+      "last_caption_index": 295,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o06",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q28",
+        "DEP-Q40"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "MT01"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O07",
+      "source_id": "TM01",
+      "topic": "STOP_REVISION_EVIDENCE",
+      "evidence_start_seconds": 1780,
+      "evidence_end_seconds": 2005,
+      "first_caption_index": 383,
+      "last_caption_index": 428,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o07",
+      "affected_questions": [
+        "DEP-Q25",
+        "DEP-Q27",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q43"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "MT02",
+        "MT05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O08",
+      "source_id": "TM01",
+      "topic": "ROOM_BEFORE_COST_STOP",
+      "evidence_start_seconds": 2190,
+      "evidence_end_seconds": 2269,
+      "first_caption_index": 464,
+      "last_caption_index": 480,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o08",
+      "affected_questions": [
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q32",
+        "DEP-Q33"
+      ],
+      "decision_ids": [
+        "DP07"
+      ],
+      "acceptance_ids": [
+        "MT01",
+        "MT05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O09",
+      "source_id": "TM01",
+      "topic": "DIRECTION_CHANGE",
+      "evidence_start_seconds": 2700,
+      "evidence_end_seconds": 2840,
+      "first_caption_index": 572,
+      "last_caption_index": 603,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o09",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q28",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q36",
+        "DEP-Q41"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "MT03"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O10",
+      "source_id": "TM01",
+      "topic": "STRUCTURE_STRENGTH_LABELS",
+      "evidence_start_seconds": 3010,
+      "evidence_end_seconds": 3110,
+      "first_caption_index": 640,
+      "last_caption_index": 665,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o10",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q34"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "MT01",
+        "MT07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O11",
+      "source_id": "TM01",
+      "topic": "TRANCHE_AND_AVERAGE_RISK",
+      "evidence_start_seconds": 3154,
+      "evidence_end_seconds": 3455,
+      "first_caption_index": 676,
+      "last_caption_index": 743,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o11",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q35",
+        "DEP-Q38",
+        "DEP-Q43"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "MT04",
+        "MT05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O12",
+      "source_id": "TM01",
+      "topic": "OBJECTIVE_AND_EXIT_VERSION",
+      "evidence_start_seconds": 3550,
+      "evidence_end_seconds": 3650,
+      "first_caption_index": 762,
+      "last_caption_index": 785,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o12",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q33",
+        "DEP-Q54",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "MT01",
+        "MT08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O13",
+      "source_id": "TM01",
+      "topic": "ASPIRATIONS_NOT_ACCOUNT_POLICY",
+      "evidence_start_seconds": 3660,
+      "evidence_end_seconds": 3695,
+      "first_caption_index": 786,
+      "last_caption_index": 794,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o13",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "MT04",
+        "MT08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O14",
+      "source_id": "TM01",
+      "topic": "CAUSAL_MULTI_CANDIDATE_REPLAY",
+      "evidence_start_seconds": 3960,
+      "evidence_end_seconds": 4019,
+      "first_caption_index": 855,
+      "last_caption_index": 867,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o14",
+      "affected_questions": [
+        "DEP-Q39",
+        "DEP-Q47",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52",
+        "DEP-Q55",
+        "DEP-Q56",
+        "DEP-Q60"
+      ],
+      "decision_ids": [
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "MT06",
+        "MT07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O15",
+      "source_id": "TM01",
+      "topic": "DISCOVERY_VERSUS_ATTENTION",
+      "evidence_start_seconds": 4115,
+      "evidence_end_seconds": 4198,
+      "first_caption_index": 886,
+      "last_caption_index": 904,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o15",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q05",
+        "DEP-Q08",
+        "DEP-Q09",
+        "DEP-Q12"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "MT06"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O16",
+      "source_id": "TM01",
+      "topic": "OUTCOME_DEFINITIONS",
+      "evidence_start_seconds": 4260,
+      "evidence_end_seconds": 4368,
+      "first_caption_index": 916,
+      "last_caption_index": 936,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o16",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "MT08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O17",
+      "source_id": "TM01",
+      "topic": "LATE_ENTRY_AND_TIMEFRAME",
+      "evidence_start_seconds": 4840,
+      "evidence_end_seconds": 5015,
+      "first_caption_index": 1038,
+      "last_caption_index": 1076,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o17",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q17",
+        "DEP-Q20",
+        "DEP-Q34",
+        "DEP-Q38"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "MT01",
+        "MT07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TM-O18",
+      "source_id": "TM01",
+      "topic": "EVIDENCE_BEFORE_TIGHTENING",
+      "evidence_start_seconds": 5100,
+      "evidence_end_seconds": 5200,
+      "first_caption_index": 1092,
+      "last_caption_index": 1115,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "DAY0_WORKSHOP_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_POLICY",
+      "notes": "../../../11-tradetm-earnings-masterclass.md#tm-o18",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q42",
+        "DEP-Q55",
+        "DEP-Q57"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "MT01",
+        "MT05"
+      ],
+      "chart_prices_and_fills_verified": false
+    }
+  ]
+}

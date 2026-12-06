@@ -1,0 +1,10 @@
+{
+  "video_id": "1Li8jtUP6VI",
+  "url": "https://www.youtube.com/watch?v=1Li8jtUP6VI",
+  "requested_at_utc": "2026-11-15T12:44:55.991629+00:00",
+  "status": "SUCCESS",
+  "response_sha256": "3bb4cd96f3c0e84494cddf9417f07edbdc4d2c26c96f06c2d770abfbf6a3eb1c",
+  "response_bytes": 1556985,
+  "extracted_object": "video.json",
+  "raw_html_retained": false
+}

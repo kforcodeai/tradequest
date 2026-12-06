@@ -1,0 +1,13 @@
+{
+  "id": "SB02",
+  "url": "https://stockbee.blogspot.com/2023/05/episodic-pivots-delayed-entry.html",
+  "retrieved_on": "2026-11-09",
+  "videos": [
+    "Rm9f2E-mygM"
+  ],
+  "images": [],
+  "title": "Stockbee: Episodic Pivots Delayed Entry",
+  "body_text": "Episodic Pivots Delayed Entry\nMay 3, 2023\nShare:\nfunction pinIt()\n\t\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\t\tvar e = document.createElement('script');\n\t\t\t\t\t\t\t\t\t\t\te.setAttribute('type','text/javascript');\n\t\t\t\t\t\t\t\t\t\t\te.setAttribute('charset','UTF-8');\n\t\t\t\t\t\t\t\t\t\t\te.setAttribute('src','https://assets.pinterest.com/js/pinmarklet.js?r='+Math.random()*99999999);\n\t\t\t\t\t\t\t\t\t\t\tdocument.body.appendChild(e);\n\t\t\t\t\t\t\t\t\t\t\t}",
+  "page_sha256_at_retrieval": "03930215079602de73546b26ca84d7c7f6a0873293b08ba31d48475d21239a61",
+  "status": "POST_RETRIEVED"
+}

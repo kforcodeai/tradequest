@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "scope": "DESIGN_ONLY",
+  "components": [
+    {
+      "id": "RC01",
+      "name": "Evidence and data release service",
+      "responsibility": "Original objects, normalized releases, fetch receipts, revision lineage and data-quality verdicts",
+      "access": "Collectors may fetch authorized data; only release service commits immutable manifests",
+      "artifacts": [
+        "Objects",
+        "provider snapshots",
+        "checksums",
+        "DatasetRelease"
+      ],
+      "boundary": "Mutable broker caches are inputs; never the research authority",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC02",
+      "name": "Historical reference and accounting inputs",
+      "responsibility": "Instrument identity, sessions, actions, restrictions, cost and settlement schedules",
+      "access": "Reference curator proposes dated facts; validation service qualifies releases",
+      "artifacts": [
+        "InstrumentVersion",
+        "Session",
+        "Action",
+        "Restriction",
+        "CostSchedule"
+      ],
+      "boundary": "Unknown historical restrictions cannot be replaced by current values",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC03",
+      "name": "Ontology, feature and rule registry",
+      "responsibility": "Setup families, dimension specs, safe rule grammar and immutable profile versions",
+      "access": "Researchers propose; compiler and reviewers validate specifications",
+      "artifacts": [
+        "FeatureSpec",
+        "RuleProfile",
+        "Dimension",
+        "Decision"
+      ],
+      "boundary": "No discretionary narrative may become an executable predicate silently",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC04",
+      "name": "Population, event linkage and blind review",
+      "responsibility": "Complete discovery cohorts, event clusters, control matching and annotation packets",
+      "access": "Cohort builder cannot select by future outcome; reviewers cannot see hidden outcomes",
+      "artifacts": [
+        "CohortManifest",
+        "EventEpisode",
+        "Candidate",
+        "Annotation"
+      ],
+      "boundary": "Two discovery pipelines share identity and preserve excluded populations",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC05",
+      "name": "Point-in-time feature and context engine",
+      "responsibility": "Versioned feature snapshots with clocks and historical coverage",
+      "access": "Worker reads a permitted release partition and writes immutable computed artifacts",
+      "artifacts": [
+        "FeatureSnapshot",
+        "ContextState",
+        "FeatureAudit"
+      ],
+      "boundary": "Latest-known data and observed-at-date data are separate modes",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC06",
+      "name": "Rule compiler and decision planner",
+      "responsibility": "Causal profile evaluation, candidate ranking, intent generation and risk-policy decisions",
+      "access": "Pure deterministic decision functions; no I/O or broker calls",
+      "artifacts": [
+        "CompiledProfile",
+        "DecisionTrace",
+        "OrderIntent",
+        "Abstention"
+      ],
+      "boundary": "Unresolved fields block executable compilation instead of selecting a convenient default",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC07",
+      "name": "Execution and portfolio reference engine",
+      "responsibility": "Chronological simulation, fills, uncertainty bounds, cash, actions and shared exposure",
+      "access": "One deterministic reference ledger defines accepted semantics",
+      "artifacts": [
+        "FillEvidence",
+        "OrderState",
+        "Position",
+        "CashLedger",
+        "EpisodeLedger"
+      ],
+      "boundary": "Daily bars cannot prove queues or exact intrabar paths",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC08",
+      "name": "Measurement and diagnosis engine",
+      "responsibility": "Funnel, semantic accuracy, net economics, uncertainty, ablations and failure maps",
+      "access": "Computes results from committed ledgers; researcher cannot overwrite metrics",
+      "artifacts": [
+        "ResultEvidence",
+        "MetricDefinition",
+        "Comparison",
+        "FailureTag"
+      ],
+      "boundary": "Development analysis and protected evaluation have different access scopes",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC09",
+      "name": "Research memory and proposal workspace",
+      "responsibility": "Mechanisms, competing explanations, hypothesis ancestry, negative results and next questions",
+      "access": "Agent proposes typed records and bounded jobs; code proposals run only in sandbox",
+      "artifacts": [
+        "HypothesisSpec",
+        "ResearchNote",
+        "Proposal",
+        "Findings"
+      ],
+      "boundary": "No direct access to final outcomes, budgets, promotion state or broker credentials",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC10",
+      "name": "Experiment controller and durable scheduler",
+      "responsibility": "Trial preregistration, reservations, split access, job leases, exposure accounting and reproducibility",
+      "access": "Transactional authority for campaign state, budgets and job claims",
+      "artifacts": [
+        "Campaign",
+        "TrialSpec",
+        "Job",
+        "Exposure",
+        "RunManifest",
+        "Checkpoint"
+      ],
+      "boundary": "At-least-once tasks with idempotent commits; failures remain in history",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC11",
+      "name": "Independent evaluator and promotion controller",
+      "responsibility": "Protected final evaluation and signed, auditable accept/reject/inconclusive decisions",
+      "access": "Separate evaluator role and storage boundary; may refuse an invalid candidate",
+      "artifacts": [
+        "EvaluationReceipt",
+        "GateDecision",
+        "ChampionBundle"
+      ],
+      "boundary": "A second prompt with the same filesystem and credentials is not isolation",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC12",
+      "name": "Research console and case atlas",
+      "responsibility": "Review, provenance drilldown, coverage map, comparisons and reason-coded daily outputs",
+      "access": "Read projections; review actions via controller APIs; final data obey access scope",
+      "artifacts": [
+        "CaseView",
+        "ReviewTask",
+        "TrialBoard",
+        "Export"
+      ],
+      "boundary": "A chart view is an information exposure and is logged against its dataset partition",
+      "status": "PLANNED"
+    },
+    {
+      "id": "RC13",
+      "name": "Forward shadow and health monitor",
+      "responsibility": "New receipt capture, decision replay parity, freshness/drift alerts and deployment candidates",
+      "access": "Read-only market observation; signed champion only; no order route in research release",
+      "artifacts": [
+        "ShadowObservation",
+        "HealthIncident",
+        "DriftReview",
+        "ReleaseRollback"
+      ],
+      "boundary": "Monitoring may pause a release; changing a rule starts a new versioned research cycle",
+      "status": "PLANNED"
+    }
+  ],
+  "applies_to": "FULL"
+}

@@ -1,0 +1,13 @@
+{
+  "key": "yahoo_trent",
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/TRENT.NS?period1=1719705600&period2=1730419200&interval=1d&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:06:38.597462+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/TRENT.NS?period1=1719705600&period2=1730419200&interval=1d&events=div%2Csplits",
+  "bytes": 8285,
+  "sha256": "ba6d76f6245fcfc8ec2f9c81ba8b26798b96496bfbd168070986126b5fbe9c15",
+  "object_path": "objects/ba6d76f6245fcfc8ec2f9c81ba8b26798b96496bfbd168070986126b5fbe9c15",
+  "chart_error": null,
+  "bars": 86
+}

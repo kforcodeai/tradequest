@@ -1,0 +1,11 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/PERSISTENT.NS?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:13:58.474662+00:00",
+  "rights_status": "UNVERIFIED",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/PERSISTENT.NS?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "content_type": "application/json;charset=utf-8",
+  "sha256": "6ae8a82c852e989e0a2d30b3f67bd7ab1e11556e1caa8c1050342183ec096b2d",
+  "bytes": 52679,
+  "object_path": "objects/6ae8a82c852e989e0a2d30b3f67bd7ab1e11556e1caa8c1050342183ec096b2d"
+}

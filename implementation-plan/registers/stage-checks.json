@@ -1,0 +1,2090 @@
+{
+  "as_of": "2026-11-08",
+  "scope": "all_stage_card_bullets",
+  "checks": [
+    {
+      "id": "S00-C01",
+      "stage": 0,
+      "source": "workflow/build/stages/stage-00.md",
+      "source_check": "Choose the discovery population and thresholds before inspecting outcomes; retain all qualifying events, failures and untradeable names (W0.4, W0.13).",
+      "implementation": "Create an immutable cohort specification before loading outcomes: venue/universe, event kinds, gap bands, dates and exclusions. Store every discovery row and rejection, including failures and names untradeable for the selected account.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-00.md#s00-c01",
+      "acceptance_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T13",
+        "T37"
+      ]
+    },
+    {
+      "id": "S00-C02",
+      "stage": 0,
+      "source": "workflow/build/stages/stage-00.md",
+      "source_check": "Export meeting dates for discovery, then verify each actual filing and its publication/receipt time. A meeting-date match alone is not a confirmed earnings catalyst.",
+      "implementation": "Ingest board schedules as discovery records and actual announcements as evidence. Preserve reschedules, both-exchange copies, attachment hashes and revisions; ambiguous issuer/period matches enter a review queue.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-00.md#s00-c02",
+      "acceptance_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T13",
+        "T37"
+      ]
+    },
+    {
+      "id": "S00-C03",
+      "stage": 0,
+      "source": "workflow/build/stages/stage-00.md",
+      "source_check": "Map receipt time to the applicable exchange/security session calendar, including special sessions; keep during-session and delayed responses separate.",
+      "implementation": "Resolve publication/receipt against the effective security session calendar. Store first possible response and actual observed response separately; retain during-session and delayed-response cohorts.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-00.md#s00-c03",
+      "acceptance_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T13",
+        "T37"
+      ]
+    },
+    {
+      "id": "S00-C04",
+      "stage": 0,
+      "source": "workflow/build/stages/stage-00.md",
+      "source_check": "Store official open, comparable previous close and adjustment basis. Preserve indicative gaps separately; exclude mechanical corporate-action gaps from earnings labels.",
+      "implementation": "Normalize official open and comparable prior close with explicit corporate-action basis. Keep raw prices, indicative observations and special-auction/no-match flags so a mechanical gap cannot qualify silently.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-00.md#s00-c04",
+      "acceptance_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T13",
+        "T37"
+      ]
+    },
+    {
+      "id": "S00-C05",
+      "stage": 0,
+      "source": "workflow/build/stages/stage-00.md",
+      "source_check": "Build a study list with stable issuer/event IDs, revisions and provenance; log missing data and sample exclusions.",
+      "implementation": "Build event/candidate records keyed by issuer, listing, event and revision; emit a dataset manifest with source hashes, coverage counts and unresolved records. Optional CSV/watchlist exports point back to canonical IDs.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-00.md#s00-c05",
+      "acceptance_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T13",
+        "T37"
+      ]
+    },
+    {
+      "id": "S00-C06",
+      "stage": 0,
+      "source": "workflow/build/stages/stage-00.md",
+      "source_check": "Compute outcome labels only after their observation horizon completes; feed matured outcomes to S1.",
+      "implementation": "Run label jobs only after horizon sessions complete and required prices arrive. Save maturity/availability, missing/censored status and deterministic same-time ordering; publish matured labels to S1.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-00.md#s00-c06",
+      "acceptance_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T13",
+        "T37"
+      ]
+    },
+    {
+      "id": "S00-C07",
+      "stage": 0,
+      "source": "workflow/build/stages/stage-00.md",
+      "source_check": "Replay the full candidate population and portfolio constraints, then compare source variants separately (operating guide §§1, 7).",
+      "implementation": "Run portfolio replay from frozen manifests through the shared strategy engine and simulated adapter; compare source variants separately and export coverage/fill-assumption reports to S14.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-00.md#s00-c07",
+      "acceptance_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T13",
+        "T37"
+      ]
+    },
+    {
+      "id": "S01-C01",
+      "stage": 1,
+      "source": "workflow/build/stages/stage-01.md",
+      "source_check": "Load the selected policy, current market context and outstanding exposure; unknown required permission → watch-only.",
+      "implementation": "Load a complete research policy and current account snapshot. Resolve permission through one decision table; expose missing mandatory context and account uncertainty before ranking.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-01.md#s01-c01",
+      "acceptance_ids": [
+        "T03",
+        "T13",
+        "T14",
+        "T18",
+        "T38"
+      ]
+    },
+    {
+      "id": "S01-C02",
+      "stage": 1,
+      "source": "workflow/build/stages/stage-01.md",
+      "source_check": "Use the season calendar as context. The illustrated October–November window and 4–5 winners are source observations, not automatic entry permission (W1.4).",
+      "implementation": "Create season workload observations from scheduled and actual filings. Treat quarter windows as context and preserve issuer fiscal-year differences rather than fabricating release dates.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-01.md#s01-c02",
+      "acceptance_ids": [
+        "T03",
+        "T13",
+        "T14",
+        "T18",
+        "T38"
+      ]
+    },
+    {
+      "id": "S01-C03",
+      "stage": 1,
+      "source": "workflow/build/stages/stage-01.md",
+      "source_check": "For the proposed S1 measure, use the last ten fully matured Day-5 outcomes; pending events are neither wins nor failures (W1.5).",
+      "implementation": "Subscribe to matured outcome events and build the selected ten-event experimental window. Pending Day-5 rows do not enter either numerator or denominator; Q187 is a different feature version.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-01.md#s01-c03",
+      "acceptance_ids": [
+        "T03",
+        "T13",
+        "T14",
+        "T18",
+        "T38"
+      ]
+    },
+    {
+      "id": "S01-C04",
+      "stage": 1,
+      "source": "workflow/build/stages/stage-01.md",
+      "source_check": "Record successes, denominator, sector concentration and availability time; do not use the speakers' ~80% failure claim as a measured baseline.",
+      "implementation": "Publish successes, denominator, sector/issuer concentration, input IDs and available-at. Never initialize the counter from a speaker-reported success/failure rate.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-01.md#s01-c04",
+      "acceptance_ids": [
+        "T03",
+        "T13",
+        "T14",
+        "T18",
+        "T38"
+      ]
+    },
+    {
+      "id": "S01-C05",
+      "stage": 1,
+      "source": "workflow/build/stages/stage-01.md",
+      "source_check": "Opening anticipation requires its own specified/tested variant and S8–S10 checks. A season count cannot authorise it alone.",
+      "implementation": "Evaluate opening anticipation only under its own variant plus S8–S10. A successful season flag may be one input but cannot be the complete permission rule.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-01.md#s01-c05",
+      "acceptance_ids": [
+        "T03",
+        "T13",
+        "T14",
+        "T18",
+        "T38"
+      ]
+    },
+    {
+      "id": "S01-C06",
+      "stage": 1,
+      "source": "workflow/build/stages/stage-01.md",
+      "source_check": "Set the day's risk permission and capacity before ranking names. Refresh when the declared review event occurs.",
+      "implementation": "Emit a dated context/permission snapshot and next-review trigger. A downgrade inhibits specified new risk and requests declared management review, not an untested blanket liquidation.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-01.md#s01-c06",
+      "acceptance_ids": [
+        "T03",
+        "T13",
+        "T14",
+        "T18",
+        "T38"
+      ]
+    },
+    {
+      "id": "S01-C07",
+      "stage": 1,
+      "source": "workflow/build/stages/stage-01.md",
+      "source_check": "Light session → replay drills; busy session → same gates, fewer candidates if attention or execution capacity is full.",
+      "implementation": "Measure active candidate/position workload. On light days offer replay; on overloaded days reduce new candidate attention and log skips while retaining all exposure monitoring.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-01.md#s01-c07",
+      "acceptance_ids": [
+        "T03",
+        "T13",
+        "T14",
+        "T18",
+        "T38"
+      ]
+    },
+    {
+      "id": "S02-C01",
+      "stage": 2,
+      "source": "workflow/build/stages/stage-02.md",
+      "source_check": "Pull filings since the last completed review, including weekend and late releases; record publication, receipt and revision times.",
+      "implementation": "Read the filing cursor since the previous completed review with overlap/deduplication, including weekends and midnight releases. Save a review watermark independent of provider polling watermark.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-02.md#s02-c01",
+      "acceptance_ids": [
+        "T01",
+        "T05",
+        "T12",
+        "T15",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "id": "S02-C02",
+      "stage": 2,
+      "source": "workflow/build/stages/stage-02.md",
+      "source_check": "Check identity, current eligibility, band and liquidity separately; cap alone cannot identify a circuit band.",
+      "implementation": "Resolve instrument and effective eligibility; evaluate market cap, band, surveillance and liquidity separately. Research records remain retained when account execution is excluded.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-02.md#s02-c02",
+      "acceptance_ids": [
+        "T01",
+        "T05",
+        "T12",
+        "T15",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "id": "S02-C03",
+      "stage": 2,
+      "source": "workflow/build/stages/stage-02.md",
+      "source_check": "Read comparable revenue, operating profit and EPS plus the actual filing where required; investigate one-offs and seasonal/base effects (S6).",
+      "implementation": "Invoke S6 on comparable financial statements and record evidence/units/scope; route material anomalies or missing required facts to human review without blocking unrelated issuers.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-02.md#s02-c03",
+      "acceptance_ids": [
+        "T01",
+        "T05",
+        "T12",
+        "T15",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "id": "S02-C04",
+      "stage": 2,
+      "source": "workflow/build/stages/stage-02.md",
+      "source_check": "Classify pre-event technical context using data available by the review time (S5).",
+      "implementation": "Invoke S5 on bars available at the evening cutoff. Store lookback endpoints and adjustment version; tomorrow's open/volume cannot be used.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-02.md#s02-c04",
+      "acceptance_ids": [
+        "T01",
+        "T05",
+        "T12",
+        "T15",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "id": "S02-C05",
+      "stage": 2,
+      "source": "workflow/build/stages/stage-02.md",
+      "source_check": "Rank with the single proposed ordering in operating guide §4; evening ranks remain provisional.",
+      "implementation": "Rank reviewed feasible candidates using the common ranker. Store the provisional ranking snapshot, unknown-feature handling and alternative ranks for later research.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-02.md#s02-c05",
+      "acceptance_ids": [
+        "T01",
+        "T05",
+        "T12",
+        "T15",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "id": "S02-C06",
+      "stage": 2,
+      "source": "workflow/build/stages/stage-02.md",
+      "source_check": "Record entry variant, intended holding branch, missing inputs and the next review event; no forced trade to fill the tile quota.",
+      "implementation": "Create one candidate plan with proposed entry/management versions, scenarios, bias evidence, missing inputs and refresh conditions. Cached size estimates are explicitly provisional.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-02.md#s02-c06",
+      "acceptance_ids": [
+        "T01",
+        "T05",
+        "T12",
+        "T15",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "id": "S02-C07",
+      "stage": 2,
+      "source": "workflow/build/stages/stage-02.md",
+      "source_check": "Keep during-session events and prior EP pullbacks on their own watchlists; include late filings in the next review, not only at 09:08.",
+      "implementation": "Route during-session releases and earlier catalysts into distinct family-watch states with their own age/expiry rules. Late arrivals produce new revisions rather than silently changing the evening list.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-02.md#s02-c07",
+      "acceptance_ids": [
+        "T01",
+        "T05",
+        "T12",
+        "T15",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "id": "S02-C08",
+      "stage": 2,
+      "source": "workflow/build/stages/stage-02.md",
+      "source_check": "Refresh S3/S4 against the actual auction and current state before any order.",
+      "implementation": "Publish the evening view to S3/S4; on official-open or material evidence change invalidate affected hypotheses and rerun required checks before any signal can reach execution.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-02.md#s02-c08",
+      "acceptance_ids": [
+        "T01",
+        "T05",
+        "T12",
+        "T15",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "id": "S03-C01",
+      "stage": 3,
+      "source": "workflow/build/stages/stage-03.md",
+      "source_check": "Refresh filings and receipt times since the last review, including Sunday, holidays and late-night releases.",
+      "implementation": "Refresh filings beyond the last reviewed watermark, including Sunday/holiday and overnight releases; separately report unprocessed versus unreviewed backlogs.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-03.md#s03-c01",
+      "acceptance_ids": [
+        "T03",
+        "T05",
+        "T08",
+        "T09",
+        "T25",
+        "T34"
+      ]
+    },
+    {
+      "id": "S03-C02",
+      "stage": 3,
+      "source": "workflow/build/stages/stage-03.md",
+      "source_check": "Classify post-close, pre-open and during-session events. Keep the original event timing when tracking a later gap or follow-through.",
+      "implementation": "Classify source timing using publication/receipt and the session profile; a next-day response never rewrites a during-session event into post-close news.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-03.md#s03-c02",
+      "acceptance_ids": [
+        "T03",
+        "T05",
+        "T08",
+        "T09",
+        "T25",
+        "T34"
+      ]
+    },
+    {
+      "id": "S03-C03",
+      "stage": 3,
+      "source": "workflow/build/stages/stage-03.md",
+      "source_check": "Verify the security's venue, series, band, tick, surveillance and broker/account eligibility; unknown required status → watch-only.",
+      "implementation": "Validate venue, series, tick/lot, limits, surveillance and account restrictions. Missing required identity/status quarantines the listing and gives a reason/next-refresh action.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-03.md#s03-c03",
+      "acceptance_ids": [
+        "T03",
+        "T05",
+        "T08",
+        "T09",
+        "T25",
+        "T34"
+      ]
+    },
+    {
+      "id": "S03-C04",
+      "stage": 3,
+      "source": "workflow/build/stages/stage-03.md",
+      "source_check": "Reconcile open positions, working orders, protection, cash and reservations before new candidates.",
+      "implementation": "Reconcile all existing positions, pending entries/exits, conditional triggers, valid protection, cash and reservations before admitting new risk. Import manual trades and unresolved prior-session incidents.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-03.md#s03-c04",
+      "acceptance_ids": [
+        "T03",
+        "T05",
+        "T08",
+        "T09",
+        "T25",
+        "T34"
+      ]
+    },
+    {
+      "id": "S03-C05",
+      "stage": 3,
+      "source": "workflow/build/stages/stage-03.md",
+      "source_check": "Check earlier EPs for continuation and reset structures separately; a Day-0-low breach is not a universal deletion from reset research.",
+      "implementation": "Refresh family watches with new completed bars; continuation invalidation, reset eligibility and expiry are separate transitions. Preserve held-position management.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-03.md#s03-c05",
+      "acceptance_ids": [
+        "T03",
+        "T05",
+        "T08",
+        "T09",
+        "T25",
+        "T34"
+      ]
+    },
+    {
+      "id": "S03-C06",
+      "stage": 3,
+      "source": "workflow/build/stages/stage-03.md",
+      "source_check": "Prepare tiles, policy and sizing inputs. Any auction entry takes its own S8–S10 route before submission; a 4–5-winner count is insufficient.",
+      "implementation": "Load selected policies, cached features and a stable tile workspace. Any proposed anticipation order calls S8–S10 independently; no pre-open UI shortcut submits it.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-03.md#s03-c06",
+      "acceptance_ids": [
+        "T03",
+        "T05",
+        "T08",
+        "T09",
+        "T25",
+        "T34"
+      ]
+    },
+    {
+      "id": "S03-C07",
+      "stage": 3,
+      "source": "workflow/build/stages/stage-03.md",
+      "source_check": "Use the dated session profile. An indicative price is not a final opening print; await the published auction result for confirmation entries.",
+      "implementation": "Subscribe to session/auction status and label prices indicative until final evidence arrives. Validate broker AMO/auction state; accepted instructions are not fills.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-03.md#s03-c07",
+      "acceptance_ids": [
+        "T03",
+        "T05",
+        "T08",
+        "T09",
+        "T25",
+        "T34"
+      ]
+    },
+    {
+      "id": "S03-C08",
+      "stage": 3,
+      "source": "workflow/build/stages/stage-03.md",
+      "source_check": "Hand refreshed candidates and missing-data flags to S4; do not assume an AMO was accepted or filled.",
+      "implementation": "Publish morning candidate revisions and a health/missingness summary to S4. If account reconciliation fails, discovery may continue visibly while new-order generation remains inhibited.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-03.md#s03-c08",
+      "acceptance_ids": [
+        "T03",
+        "T05",
+        "T08",
+        "T09",
+        "T25",
+        "T34"
+      ]
+    },
+    {
+      "id": "S04-C01",
+      "stage": 4,
+      "source": "workflow/build/stages/stage-04.md",
+      "source_check": "Sort the eligible universe by indicative gap, then refresh using the official auction result or first continuous print if no auction price exists.",
+      "implementation": "Persist an eligible-universe indicative-gap snapshot, then rebuild on published auction result. Use an explicit first-continuous-print path for securities without an auction price; label it separately.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-04.md#s04-c01",
+      "acceptance_ids": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T12",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "id": "S04-C02",
+      "stage": 4,
+      "source": "workflow/build/stages/stage-04.md",
+      "source_check": "Apply the selected variant's gap band consistently. The MC 3–10% working band, 2–2.5% exceptions and >10% experiments remain separate policies.",
+      "implementation": "Apply the single selected gap-band formula and price basis with exact equality rules. Keep alternative thresholds and oversized gaps as tagged research cohorts rather than changing rules to fill tiles.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-04.md#s04-c02",
+      "acceptance_ids": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T12",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "id": "S04-C03",
+      "stage": 4,
+      "source": "workflow/build/stages/stage-04.md",
+      "source_check": "Check executable liquidity for intended quantity, then technical context; tiny or stale prints cannot qualify a usable gap.",
+      "implementation": "Check current quote quality and quantity-sensitive liquidity, then invoke cached S5 context. Stale/tiny prints cannot qualify a tradable opening opportunity.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-04.md#s04-c03",
+      "acceptance_ids": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T12",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "id": "S04-C04",
+      "stage": 4,
+      "source": "workflow/build/stages/stage-04.md",
+      "source_check": "Verify required catalyst evidence. Optional detailed earnings analysis may be deferred; an unverified catalyst cannot be labelled a verified earnings EP.",
+      "implementation": "Authenticate required catalyst evidence from the event registry. Detailed fundamentals may be optional, but unknown earnings evidence cannot become verified earnings merely because time is short.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-04.md#s04-c04",
+      "acceptance_ids": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T12",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "id": "S04-C05",
+      "stage": 4,
+      "source": "workflow/build/stages/stage-04.md",
+      "source_check": "Record each keep, skip, unknown and later-entry route with its decision time.",
+      "implementation": "Persist keep/reject/unknown/defer decisions with reason codes, snapshot and next-review event. Retain scan rows outside displayed top-N to measure selection and capacity bias.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-04.md#s04-c05",
+      "acceptance_ids": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T12",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "id": "S04-C06",
+      "stage": 4,
+      "source": "workflow/build/stages/stage-04.md",
+      "source_check": "A steep run-up or unresolved overhead obstacle follows the chosen variant's rule; send deferred names to S13.",
+      "implementation": "Send structurally deferred candidates to S13 with original reason and event budget linkage; actual ineligibility remains enforced on every future attempt.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-04.md#s04-c06",
+      "acceptance_ids": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T12",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "id": "S04-C07",
+      "stage": 4,
+      "source": "workflow/build/stages/stage-04.md",
+      "source_check": "Define no order at this stage. S9 specifies the trigger and S10 validates price, stop, quantity and resources before submission.",
+      "implementation": "Emit candidate states only. Entry geometry belongs to S9, and every order including a resting conditional must pass S10 afterward.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-04.md#s04-c07",
+      "acceptance_ids": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T12",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "id": "S04-C08",
+      "stage": 4,
+      "source": "workflow/build/stages/stage-04.md",
+      "source_check": "Use the same ranker as S2/S7; return only as many tiles as attention and execution capacity permit.",
+      "implementation": "Publish the common-ranker view capped by configured attention capacity. Open positions and pending orders remain on separate always-monitored projections even if their tiles are hidden.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-04.md#s04-c08",
+      "acceptance_ids": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T12",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "id": "S05-C01",
+      "stage": 5,
+      "source": "workflow/build/stages/stage-05.md",
+      "source_check": "Use prior completed bars for pre-event context; record data time, lookback and corporate-action adjustment.",
+      "implementation": "Read only bars whose completed intervals and receipts precede the requested as-of time. Pin corporate-action basis, listing-history treatment and lookback endpoints.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-05.md#s05-c01",
+      "acceptance_ids": [
+        "T06",
+        "T07",
+        "T18",
+        "T19",
+        "T36"
+      ]
+    },
+    {
+      "id": "S05-C02",
+      "stage": 5,
+      "source": "workflow/build/stages/stage-05.md",
+      "source_check": "Classify neglect/base, mild trend and steep recent run-up/downtrend using the selected definitions; source adjectives alone are not executable thresholds.",
+      "implementation": "Compute return/slope/range/turnover features and collect reviewed neglect/base/trend labels. Require explicit definitions for steepness and missing/short-history behaviour.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-05.md#s05-c02",
+      "acceptance_ids": [
+        "T06",
+        "T07",
+        "T18",
+        "T19",
+        "T36"
+      ]
+    },
+    {
+      "id": "S05-C03",
+      "stage": 5,
+      "source": "workflow/build/stages/stage-05.md",
+      "source_check": "Apply the chosen Day-0 variant's exclusions; retain deferred candidates for later S13 evaluation.",
+      "implementation": "Apply selected variant exclusions with separate reject/defer/unknown outcomes; route eligible deferrals to family research without claiming their later trade will succeed.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-05.md#s05-c03",
+      "acceptance_ids": [
+        "T06",
+        "T07",
+        "T18",
+        "T19",
+        "T36"
+      ]
+    },
+    {
+      "id": "S05-C04",
+      "stage": 5,
+      "source": "workflow/build/stages/stage-05.md",
+      "source_check": "Treat ATH, overhead room, MA position and base depth as recorded context unless policy explicitly makes them gates.",
+      "implementation": "Calculate ATH, causal pivot/supply distances, base depth and MA position as components. Treat them as ranking context unless the selected manifest explicitly makes them gates.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-05.md#s05-c04",
+      "acceptance_ids": [
+        "T06",
+        "T07",
+        "T18",
+        "T19",
+        "T36"
+      ]
+    },
+    {
+      "id": "S05-C05",
+      "stage": 5,
+      "source": "workflow/build/stages/stage-05.md",
+      "source_check": "Keep the strong-run-up exception as a separately tested variant; do not invent an exception after price runs.",
+      "implementation": "Represent run-up/surprise exceptions as separately identified experiments using contemporaneous expectations. A later rally cannot create an exception retroactively.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-05.md#s05-c05",
+      "acceptance_ids": [
+        "T06",
+        "T07",
+        "T18",
+        "T19",
+        "T36"
+      ]
+    },
+    {
+      "id": "S05-C06",
+      "stage": 5,
+      "source": "workflow/build/stages/stage-05.md",
+      "source_check": "Record daily versus intraday MA timeframe and type. The pyramid discussion around the daily 10 MA is distinct from the 1-minute trail.",
+      "implementation": "Version each indicator's period/type/timeframe/warm-up and comparison clock. Keep daily ten-period add context independent of minute-ten-period trailing features.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-05.md#s05-c06",
+      "acceptance_ids": [
+        "T06",
+        "T07",
+        "T18",
+        "T19",
+        "T36"
+      ]
+    },
+    {
+      "id": "S05-C07",
+      "stage": 5,
+      "source": "workflow/build/stages/stage-05.md",
+      "source_check": "Use operating guide §4 for ranking; remove duplicate binary scores and do not let an unknown feature become zero.",
+      "implementation": "Return a feature bundle and documented context grade to the shared ranker; do not create a second binary score or convert unknown indicators into favourable zeros.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-05.md#s05-c07",
+      "acceptance_ids": [
+        "T06",
+        "T07",
+        "T18",
+        "T19",
+        "T36"
+      ]
+    },
+    {
+      "id": "S05-C08",
+      "stage": 5,
+      "source": "workflow/build/stages/stage-05.md",
+      "source_check": "Preserve debated cases and skip reasons for review, including Muthoot-type misses.",
+      "implementation": "Archive reviewed ambiguous cases and rejected opportunities with chart/data snapshots. Use blinded evaluation to investigate missed Muthoot-like cases, not to relabel prior decisions.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-05.md#s05-c08",
+      "acceptance_ids": [
+        "T06",
+        "T07",
+        "T18",
+        "T19",
+        "T36"
+      ]
+    },
+    {
+      "id": "S06-C01",
+      "stage": 6,
+      "source": "workflow/build/stages/stage-06.md",
+      "source_check": "Verify filing identity, period, receipt time, units and consolidated/standalone basis before comparing results.",
+      "implementation": "Resolve issuer, reporting period/length, consolidated/standalone basis, currency and units from the actual received filing. Preserve page/table evidence and original raw facts.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-06.md#s06-c01",
+      "acceptance_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "S06-C02",
+      "stage": 6,
+      "source": "workflow/build/stages/stage-06.md",
+      "source_check": "Record raw revenue, operating profit, PAT and EPS; reconcile exceptional items, tax effects and share-count changes.",
+      "implementation": "Extract revenue, operating profit, PAT and EPS plus exceptional/tax/share-count bridges where applicable. Prefer structured data; PDF text and OCR produce draft facts with per-field validation.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-06.md#s06-c02",
+      "acceptance_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "S06-C03",
+      "stage": 6,
+      "source": "workflow/build/stages/stage-06.md",
+      "source_check": "For positive comparable bases, compute QoQ and YoY; use sign-transition labels for zero/negative bases, not misleading growth percentages.",
+      "implementation": "Compute comparable positive-base QoQ/YoY growth deterministically. Preserve zero/negative bases as sign transitions and absolute values, and distinguish quarter from year-to-date/derived fourth quarter.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-06.md#s06-c03",
+      "acceptance_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "S06-C04",
+      "stage": 6,
+      "source": "workflow/build/stages/stage-06.md",
+      "source_check": "Check like-quarter seasonality and sector-appropriate metrics; the industrial earnings chain does not fit every financial business.",
+      "implementation": "Use same-quarter history for seasonality and sector-specific schemas for financial/other businesses. Missing required comparable periods enter review rather than an invented growth value.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-06.md#s06-c04",
+      "acceptance_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "S06-C05",
+      "stage": 6,
+      "source": "workflow/build/stages/stage-06.md",
+      "source_check": "Separate reported growth from surprise versus contemporaneous expectations; missing expectations remain unknown.",
+      "implementation": "Link pre-release guidance/consensus snapshots only when metric/period/basis match; otherwise surprise remains unknown. Price run-up is a separate context feature.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-06.md#s06-c05",
+      "acceptance_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "S06-C06",
+      "stage": 6,
+      "source": "workflow/build/stages/stage-06.md",
+      "source_check": "Tag preferred, neutral, suspect or unknown with evidence. A source's allegation of window dressing is not a verified finding about an issuer.",
+      "implementation": "Emit preferred/neutral/investigate/unknown with fact-level evidence and reviewer provenance. Investigate means unresolved reconciliation, not an allegation of manipulation.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-06.md#s06-c06",
+      "acceptance_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "S06-C07",
+      "stage": 6,
+      "source": "workflow/build/stages/stage-06.md",
+      "source_check": "Detailed fundamentals may be optional in a selected price-only variant; required earnings-catalyst evidence cannot be skipped for lack of time.",
+      "implementation": "Apply the selected variant's required evidence set. A price-only candidate can omit detailed analysis only within its own declared classification; earnings verification remains a separate fact.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-06.md#s06-c07",
+      "acceptance_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "S06-C08",
+      "stage": 6,
+      "source": "workflow/build/stages/stage-06.md",
+      "source_check": "Feed the tag into the common ranker; illustrative growth percentages, P/E and IPO age are not automatic execution gates.",
+      "implementation": "Send financial components to the common ranker and bias card. P/E, listing age and illustrative growth chains stay preferences/experiments until a policy explicitly selects them.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-06.md#s06-c08",
+      "acceptance_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T15",
+        "T16",
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "S07-C01",
+      "stage": 7,
+      "source": "workflow/build/stages/stage-07.md",
+      "source_check": "Tile candidates within attention capacity; distinguish a completed opening bar from a still-forming bar.",
+      "implementation": "Render selected candidates in a stable grid with bar completion, data age, setup state and missingness badges. Distinguish still-forming price from completed-bar evidence.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-07.md#s07-c01",
+      "acceptance_ids": [
+        "T10",
+        "T11",
+        "T18",
+        "T24",
+        "T27",
+        "T29"
+      ]
+    },
+    {
+      "id": "S07-C02",
+      "stage": 7,
+      "source": "workflow/build/stages/stage-07.md",
+      "source_check": "Update context and execution feasibility using only currently available information; use operating guide §4 for ties.",
+      "implementation": "Refresh context and standalone feasible quantity from a versioned snapshot; use common-ranker order and preserve changes at each actual decision time.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-07.md#s07-c02",
+      "acceptance_ids": [
+        "T10",
+        "T11",
+        "T18",
+        "T24",
+        "T27",
+        "T29"
+      ]
+    },
+    {
+      "id": "S07-C03",
+      "stage": 7,
+      "source": "workflow/build/stages/stage-07.md",
+      "source_check": "Select no more candidates than available cash, risk, liquidity and monitoring capacity allow. Three or four bids was a personal example.",
+      "implementation": "Limit proposed new entries by cash/risk/liquidity and available monitoring, not by the source example of three or four bids. Keep capacity-skipped candidates for review.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-07.md#s07-c03",
+      "acceptance_ids": [
+        "T10",
+        "T11",
+        "T18",
+        "T24",
+        "T27",
+        "T29"
+      ]
+    },
+    {
+      "id": "S07-C04",
+      "stage": 7,
+      "source": "workflow/build/stages/stage-07.md",
+      "source_check": "A dead tile may leave active attention; cancel/reconcile any pending entry before assuming no exposure.",
+      "implementation": "A dead/expired tile requests entry cancellation where applicable; reconcile before marking no exposure. Remove attention independently of event retention and held positions.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-07.md#s07-c04",
+      "acceptance_ids": [
+        "T10",
+        "T11",
+        "T18",
+        "T24",
+        "T27",
+        "T29"
+      ]
+    },
+    {
+      "id": "S07-C05",
+      "stage": 7,
+      "source": "workflow/build/stages/stage-07.md",
+      "source_check": "Existing positions and working orders retain reservations until reconciled; simultaneous triggers require an atomic resource decision.",
+      "implementation": "Send simultaneous signals through serialized account allocation with deterministic tie/batch policy. Working orders retain cash/risk until conclusively resolved.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-07.md#s07-c05",
+      "acceptance_ids": [
+        "T10",
+        "T11",
+        "T18",
+        "T24",
+        "T27",
+        "T29"
+      ]
+    },
+    {
+      "id": "S07-C06",
+      "stage": 7,
+      "source": "workflow/build/stages/stage-07.md",
+      "source_check": "Stops at cost still need protection, exposure and incident monitoring. They do not release all risk capacity.",
+      "implementation": "Keep protection/position/incident monitoring for stop-at-cost trades outside the limited tile list. Reduce visual attention only when monitoring remains functional.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-07.md#s07-c06",
+      "acceptance_ids": [
+        "T10",
+        "T11",
+        "T18",
+        "T24",
+        "T27",
+        "T29"
+      ]
+    },
+    {
+      "id": "S07-C07",
+      "stage": 7,
+      "source": "workflow/build/stages/stage-07.md",
+      "source_check": "MC does not rank on RVOL; continue checking liquidity and feed quality.",
+      "implementation": "Respect the MC ranker without RVOL while still checking executable participation and feed health. Alternative volume variants require separate research configuration.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-07.md#s07-c07",
+      "acceptance_ids": [
+        "T10",
+        "T11",
+        "T18",
+        "T24",
+        "T27",
+        "T29"
+      ]
+    },
+    {
+      "id": "S07-C08",
+      "stage": 7,
+      "source": "workflow/build/stages/stage-07.md",
+      "source_check": "Snapshot each actual decision time. A 09:20 review cannot justify an earlier 09:16 order with later bars.",
+      "implementation": "Persist snapshots at actual signal/action times plus optional 09:20 review snapshot. Review uses the earlier decision's inputs, never a later grid image.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-07.md#s07-c08",
+      "acceptance_ids": [
+        "T10",
+        "T11",
+        "T18",
+        "T24",
+        "T27",
+        "T29"
+      ]
+    },
+    {
+      "id": "S08-C01",
+      "stage": 8,
+      "source": "workflow/build/stages/stage-08.md",
+      "source_check": "Record entry variant and management version before submission: initial stop, trailing condition/timeframe, partials, carry and final exit.",
+      "implementation": "Require entry variant plus management version, initial stop model, trailing clock/conditions, partials, carry and final exit on each attempt proposal. Validate compatibility and all required parameters.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-08.md#s08-c01",
+      "acceptance_ids": [
+        "T18",
+        "T30",
+        "T32",
+        "T36",
+        "T40"
+      ]
+    },
+    {
+      "id": "S08-C02",
+      "stage": 8,
+      "source": "workflow/build/stages/stage-08.md",
+      "source_check": "A named bias is evidence to record; it does not itself authorise a wider stop, larger size or overnight carry.",
+      "implementation": "Record a dated bias statement with evidence and reviewer identity. Bias supplies context but cannot alter permitted size, stop or carry outside the selected package.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-08.md#s08-c02",
+      "acceptance_ids": [
+        "T18",
+        "T30",
+        "T32",
+        "T36",
+        "T40"
+      ]
+    },
+    {
+      "id": "S08-C03",
+      "stage": 8,
+      "source": "workflow/build/stages/stage-08.md",
+      "source_check": "Keep fast-cost, reclaimed-pullback and wider-hold management as separate experiments; do not combine them opportunistically.",
+      "implementation": "Expose fast-cost, reclaimed-pullback and wider-hold variants as separate complete selections. Prevent opportunistic switching after price movement.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-08.md#s08-c03",
+      "acceptance_ids": [
+        "T18",
+        "T30",
+        "T32",
+        "T36",
+        "T40"
+      ]
+    },
+    {
+      "id": "S08-C04",
+      "stage": 8,
+      "source": "workflow/build/stages/stage-08.md",
+      "source_check": "Hybrid partials are unspecified in MC. Select them explicitly; the no-partials example belongs to Shubham's magnitude trade.",
+      "implementation": "Make hybrid partial quantity/rounding and core rules explicit. Preserve Shubham no-partials as one source-specific option, not an inherited universal default.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-08.md#s08-c04",
+      "acceptance_ids": [
+        "T18",
+        "T30",
+        "T32",
+        "T36",
+        "T40"
+      ]
+    },
+    {
+      "id": "S08-C05",
+      "stage": 8,
+      "source": "workflow/build/stages/stage-08.md",
+      "source_check": "Mark day-trade-only versus carry-eligible before entry. Carry eligibility still requires the S12 checks.",
+      "implementation": "Freeze day-trade-only or carry-eligible before reservation. Carry-eligible is still conditional on S12 setup/funding/stress/protection at the cutoff.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-08.md#s08-c05",
+      "acceptance_ids": [
+        "T18",
+        "T30",
+        "T32",
+        "T36",
+        "T40"
+      ]
+    },
+    {
+      "id": "S08-C06",
+      "stage": 8,
+      "source": "workflow/build/stages/stage-08.md",
+      "source_check": "Match monitoring needs to the trader/account's available attention and broker capabilities.",
+      "implementation": "Validate monitoring requirements against operator availability and actual broker capabilities. An unsupported or unmonitorable package cannot reach order intent.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-08.md#s08-c06",
+      "acceptance_ids": [
+        "T18",
+        "T30",
+        "T32",
+        "T36",
+        "T40"
+      ]
+    },
+    {
+      "id": "S08-C07",
+      "stage": 8,
+      "source": "workflow/build/stages/stage-08.md",
+      "source_check": "Missing package or mandate value → watch-only; no default conversion to velocity.",
+      "implementation": "Return WATCH_ONLY with required missing fields when a package or mandate is incomplete. The absence of bias does not choose velocity automatically.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-08.md#s08-c07",
+      "acceptance_ids": [
+        "T18",
+        "T30",
+        "T32",
+        "T36",
+        "T40"
+      ]
+    },
+    {
+      "id": "S08-C08",
+      "stage": 8,
+      "source": "workflow/build/stages/stage-08.md",
+      "source_check": "New conviction can inform a separately evaluated add or attempt; it cannot rewrite the original risk plan.",
+      "implementation": "Allow later conviction to generate a fresh reviewed add/attempt proposal through S8–S10. Preserve original attempt version and event/account risk history.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-08.md#s08-c08",
+      "acceptance_ids": [
+        "T18",
+        "T30",
+        "T32",
+        "T36",
+        "T40"
+      ]
+    },
+    {
+      "id": "S09-C01",
+      "stage": 9,
+      "source": "workflow/build/stages/stage-09.md",
+      "source_check": "Choose the trigger from the selected entry variant; record bar interval, completion rule, level and data receipt time.",
+      "implementation": "Instantiate the selected trigger state machine with bar interval, completion clock, anchor, tick offset, maximum fill, expiry and cancellation conditions. Emit setup readiness separately from a price crossing.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-09.md#s09-c01",
+      "acceptance_ids": [
+        "T08",
+        "T11",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25"
+      ]
+    },
+    {
+      "id": "S09-C02",
+      "stage": 9,
+      "source": "workflow/build/stages/stage-09.md",
+      "source_check": "For completed-bar confirmation, wait until the bar is available. An intrabar trigger is a separate experiment.",
+      "implementation": "For completed-bar logic, wait for interval completion and validated receipt. Keep intrabar observations in a separately enabled variant without borrowing the final bar.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-09.md#s09-c02",
+      "acceptance_ids": [
+        "T08",
+        "T11",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25"
+      ]
+    },
+    {
+      "id": "S09-C03",
+      "stage": 9,
+      "source": "workflow/build/stages/stage-09.md",
+      "source_check": "Green-bar pause and red-bar-high entries have different conditions; apply the chosen definition and stop anchor (W9.2, W9.6).",
+      "implementation": "Implement green-pause and red-anchor paths with explicit range/depth/count and doji/no-trade handling. Bind each path to its chosen stop model and reject unimplemented branches.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-09.md#s09-c03",
+      "acceptance_ids": [
+        "T08",
+        "T11",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25"
+      ]
+    },
+    {
+      "id": "S09-C04",
+      "stage": 9,
+      "source": "workflow/build/stages/stage-09.md",
+      "source_check": "Treat opening anticipation separately: it cannot rely on the eventual first-bar low or a later season label.",
+      "implementation": "For anticipation, use only information available before submission and a broker/session-supported order. The final first-bar low and future season outcomes cannot enter its risk calculation.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-09.md#s09-c04",
+      "acceptance_ids": [
+        "T08",
+        "T11",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25"
+      ]
+    },
+    {
+      "id": "S09-C05",
+      "stage": 9,
+      "source": "workflow/build/stages/stage-09.md",
+      "source_check": "Fix maximum acceptable fill, expiry and cancellation conditions; no chase after price exceeds the limit.",
+      "implementation": "Freeze acceptable fill range and expiry. If price runs away, reject/cancel the old intent; a later reclaim needs a new structure and new decision identity.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-09.md#s09-c05",
+      "acceptance_ids": [
+        "T08",
+        "T11",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25"
+      ]
+    },
+    {
+      "id": "S09-C06",
+      "stage": 9,
+      "source": "workflow/build/stages/stage-09.md",
+      "source_check": "Route trigger specification through S10 before submitting any order, including a resting buy trigger.",
+      "implementation": "Send every conditional/observed signal to S10 for current resource validation and reservation before submission. Precomputing a plan is not pre-authorizing an order.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-09.md#s09-c06",
+      "acceptance_ids": [
+        "T08",
+        "T11",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25"
+      ]
+    },
+    {
+      "id": "S09-C07",
+      "stage": 9,
+      "source": "workflow/build/stages/stage-09.md",
+      "source_check": "Confirm broker support and order semantics; an above-market buy limit is not a conditional breakout trigger.",
+      "implementation": "Map breakout intent to verified trigger semantics. A plain buy limit above market can fill immediately and must not be used as if it were a stop trigger.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-09.md#s09-c07",
+      "acceptance_ids": [
+        "T08",
+        "T11",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25"
+      ]
+    },
+    {
+      "id": "S09-C08",
+      "stage": 9,
+      "source": "workflow/build/stages/stage-09.md",
+      "source_check": "On timeout or a cancel/fill race, reconcile before retrying; protection follows confirmed residual quantity.",
+      "implementation": "Delegate timeout, cancel/fill race and partial-fill handling to the common execution coordinator. Signal code never retries a broker order or assumes a fill.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-09.md#s09-c08",
+      "acceptance_ids": [
+        "T08",
+        "T11",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25"
+      ]
+    },
+    {
+      "id": "S10-C01",
+      "stage": 10,
+      "source": "workflow/build/stages/stage-10.md",
+      "source_check": "Read the selected stop variant and mandate budget; 0.5% risk and 2% stops are source examples, not implicit account settings.",
+      "implementation": "Load explicit mandate values and selected invalidation model. Required null parameters block order generation; numerical source examples never fill account settings.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-10.md#s10-c01",
+      "acceptance_ids": [
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "id": "S10-C02",
+      "stage": 10,
+      "source": "workflow/build/stages/stage-10.md",
+      "source_check": "Choose a valid invalidation known at decision time. If a structural stop exceeds the variant limit, wait or skip; fixed-percentage stops are a separate variant.",
+      "implementation": "Resolve a causal structural or fixed-distance invalidation and valid tick geometry. If the structural width exceeds the variant limit, wait/skip rather than moving the stop inside the structure.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-10.md#s10-c02",
+      "acceptance_ids": [
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "id": "S10-C03",
+      "stage": 10,
+      "source": "workflow/build/stages/stage-10.md",
+      "source_check": "Size at maximum permitted fill with adverse exit allowance and quantity-dependent costs (operating guide §5).",
+      "implementation": "Size at the maximum permitted fill with adverse exit allowance and effective quantity-dependent costs; use exact money units and reject nonfinite/zero/negative geometry.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-10.md#s10-c03",
+      "acceptance_ids": [
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "id": "S10-C04",
+      "stage": 10,
+      "source": "workflow/build/stages/stage-10.md",
+      "source_check": "Take the largest valid whole-share quantity satisfying cash, attempt/event, issuer/theme, portfolio and liquidity constraints; round prices then recompute.",
+      "implementation": "Solve lot-aligned quantity against cash, attempt/event, issuer/theme, portfolio planned/stressed loss and executable exit capacity. Independently validate the final quantity after rounding.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-10.md#s10-c04",
+      "acceptance_ids": [
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "id": "S10-C05",
+      "stage": 10,
+      "source": "workflow/build/stages/stage-10.md",
+      "source_check": "Reserve cash and risk atomically across positions and pending orders. A smaller stop does not waive notional or stress limits.",
+      "implementation": "Under account-level locking, recheck snapshot health and resource versions, then commit reservation, unique intent and outbox. External send occurs afterward under one fenced executor.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-10.md#s10-c05",
+      "acceptance_ids": [
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "id": "S10-C06",
+      "stage": 10,
+      "source": "workflow/build/stages/stage-10.md",
+      "source_check": "After every fill, reconcile actual quantity, remaining entry and valid protection promptly; no five-minute grace period is implied.",
+      "implementation": "Consume confirmed trade fills, update exact residual/working remainder and reconcile protection immediately. Track fill-to-protection latency; no five-minute grace follows from the replay.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-10.md#s10-c06",
+      "acceptance_ids": [
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "id": "S10-C07",
+      "stage": 10,
+      "source": "workflow/build/stages/stage-10.md",
+      "source_check": "Unknown order state or failed protection → inhibit new risk, retain valid protection and execute the incident procedure.",
+      "implementation": "Unknown order or failed protection enters the declared incident path: inhibit new risk, retain valid protection, reconcile and reduce verified residual through supported routes.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-10.md#s10-c07",
+      "acceptance_ids": [
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "id": "S10-C08",
+      "stage": 10,
+      "source": "workflow/build/stages/stage-10.md",
+      "source_check": "Freeze original R0 and event-budget usage. Recheck stress and funding at S12 before any overnight carry.",
+      "implementation": "Freeze original attempt R0 using the declared partial-fill convention; preserve event losses/reservations. Emit account/position updates to S11 and require S12 funding/stress recheck before carry.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-10.md#s10-c08",
+      "acceptance_ids": [
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "id": "S11-C01",
+      "stage": 11,
+      "source": "workflow/build/stages/stage-11.md",
+      "source_check": "Manage only confirmed exposure with valid protection; reconcile partial fills, rejected modifications and cancellations.",
+      "implementation": "Drive management from verified fills/exposure and working protection, including entry remainder and partial exits. Reconcile every rejected modification or unexpected order status.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-11.md#s11-c01",
+      "acceptance_ids": [
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T36"
+      ]
+    },
+    {
+      "id": "S11-C02",
+      "stage": 11,
+      "source": "workflow/build/stages/stage-11.md",
+      "source_check": "Apply the preselected trail, not whichever of 11:00, 1R or a reclaim looks best afterwards (W11.9).",
+      "implementation": "Apply only the attempt's selected trailing version. Implement causal reclaim, explicit R thresholds and any declared time override; no selection after seeing the later winner.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-11.md#s11-c02",
+      "acceptance_ids": [
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T36"
+      ]
+    },
+    {
+      "id": "S11-C03",
+      "stage": 11,
+      "source": "workflow/build/stages/stage-11.md",
+      "source_check": "A move to cost still carries costs, slippage, gaps and failed-exit risk; continue monitoring account exposure and order state.",
+      "implementation": "Maintain costs, marked giveback, gap/stress and protection monitoring after a stop reaches cost. A UI risk label never releases all account capacity.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-11.md#s11-c03",
+      "acceptance_ids": [
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T36"
+      ]
+    },
+    {
+      "id": "S11-C04",
+      "stage": 11,
+      "source": "workflow/build/stages/stage-11.md",
+      "source_check": "For a long, never loosen an existing stop merely to accommodate a change of objective; a new experiment requires separate evaluation.",
+      "implementation": "For long normal management enforce nondecreasing effective stop targets, subject to valid corporate-action adjustment. Changing objective cannot loosen protection; record any separately governed emergency action.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-11.md#s11-c04",
+      "acceptance_ids": [
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T36"
+      ]
+    },
+    {
+      "id": "S11-C05",
+      "stage": 11,
+      "source": "workflow/build/stages/stage-11.md",
+      "source_check": "An add returns through S8–S10, consumes remaining event/portfolio capacity and gets a documented stop. Do not raise the original stop solely to fit the add.",
+      "implementation": "Create each add as a fresh S8–S10 proposal with tranche stop, quantity and parent event. Recompute joint risk; reduce/skip if it fails without moving the core stop just to finance it.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-11.md#s11-c05",
+      "acceptance_ids": [
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T36"
+      ]
+    },
+    {
+      "id": "S11-C06",
+      "stage": 11,
+      "source": "workflow/build/stages/stage-11.md",
+      "source_check": "Use the defined partials rule. MC's no-partials example does not specify every hybrid trade.",
+      "implementation": "Execute the selected partial-sale rule with integer/lot rounding and correct remaining protection. If partials are unspecified the package remains incomplete, not discretionary.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-11.md#s11-c06",
+      "acceptance_ids": [
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T36"
+      ]
+    },
+    {
+      "id": "S11-C07",
+      "stage": 11,
+      "source": "workflow/build/stages/stage-11.md",
+      "source_check": "Preserve valid protection when inhibiting new risk; a kill switch must not blindly cancel the only exit protection.",
+      "implementation": "Use distinct inhibit-new-risk and exposure-reduction controls. A kill action must retain valid protective orders and reconcile competing sells before replacement.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-11.md#s11-c07",
+      "acceptance_ids": [
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T36"
+      ]
+    },
+    {
+      "id": "S11-C08",
+      "stage": 11,
+      "source": "workflow/build/stages/stage-11.md",
+      "source_check": "Before the session's applicable carry/exit cut-off, run S12; stop-at-cost alone does not permit carry.",
+      "implementation": "Schedule S12 before each security/broker cutoff, carrying current exposure and all working-order states. Day-0 management does not infer carry from cost-stop status.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-11.md#s11-c08",
+      "acceptance_ids": [
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T36"
+      ]
+    },
+    {
+      "id": "S12-C01",
+      "stage": 12,
+      "source": "workflow/build/stages/stage-12.md",
+      "source_check": "Before the applicable continuous-session/broker cut-off, check the predeclared day-trade-only or carry-eligible branch.",
+      "implementation": "Evaluate predeclared day-trade/carry branch before applicable continuous/auction/broker cutoff. The exact deadline is security/date specific and includes order-processing allowance chosen in policy.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-12.md#s12-c01",
+      "acceptance_ids": [
+        "T09",
+        "T28",
+        "T29",
+        "T30",
+        "T32",
+        "T33",
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "id": "S12-C02",
+      "stage": 12,
+      "source": "workflow/build/stages/stage-12.md",
+      "source_check": "Carry requires valid setup, funded exposure, portfolio stress capacity and a known next-session protection plan; bias and stop-at-cost are insufficient.",
+      "implementation": "Check surviving setup, actual funding/sellability, joint adverse scenarios and next-session protection mechanism. A bias or stop-at-cost does not supply missing capacity.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-12.md#s12-c02",
+      "acceptance_ids": [
+        "T09",
+        "T28",
+        "T29",
+        "T30",
+        "T32",
+        "T33",
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "id": "S12-C03",
+      "stage": 12,
+      "source": "workflow/build/stages/stage-12.md",
+      "source_check": "Use a timestamped provisional close-location check for a pre-close decision; never observe the final close and assume a fill at that same close.",
+      "implementation": "Use an explicitly provisional price/range before cutoff, or wait for official close and act at the next executable opportunity. Persist which clock the rule requires.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-12.md#s12-c03",
+      "acceptance_ids": [
+        "T09",
+        "T28",
+        "T29",
+        "T30",
+        "T32",
+        "T33",
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "id": "S12-C04",
+      "stage": 12,
+      "source": "workflow/build/stages/stage-12.md",
+      "source_check": "Treat Day-1 cool-off and Days-2–4 strength as source expectations, not promises. Execute the chosen invalidation/time/exit rule.",
+      "implementation": "Track observed post-event path and selected invalidation/time exit through Days 1–5 and beyond. Source ideal paths are review context, not guaranteed recovery.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-12.md#s12-c04",
+      "acceptance_ids": [
+        "T09",
+        "T28",
+        "T29",
+        "T30",
+        "T32",
+        "T33",
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "id": "S12-C05",
+      "stage": 12,
+      "source": "workflow/build/stages/stage-12.md",
+      "source_check": "Keep daily MA exits distinct from the 1-minute trail; record MA type, timeframe and availability time.",
+      "implementation": "Separate daily indicator versions from minute trails and release them only after relevant data completion/receipt. Retain a specified protective stop alongside close-based exit logic.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-12.md#s12-c05",
+      "acceptance_ids": [
+        "T09",
+        "T28",
+        "T29",
+        "T30",
+        "T32",
+        "T33",
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "id": "S12-C06",
+      "stage": 12,
+      "source": "workflow/build/stages/stage-12.md",
+      "source_check": "Adds and re-entries require fresh S8–S10 checks with the same remaining event budget.",
+      "implementation": "Route later adds/re-entries through S8–S10 with existing holdings, event budgets and current market/account state included.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-12.md#s12-c06",
+      "acceptance_ids": [
+        "T09",
+        "T28",
+        "T29",
+        "T30",
+        "T32",
+        "T33",
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "id": "S12-C07",
+      "stage": 12,
+      "source": "workflow/build/stages/stage-12.md",
+      "source_check": "An exit signal is not a fill. Reconcile residual exposure and keep incident monitoring active through halts or circuit locks.",
+      "implementation": "Reconcile each exit through confirmed trades; keep residual protection/incident monitoring through partial fills, unavailable buyers, halts and phase transitions.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-12.md#s12-c07",
+      "acceptance_ids": [
+        "T09",
+        "T28",
+        "T29",
+        "T30",
+        "T32",
+        "T33",
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "id": "S12-C08",
+      "stage": 12,
+      "source": "workflow/build/stages/stage-12.md",
+      "source_check": "Record ambiguous case dates as ambiguous; do not turn Waaree's spoken day counts into verified historical timestamps.",
+      "implementation": "Keep teaching-case day/price ambiguity in the journal. Actual position history follows verified event/session/fill timestamps and is never inferred from narrated day numbers.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-12.md#s12-c08",
+      "acceptance_ids": [
+        "T09",
+        "T28",
+        "T29",
+        "T30",
+        "T32",
+        "T33",
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "id": "S13-C01",
+      "stage": 13,
+      "source": "workflow/build/stages/stage-13.md",
+      "source_check": "Keep continuation/pullback and failure-reset candidates in distinct states linked to the original catalyst.",
+      "implementation": "Create separate continuation, pullback, reset and re-entry watches under the catalyst event. Preserve why Day 0 failed or was skipped plus all actual attempts and losses.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-13.md#s13-c01",
+      "acceptance_ids": [
+        "T19",
+        "T21",
+        "T23",
+        "T30",
+        "T31",
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "id": "S13-C02",
+      "stage": 13,
+      "source": "workflow/build/stages/stage-13.md",
+      "source_check": "Apply each variant's base, reclaim, trigger and stop rules; a Day-0-low breach may disqualify a continuation while creating reset research.",
+      "implementation": "Evaluate causal base duration/depth, pullback/reclaim, trigger and invalidation from the chosen family policy. A Day-0-low breach can reject continuation and open reset review rather than delete the event.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-13.md#s13-c02",
+      "acceptance_ids": [
+        "T19",
+        "T21",
+        "T23",
+        "T30",
+        "T31",
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "id": "S13-C03",
+      "stage": 13,
+      "source": "workflow/build/stages/stage-13.md",
+      "source_check": "Do not buy a pattern name alone. Require the defined demand/structure evidence using bars known at the decision time.",
+      "implementation": "Require the declared observable demand/structure components; pattern names and narratives alone cannot create executable readiness. Unknown required history stays watch-only.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-13.md#s13-c03",
+      "acceptance_ids": [
+        "T19",
+        "T21",
+        "T23",
+        "T30",
+        "T31",
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "id": "S13-C04",
+      "stage": 13,
+      "source": "workflow/build/stages/stage-13.md",
+      "source_check": "A close-based signal becomes actionable only after that close is available; simulate the next executable fill.",
+      "implementation": "For daily-close signals, save completion/receipt and generate a next-executable-opportunity entry with current gap/price/risk checks; no retrospective fill at the signal close.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-13.md#s13-c04",
+      "acceptance_ids": [
+        "T19",
+        "T21",
+        "T23",
+        "T30",
+        "T31",
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "id": "S13-C05",
+      "stage": 13,
+      "source": "workflow/build/stages/stage-13.md",
+      "source_check": "Re-entry is a fresh attempt through S8–S10, with original event losses and reservations retained.",
+      "implementation": "Create fresh attempt identity and invoke S8–S10 on every re-entry. Preserve remaining event allowance, working orders and all issuer/account exposure.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-13.md#s13-c05",
+      "acceptance_ids": [
+        "T19",
+        "T21",
+        "T23",
+        "T30",
+        "T31",
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "id": "S13-C06",
+      "stage": 13,
+      "source": "workflow/build/stages/stage-13.md",
+      "source_check": "Enforce a fixed rupee event budget and an explicit attempt/add limit; different attempt R0 values cannot simply be summed as interchangeable R.",
+      "implementation": "Enforce explicit event rupee budget, attempts/add counts and replenishment convention. Different original R denominators cannot be summed as interchangeable risk allowance.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-13.md#s13-c06",
+      "acceptance_ids": [
+        "T19",
+        "T21",
+        "T23",
+        "T30",
+        "T31",
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "id": "S13-C07",
+      "stage": 13,
+      "source": "workflow/build/stages/stage-13.md",
+      "source_check": "Use the common ranker and capacity constraints for family setups and new gaps; any time-priority rule must be specified beforehand.",
+      "implementation": "Allocate alongside new Day-0 candidates through the common ranker and account serialization. If time priority is selected, version it explicitly and measure skipped opportunities.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-13.md#s13-c07",
+      "acceptance_ids": [
+        "T19",
+        "T21",
+        "T23",
+        "T30",
+        "T31",
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "id": "S13-C08",
+      "stage": 13,
+      "source": "workflow/build/stages/stage-13.md",
+      "source_check": "A new result opens a new event/review, not an instruction to delete or abandon management of an existing holding.",
+      "implementation": "On new results, create a linked new catalyst/review and expire only the chosen old watch branches. Existing holdings/protection continue under their own management until reconciled closure.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-13.md#s13-c08",
+      "acceptance_ids": [
+        "T19",
+        "T21",
+        "T23",
+        "T30",
+        "T31",
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "id": "S14-C01",
+      "stage": 14,
+      "source": "workflow/build/stages/stage-14.md",
+      "source_check": "Compare decisions with their recorded policy and actual decision-time information before inspecting the later outcome.",
+      "implementation": "Reconstruct decisions from frozen inputs and policy before showing subsequent outcomes. Score observed adherence separately from P&L and retain unknown/unauditable cases.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-14.md#s14-c01",
+      "acceptance_ids": [
+        "T31",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ]
+    },
+    {
+      "id": "S14-C02",
+      "stage": 14,
+      "source": "workflow/build/stages/stage-14.md",
+      "source_check": "Keep every candidate, skip, failed gate, unfilled order, attempt and add; record costs, slippage and incidents as well as P&L.",
+      "implementation": "Journal every discovery, gate failure, attention/capital skip, unfilled order, attempt, add, cost and incident. Connect events, decisions, reservations, fills and reviewer annotations through stable IDs.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-14.md#s14-c02",
+      "acceptance_ids": [
+        "T31",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ]
+    },
+    {
+      "id": "S14-C03",
+      "stage": 14,
+      "source": "workflow/build/stages/stage-14.md",
+      "source_check": "Evaluate entry failure versus thesis failure without relabelling the original event using future price action.",
+      "implementation": "Evaluate failed entry versus failed thesis under the selected definitions; append a later family classification without rewriting original catalyst or eligibility history.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-14.md#s14-c03",
+      "acceptance_ids": [
+        "T31",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ]
+    },
+    {
+      "id": "S14-C04",
+      "stage": 14,
+      "source": "workflow/build/stages/stage-14.md",
+      "source_check": "Compare management variants on the same candidates with consistent costs, fills and portfolio capacity.",
+      "implementation": "Run management/ranker comparisons on the same eligible population with identical availability/cost/fill assumptions and full portfolio resource contention.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-14.md#s14-c04",
+      "acceptance_ids": [
+        "T31",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ]
+    },
+    {
+      "id": "S14-C05",
+      "stage": 14,
+      "source": "workflow/build/stages/stage-14.md",
+      "source_check": "Report net expectancy, win/scratch/loss definitions, MAE/MFE, drawdown, capital time and event-level rupee losses.",
+      "implementation": "Report net expectancy, scratch definition, MAE/MFE, account drawdown/time underwater, capital time and event rupee losses, plus data/fill coverage and unresolved positions.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-14.md#s14-c05",
+      "acceptance_ids": [
+        "T31",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ]
+    },
+    {
+      "id": "S14-C06",
+      "stage": 14,
+      "source": "workflow/build/stages/stage-14.md",
+      "source_check": "Treat 20–50 trades as a diagnostic study size; use chronological independent periods and sensitivity to rare winners before promotion.",
+      "implementation": "Use small samples to diagnose defects; assess chronological independent periods, clusters and sensitivity to missing major winners before proposing promotion.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-14.md#s14-c06",
+      "acceptance_ids": [
+        "T31",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ]
+    },
+    {
+      "id": "S14-C07",
+      "stage": 14,
+      "source": "workflow/build/stages/stage-14.md",
+      "source_check": "Version one experimental change at a time and log all trials, including discarded ones.",
+      "implementation": "Register every experimental change/trial with data/code/policy hashes, decision owner and evidence. New versions are prospective and cannot mutate active attempt plans.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-14.md#s14-c07",
+      "acceptance_ids": [
+        "T31",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ]
+    },
+    {
+      "id": "S14-C08",
+      "stage": 14,
+      "source": "workflow/build/stages/stage-14.md",
+      "source_check": "Re-run the database and execution review each season; documented source fidelity and clean lint do not establish a trading edge.",
+      "implementation": "Publish daily reconciliation, weekly process/incident review and season research manifests back to S0/S1. Source lint/quote checks remain documentation checks, not economic validation.",
+      "implementation_status": "PLANNED_NOT_BUILT",
+      "plan": "stages/stage-14.md#s14-c08",
+      "acceptance_ids": [
+        "T31",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40"
+      ]
+    }
+  ]
+}

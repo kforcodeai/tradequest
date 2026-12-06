@@ -1,0 +1,72 @@
+{
+  "daily": [
+    {
+      "event_id": "TRENT-2023-08-09",
+      "classification": "WINNER"
+    },
+    {
+      "event_id": "COCHINSHIP-2024-05-24",
+      "classification": "WINNER"
+    },
+    {
+      "event_id": "PERSISTENT-2023-01-18",
+      "classification": "LOSER"
+    },
+    {
+      "event_id": "TCS-2023-07-12",
+      "classification": "LOSER"
+    },
+    {
+      "event_id": "ZOMATO-2024-08-01",
+      "classification": "NON_TRIGGER"
+    },
+    {
+      "event_id": "TCS-2025-01-09",
+      "classification": "NON_TRIGGER"
+    },
+    {
+      "event_id": "KPITTECH-2024-01-30",
+      "classification": "BLOCKED"
+    },
+    {
+      "event_id": "PERSISTENT-2024-10-22",
+      "classification": "BLOCKED"
+    }
+  ],
+  "audit": [
+    {
+      "event_id": "TCS-2025-04-10",
+      "date": "2025-04-30",
+      "reason": "INTRABAR_TRIGGER_STOP_SEQUENCE_UNRESOLVED",
+      "request": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TCS.NS?period1=1745971200&period2=1746057600&interval=1m&events=div%2Csplits",
+        "captured_at": "2026-11-09T16:19:23.003273+00:00",
+        "rights_status": "UNVERIFIED",
+        "status": 422,
+        "error": "HTTP Error 422: Unprocessable Entity",
+        "sha256": "3b520d11d479b2d93a9ba3c6129b37d6743ff4b082c7578e96635df62c0a38bc",
+        "bytes": 205,
+        "object_path": "objects/3b520d11d479b2d93a9ba3c6129b37d6743ff4b082c7578e96635df62c0a38bc"
+      },
+      "outcome": "UNKNOWN",
+      "profile_id": "DEP-CASEBOOK-DATA-QUALIFICATION-1"
+    },
+    {
+      "event_id": "INFY-2024-07-18",
+      "date": "2024-08-01",
+      "reason": "INTRADAY_STOP_EXECUTION_NOT_VERIFIED",
+      "request": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/INFY.NS?period1=1722470400&period2=1722556800&interval=1m&events=div%2Csplits",
+        "captured_at": "2026-11-09T16:19:24.197526+00:00",
+        "rights_status": "UNVERIFIED",
+        "status": 422,
+        "error": "HTTP Error 422: Unprocessable Entity",
+        "sha256": "6961ec553caf02e6b3416252b49b6a141d63486975d4756e7299974ad62319fb",
+        "bytes": 205,
+        "object_path": "objects/6961ec553caf02e6b3416252b49b6a141d63486975d4756e7299974ad62319fb"
+      },
+      "outcome": "UNKNOWN",
+      "profile_id": "DEP-CASEBOOK-DATA-QUALIFICATION-1"
+    }
+  ]
+}

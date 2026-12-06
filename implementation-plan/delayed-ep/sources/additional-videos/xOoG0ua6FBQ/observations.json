@@ -1,0 +1,496 @@
+{
+  "as_of": "2026-11-09",
+  "source_id": "TM03",
+  "observations": [
+    {
+      "id": "RK-O01",
+      "source_id": "TM03",
+      "topic": "WIN_SCRATCH_LOSS_DEFINITIONS",
+      "evidence_start_seconds": 42,
+      "evidence_end_seconds": 145,
+      "first_caption_index": 12,
+      "last_caption_index": 50,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o01",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR01"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O02",
+      "source_id": "TM03",
+      "topic": "PARTIAL_EXIT_PACKAGE",
+      "evidence_start_seconds": 158,
+      "evidence_end_seconds": 255,
+      "first_caption_index": 55,
+      "last_caption_index": 96,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o02",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q33",
+        "DEP-Q36",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR03",
+        "RR11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O03",
+      "source_id": "TM03",
+      "topic": "UNREVIEWED_EXTERNAL_REFERENCE",
+      "evidence_start_seconds": 259,
+      "evidence_end_seconds": 302,
+      "first_caption_index": 96,
+      "last_caption_index": 115,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o03",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q49",
+        "DEP-Q58",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O04",
+      "source_id": "TM03",
+      "topic": "PRACTICE_NOT_MANDATE",
+      "evidence_start_seconds": 304,
+      "evidence_end_seconds": 462,
+      "first_caption_index": 115,
+      "last_caption_index": 175,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o04",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q45",
+        "DEP-Q56",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "RR06",
+        "RR07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O05",
+      "source_id": "TM03",
+      "topic": "CAPTURE_RATIO_HINDSIGHT",
+      "evidence_start_seconds": 493,
+      "evidence_end_seconds": 680,
+      "first_caption_index": 181,
+      "last_caption_index": 250,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o05",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR04"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O06",
+      "source_id": "TM03",
+      "topic": "DOWNSIDE_ALONE_NOT_EDGE",
+      "evidence_start_seconds": 682,
+      "evidence_end_seconds": 751,
+      "first_caption_index": 250,
+      "last_caption_index": 278,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o06",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR01",
+        "RR09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O07",
+      "source_id": "TM03",
+      "topic": "MAE_AND_EXPOST_STOP",
+      "evidence_start_seconds": 789,
+      "evidence_end_seconds": 883,
+      "first_caption_index": 293,
+      "last_caption_index": 327,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o07",
+      "affected_questions": [
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O08",
+      "source_id": "TM03",
+      "topic": "PROTECTION_REVISION_EVIDENCE",
+      "evidence_start_seconds": 910,
+      "evidence_end_seconds": 1075,
+      "first_caption_index": 334,
+      "last_caption_index": 397,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o08",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q43"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "RR02",
+        "RR10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O09",
+      "source_id": "TM03",
+      "topic": "CURRENT_EQUITY_VERSUS_ENTRY_RISK",
+      "evidence_start_seconds": 1087,
+      "evidence_end_seconds": 1158,
+      "first_caption_index": 399,
+      "last_caption_index": 425,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o09",
+      "affected_questions": [
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q35"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07"
+      ],
+      "acceptance_ids": [
+        "RR02",
+        "RR10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O10",
+      "source_id": "TM03",
+      "topic": "UTILIZATION_AND_FREQUENCY_UNITS",
+      "evidence_start_seconds": 1159,
+      "evidence_end_seconds": 1221,
+      "first_caption_index": 425,
+      "last_caption_index": 450,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o10",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q36",
+        "DEP-Q38",
+        "DEP-Q48",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP10",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR06",
+        "RR09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O11",
+      "source_id": "TM03",
+      "topic": "SIZING_AND_LIQUIDITY",
+      "evidence_start_seconds": 1227,
+      "evidence_end_seconds": 1314,
+      "first_caption_index": 452,
+      "last_caption_index": 486,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o11",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q23",
+        "DEP-Q28",
+        "DEP-Q35",
+        "DEP-Q48"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "RR06",
+        "RR09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O12",
+      "source_id": "TM03",
+      "topic": "LEVERAGE_AND_BENCHMARKS",
+      "evidence_start_seconds": 1330,
+      "evidence_end_seconds": 1471,
+      "first_caption_index": 492,
+      "last_caption_index": 538,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o12",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q32",
+        "DEP-Q36",
+        "DEP-Q48",
+        "DEP-Q53",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP08",
+        "DP10",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR07",
+        "RR08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O13",
+      "source_id": "TM03",
+      "topic": "CAUSAL_BASELINE_REPLAY",
+      "evidence_start_seconds": 1527,
+      "evidence_end_seconds": 1609,
+      "first_caption_index": 558,
+      "last_caption_index": 591,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o13",
+      "affected_questions": [
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q47",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q54",
+        "DEP-Q55"
+      ],
+      "decision_ids": [
+        "DP07",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR05",
+        "RR11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O14",
+      "source_id": "TM03",
+      "topic": "SPREADSHEET_COST_AND_ASSUMPTION_AUDIT",
+      "evidence_start_seconds": 1626,
+      "evidence_end_seconds": 1822,
+      "first_caption_index": 598,
+      "last_caption_index": 673,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o14",
+      "affected_questions": [
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q48",
+        "DEP-Q51",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP10",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR08",
+        "RR09",
+        "RR12"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O15",
+      "source_id": "TM03",
+      "topic": "FROZEN_R_AND_WEIGHTED_RESULTS",
+      "evidence_start_seconds": 1830,
+      "evidence_end_seconds": 1946,
+      "first_caption_index": 675,
+      "last_caption_index": 719,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o15",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q33",
+        "DEP-Q35",
+        "DEP-Q38",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "RR02",
+        "RR03",
+        "RR12"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "RK-O16",
+      "source_id": "TM03",
+      "topic": "PYRAMID_AND_PACKAGE_BOUNDARIES",
+      "evidence_start_seconds": 1946,
+      "evidence_end_seconds": 2129,
+      "first_caption_index": 720,
+      "last_caption_index": 791,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../13-tradetm-risk-returns-sizing.md#rk-o16",
+      "affected_questions": [
+        "DEP-Q23",
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q33",
+        "DEP-Q35",
+        "DEP-Q43",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "RR02",
+        "RR07",
+        "RR10",
+        "RR11"
+      ],
+      "chart_prices_and_fills_verified": false
+    }
+  ]
+}

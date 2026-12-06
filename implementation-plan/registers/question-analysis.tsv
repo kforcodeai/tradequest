@@ -1,0 +1,236 @@
+W0.1	Answered	Database is a study/replay asset, distinct from live discovery.	Implement immutable study cohorts and separate live projections; validate that replay never depends on today's watchlist.
+W0.2	Partial	MC studies post-close earnings gaps; other populations are omitted.	Define cohort predicates and retain during-session, news and delayed-response cohorts separately; D34 chooses inclusion.
+W0.3	Open	AmiBroker and Excel are shown; feed, full columns and exploration code are absent.	Build a canonical scanner over DS06; qualify provider and schema instead of claiming reproduction of the unseen exploration.
+W0.4	Conflict	3%, 2.5% and 2% belong to different descriptions/defaults.	Version gap bands and market-condition rules; persist below-threshold controls and compare without changing thresholds after outcomes.
+W0.5	Partial	Event calendar supplies scheduled result dates for an illustrated season.	Ingest calendar revisions and actual filings through DS03/DS04; choose historical window and issuer fiscal-year handling.
+W0.6	Partial	Teaching deletes non-result purposes and retains symbol/date.	Preserve raw rows and reschedules; classify purpose without deleting evidence; test canceled and moved meetings.
+W0.7	Conflict	Date lookup is described; contract requires actual availability.	Join stable issuer plus filing/revision to session response; multiple filings produce explicit ambiguous associations, not arbitrary VLOOKUP matches.
+W0.8	Conflict	Manual holiday offsets miss special sessions.	Compile effective venue/security calendars; test holiday weekends and Muhurat before generating response dates.
+W0.9	Partial	Same-day net-change scan misses delayed reactions.	Track actual announcement and subsequent response windows; keep gap versus close-to-current return distinct.
+W0.10	Answered	Replay day by day and include failures.	Export cohort-linked watchlists and immutable replay manifests including rejected/untradeable names; TradingView import is optional presentation.
+W0.11	Answered	Live discovery scans the eligible universe rather than historical study rows.	Implement separate live universe scan sharing identity/features; preserve discoveries already held or present on a watchlist.
+W0.12	Partial	Quarterly cadence is taught; build effort is guessed.	Use resumable batch ingestion and report actual processing/review time; do not promise one-day rebuild before measuring data access.
+W0.13	Answered	Known sample omissions are explicitly enumerated.	Publish cohort coverage/exclusion report for news, intraday, delayed, subthreshold and non-gapping responses.
+W0.14	Conflict	DD extends practice to any gap day.	Maintain earnings-verified and price-only datasets/playbooks; no performance pooling without stratification.
+W1.1	Answered	MC overall context is not an index/breadth decision tree.	Record fundamental/technical context; any regime gate is D14 research policy with its own evidence.
+W1.2	Reference	Season concentration and liquidity are source observations.	Measure event counts and realized capacity by season; do not pre-authorize bigger size because the calendar says earnings season.
+W1.3	Partial	October–November workload is illustrated; other periods are not specified.	Derive expected workload from issuer calendar and actual receipts; fiscal-year exceptions and special sessions remain data-driven.
+W1.4	Partial	Four or five successes inform a source anticipation example.	Separate descriptive season evidence from anticipation permission; D13 must define denominator, horizon and action.
+W1.5	Partial	Workflow proposes ten matured Day-5 outcomes; Q187 uses twenty.	Implement named label/window versions and availability gates; deterministic ties and censored events require explicit rules.
+W1.6	Answered	Early-season uncertainty means confirmation rather than assumed validation.	Expose UNKNOWN context and selected variant permission; enable replay drills and family watch independently of anticipation.
+W1.7	Reference	Quarterly winners and margin figures are personal anecdotes.	Measure portfolio funding and outcome distribution; no trade-count target or expected-return setting is inferred.
+W1.8	Open	Neither video gives a universal index veto.	D14 defines benchmark/breadth/volatility permission and precedence, or explicitly omits optional gates.
+W1.9	Reference	Macro examples explain context, not executable filters.	Store timestamped scenario notes; require observable conditions and a predeclared action before automating any macro rule.
+W1.10	Partial	Peer/theme evidence can inform bias but conflicts with neglect.	Version issuer-theme links and evidence; aggregate correlated exposure; test theme preference separately from neglect gates.
+W1.11	Answered	Same process runs at different workload levels.	Benchmark peak ingestion/ranking/review queues; cap attention without lowering data, policy or execution requirements.
+W2.1	Answered	Flow B reads earnings, technical context and builds priority.	Orchestrate S6 then S5 on received filings; publish provisional candidate revisions with unresolved inputs and review watermark.
+W2.2	Partial	Shared results sheet exists in teaching, not in this workspace.	Replace its unknown automation with qualified DS04 ingestion; refresh weekends, overnight filings and corrections.
+W2.3	Conflict	Market cap is used as a proxy for price bands in teaching.	Read market cap, actual bands, status and capacity independently; keep rejected names in research population.
+W2.4	Partial	Quick growth chain and selective PDF review are taught.	Extract original as-filed comparable facts with evidence; formalize quality rubric and review rules through D32.
+W2.5	Conflict	Earnings optionality differs between MC and DD approaches.	Declare catalyst authentication and detailed financial analysis separately per variant; optional analysis cannot waive required evidence.
+W2.6	Partial	Neglect, mild trend and bases are preferred; stretched names rejected.	Run causal S5 features plus human rubric first; define steepness/extension before automating gates.
+W2.7	Open	Prioritization is explicitly unresolved; operating guide proposes one ranker.	Implement versioned common ranker with unknown handling and snapshot trace; validate in portfolio replay, not isolated winners.
+W2.8	Partial	Behaviour change is described qualitatively.	Record pre-event returns/turnover and reviewed observations; do not claim measured insider activity from a price pattern.
+W2.9	Partial	During-session results and old EPs feed later setup watches.	Retain event timing; create separate family-watch state and expiry, preserving any open-position management.
+W2.10	Partial	Pre-open card includes objective and expected behaviour.	Build candidate plan with variant, evidence, trigger scenarios, stop model and provisional quantities; recompute resources at S10.
+W2.11	Reference	Persistent case contains debated chart context and uncertain date.	Store teaching case with ambiguity; reconstruct actual filing/history before treating it as a golden test or performance observation.
+W2.12	Conflict	Speakers differ on preformed stock bias.	Make bias a dated evidence field and package choice, never an automatic permission for opening orders or wider risk.
+W2.13	Open	Evening time and name-count limits are proposed, not measured.	Instrument review throughput and backlog; D03/D36 set attention budget; pending required reviews remain watch-only.
+W2.14	Answered	Evening preparation and morning gap discovery complement each other.	Merge by event/listing into one candidate history; fresh universe discoveries can enter while evening hypotheses can fail.
+W3.1	Answered	Refresh, filter, inspect older EPs, then observe gaps.	Run reference/account health first, refresh filings, classify candidates and schedule family review; no entry side effect here.
+W3.2	Partial	After-close/weekend rows are required; timing flag was manual.	Derive timing from actual publication/receipt and session profile; preserve uncertain/date-only records for review.
+W3.3	Open	Sheet columns are described but feed and schema are missing.	Provide a results projection from normalized events/facts with watermark, quality and review status; export is not source of truth.
+W3.4	Conflict	Band and cap filters were conflated.	Implement independent predicates over effective metadata; test small cap with wide band and large cap with restricted status.
+W3.5	Conflict	Source floor/ceiling preferences vary.	D02/D11 select universe thresholds before replay; liquidity capacity still binds even when market-cap criteria pass.
+W3.6	Partial	Earlier events are watched; precise horizon is absent.	Use family queue with original catalyst, setup state, expiry and current exposure; choose continuation/reset definitions in D23.
+W3.7	Partial	Anticipation is source-specific and requires preformed context.	Route only a separately specified V03 through S8–S10; verify auction capability and protection gap before enabling it.
+W3.8	Partial	Pre-open yes/no anticipation decision is taught, sizing ambiguous.	Record explicit variant eligibility and rejection; compute quantity from actual chosen stop/scenarios rather than interpreting half-size narration.
+W3.9	Answered	Pre-open constraints are documented in the dated market reference.	Use effective session/capability profiles and observed finality; test market/limit restrictions and unsupported stop phases.
+W3.10	Open	Several portals/feed identities are inferred or unnamed.	Choose adapters by data contracts and measured fidelity; preserve optional chart exports without relying on UI scraping for execution.
+W3.11	Partial	Tiles and sizing preparation are required before the opening rush.	Precompute prior-session features; reconcile positions/protection/cash; ready status requires data and policy health, not only an open screen.
+W3.12	Reference	Light and peak counts are inconsistent examples.	Capture actual funnel counts and backlog per session; use peak fixtures for load tests without assuming those counts are maxima.
+W4.1	Conflict	Historic clock conventions do not prove final auction data.	Schedule provisional review and react to published result; record actual remaining decision time and latency.
+W4.2	Answered	Sort the eligible universe, not a portfolio list.	Persist full scan snapshot before top-N display; test existing holding and previously watched symbols still appear.
+W4.3	Conflict	3%, 2.5% and market-dependent 2% thresholds coexist.	Compile one selected gap rule per experiment; no discretionary loosening because too few names qualify.
+W4.4	Partial	Approximately 10% upper preference is not a universal gate.	D11 selects upper bound and equality convention; oversized gaps stay in separately tagged research/family watch.
+W4.5	Partial	Largest-first reading order is not a complete trade rank.	Separate display sorting from common allocation rank; record both to evaluate attention effects.
+W4.6	Answered	Technical screening precedes optional detailed result reading in flow A.	Invoke shared S5 then required S6 subset with cached evidence; no alternate formulas between evening and morning.
+W4.7	Partial	Neglect, trend and liquidity are quick qualitative questions.	Display measurable components and reviewed labels; missing required context yields watch-only rather than optimistic classification.
+W4.8	Answered	Initial screen does not submit entries or stops.	Candidate API is read/evaluate only; subsequent signal and account allocation APIs own order creation.
+W4.9	Partial	Doubtful names can remain without priority.	Distinguish optional uncertainty from required missingness; watch status cannot become READY because a tile is free.
+W4.10	Open	MC liquidity is visual; DD supplies turnover examples.	Use D26 quantity/spread/depth/impact checks with prior-turnover context; calibrate thresholds and stressed exit capacity.
+W4.11	Conflict	Detailed earnings may be skipped in some variants.	Enforce required catalyst authentication separately; price-only branch uses its own classification and population.
+W4.12	Answered	Gap uses previous close; operational guide requires comparable prices.	Store final open, reference close and adjustments; treat indicative and first-continuous fallback as distinct records.
+W4.13	Answered	Morning discovery can add names absent from evening preparation.	Perform full eligible-universe delta scan; create new candidate with required checks, not inherited evening approval.
+W4.14	Conflict	News/plain gaps extend beyond MC results database.	Classify direct/news/sympathy/unverified driver and route to declared variant; no fabricated earnings causality.
+W4.15	Answered	Day-0 rejection may defer a later setup.	Persist reason and next-review condition; structural deferrals feed S13 while current ineligibility remains enforced.
+W4.16	Reference	Surviving-name counts are variable historical examples.	Publish actual funnel and capacity-skip statistics; tiles are an attention limit, never a trade quota.
+W5.1	Partial	Technical check has full evening and short morning forms.	Use one context evaluator with depth-of-review flags; cache prior-close features and record what was actually reviewed at each time.
+W5.2	Partial	Strong trends are avoided, but strength lacks thresholds.	D16 freezes trend windows/normalization/cutoffs; compare exclusions with an unchanged discovery cohort.
+W5.3	Partial	Preferred cycle locations are described, not mechanically defined.	Store base/trend observations independently of source stage labels; choose a reproducible rubric before automated classification.
+W5.4	Partial	Neglect concerns momentum/attention rather than price level alone.	D15 combines separate observed features and human labels; high/low location alone cannot qualify neglect.
+W5.5	Answered	ATH and neglect are compatible in the source.	Allow a flat base at ATH; distinguish repeated breakout momentum using prior bars, not later success.
+W5.6	Conflict	Hype, theme and long run-up judgements differ.	Keep popularity/theme/price metrics distinct; calibrate evidence-based flags or leave unknown without licensed attention data.
+W5.7	Reference	Stage-3 limbo is a preferred narrative context.	Retain descriptive label and measurable base evidence; do not infer exhausted supply or investor intent as fact.
+W5.8	Conflict	Repeated failure may support neglect or warn of hype.	Link prior events with point-in-time outcomes; test conditional hypotheses rather than blanket positive/negative scoring.
+W5.9	Conflict	Large bases are called both Stage 2 and Stage 3.	Canonicalize base boundaries and measurements; preserve both source labels as aliases without changing eligibility implicitly.
+W5.10	Open	Base duration/depth varies by source; no complete MC rule.	D17 chooses causal base boundaries and duration/depth features; DD fifteen-day floor remains a separate trial.
+W5.11	Conflict	Flattish approaches preferred, but V-shaped Persistent was accepted.	Define approach-shape features and reviewed exceptions before outcome; do not silently relax the gate for a named example.
+W5.12	Partial	Rough twenty-session change is described as insider action.	Compute observed return/turnover windows only; label insider attribution unsupported without independent filings.
+W5.13	Conflict	Sharp run windows vary between four and seven sessions.	Freeze exact lookback and steepness metric; deferred Day-0 candidates enter S13 with reason and expiry.
+W5.14	Partial	Surprise-over-surprise exception is a hypothetical explanation.	Require pre-event expectation evidence and a separately enabled rule; absent expectation cannot justify overriding run-up rejection.
+W5.15	Open	Steep declines rejected; flattened large declines left unresolved.	Define flattening/no-new-low and warm-up rules; keep ambiguous context under human review until D16/D17 close.
+W5.16	Partial	ATH/void/supply are ranking preferences with subjective levels.	Compute causal historical levels, distances and age; choose pivot confirmation and unknown-history handling; no future-drawn resistance.
+W5.17	Conflict	One source discounts old structure while another ranks by supply.	Version context variants; archive old levels rather than erasing them when a gap appears.
+W5.18	Open	Key EMA periods/type are unspecified except 200 reference.	D17 specifies exact SMA/EMA/timeframe/warm-up and comparison clock; separate daily levels from minute management.
+W5.19	Open	Extension relative to ADR lacks a taught cutoff.	Record distinct pre-event, opening and intraday extensions with units; select thresholds through registered experiments.
+W5.20	Conflict	IPO, relisting and earlier BSE history can be confused.	Resolve issuer/listing histories; do not concatenate venue prices blindly or treat missing NSE history as new-company neglect.
+W5.21	Reference	Revival examples have uncertain catalysts/identities.	Preserve case provenance and verify original announcements/charts before adding measured labels or test prices.
+W5.22	Conflict	Speakers disagree on how much Day-0 context matters.	Compare fully specified rich-context and minimal-context variants on the same discovered population and capacity model.
+W6.1	Conflict	Fundamentals are preferences or optional in some source variants.	Compile required authenticity separately from optional quality ranking; no missing-evidence downgrade to price-only without a distinct variant.
+W6.2	Partial	Revenue→operating profit→EPS chain is taught with illustrative numbers.	Normalize comparable facts, derive growth only when meaningful and validate sector applicability; thresholds remain D32 research choices.
+W6.3	Partial	Broken chains suggest investigation, not proven causal explanations.	Create evidence-linked reconciliation flags; inspect tax/exceptional/share changes before assigning quality status.
+W6.4	Partial	PDF review looks for one-offs; manipulation language is unverified.	Extract line items and evidence, reconcile material differences, route uncertain facts to review; avoid labeling fraud from ratios.
+W6.5	Answered	MC deliberately supplies no universal numeric cutoffs.	Keep numbers as features until a versioned policy explicitly adopts thresholds and evaluates them independently.
+W6.6	Conflict	QoQ preference conflicts with simplistic seasonal comparison.	Compute both on comparable periods; policy records which comparison is relevant and why; same-quarter seasonality remains visible.
+W6.7	Partial	Repeated seasonal jumps must be distinguished from breakthrough growth.	Use like-quarter history and period length; choose minimum history and missing-seasonality action before ranking.
+W6.8	Partial	Turnarounds and low bases are preferred examples.	Store profit sign transitions and raw levels; no percentage explosion at zero/negative denominator or inference of future profit certainty.
+W6.9	Open	ATH EPS is used loosely with no exact history rule.	Define rolling high/horizon and comparable EPS/share basis; missing history produces unknown rather than an ATH claim.
+W6.10	Partial	Double EP is a rare source example.	Link sequential catalysts and prior perception evidence; model it separately from base/neglect entries, with no duplicated event count.
+W6.11	Conflict	MC avoids powerful uptrends; DD favours some persistent momentum.	Keep separate candidate variants and report results by regime/structure; do not blend contradictory gates.
+W6.12	Reference	Extreme P/E is an investigation clue.	Use timestamped price/earnings basis and sector context; negative/near-zero earnings and one-offs invalidate simplistic valuation ranking.
+W6.13	Partial	Theme/sector preferences are historical opinions.	Dated theme registry with actual issuer economic linkage; no permanent technology preference or current-theme claim from old teaching.
+W6.14	Partial	New business and margin expansion can support a narrative.	Distinguish reported segment economics, guidance and reviewer inference; verify capacity/capex dependencies before quality tagging.
+W6.15	Partial	Recent listings preferred; years and missing quarters uncertain.	Use verified listing dates and as-filed prospectus/history; define short-history treatment, not invented growth comparisons.
+W6.16	Reference	Confusion-to-clarity and turnaround are narrative categories.	Record the specific uncertainty and new evidence with time; no automatic position-size multiplier from narrative strength.
+W6.17	Partial	Orders/commentary need capacity and sustainability context.	Extract binding status, economics, timing and constraints from primary disclosure; duplicate headlines cannot create new revenue or catalysts.
+W6.18	Open	Lucrative is undefined; growth and company size are context.	Replace the adjective with reviewed component facts and explicit unknowns; choose any scoring through D32/D24.
+W6.19	Partial	DD tests subsequent quarters and business drivers.	Create sector-specific metric templates and linked quarterly thesis reviews; carry across a new result invokes S12 and account checks.
+W7.1	Partial	Short checklist exists but viability/neglect are subjective.	Render common candidate components and next expected trigger; reuse S5 definitions rather than a second subjective scoring system.
+W7.2	Open	Sources explicitly do not solve ranking.	Implement D24 common ranker and freeze alternative-ranker trials; measure portfolio outcomes and capacity skips.
+W7.3	Answered	Six-to-eight one-minute tiles are an attention example.	Provide stable configurable grid with freshness/state badges; monitoring all held/working exposure remains independent of visible tiles.
+W7.4	Partial	Intraday first bias differs from pre-event bias.	Separate timestamped pre-event hypothesis and live rank revisions; later bias cannot justify an earlier order.
+W7.5	Partial	Bar-by-bar signals alter attention.	Update on completed available bars under selected variant; coalesce UI changes while preserving every actual decision snapshot.
+W7.6	Partial	Dead tile removal lacks exact definition.	D18/D24 define dead/expiry rules; cancel and reconcile pending entries before implying no exposure; retain family watch where appropriate.
+W7.7	Answered	Capacity constrains candidate selection; source counts are personal.	Use actual reconciled cash/reservations/risk rather than a fixed number of bids; log unallocated opportunities.
+W7.8	Conflict	Source reduces attention at cost; contract retains risk monitoring.	Keep order validity, residual exposure, stress and incidents active even when chart attention decreases.
+W7.9	Answered	MC does not rank using RVOL.	Omit RVOL from that ranker; liquidity/participation checks still required. Any volume-confirmed variant gets a separate experiment.
+W7.10	Answered	Review must use information visible at the decision.	Snapshot each decision at its own time; a 09:20 screenshot cannot substitute for 09:16 evidence.
+W7.11	Partial	Extension rejection caused a disputed miss.	Use declared extension metrics and preserve skipped opportunities; evaluate missed winners without retroactively changing the rule.
+W7.12	Conflict	Theme/season biases affect different traders differently.	Record evidence and selected variant beforehand; enforce theme exposure and season availability independently of conviction.
+W7.13	Reference	Peak replay has uncertain names/prices and differing tile counts.	Build a source-only case record; reconstruct data before golden expectations; use synthetic capacity contention for deterministic tests.
+W7.14	Reference	Three-to-four focus names are descriptive.	Measure attention and execution throughput; selected quantity/count follows account constraints, not a forced daily target.
+W8.1	Open	Velocity, hybrid and magnitude lack complete definitions.	D12 requires stop, trail, partials, carry, final exit and incident branches; undefined packages fail compilation.
+W8.2	Answered	Objective must precede entry.	Persist immutable attempt plan and evidence before reservation; prevent post-fill package replacement without explicit incident action.
+W8.3	Conflict	Bias/no-bias examples map to styles, not an account mandate.	D20 records human selection; missing bias does not auto-select velocity or authorize a wider stop.
+W8.4	Partial	Some stop/trail/carry examples exist; partials and exits incomplete.	Compile explicit management fields; validate compatibility with entry and session capabilities; no inherited hybrid no-partials assumption.
+W8.5	Answered	Do not change objectives to rescue a failed trade.	Version-lock attempt plan; later conviction may propose a new add/attempt through S10, preserving original risk history.
+W8.6	Partial	Day-trade versus carry classification is required by one mandate.	Record account-specific holding permission before entry; never infer prop/fund-manager constraints from a clipped discussion.
+W8.7	Partial	Time, mandate, margin and context shape choices.	D03/D20 require operator capacity and account permissions; unmonitorable package is rejected even if chart attractive.
+W8.8	Conflict	Shubham labels the same example magnitude and hybrid.	Store stated objective separately from actual management sequence; do not train a classifier on the inconsistent label as ground truth.
+W8.9	Reference	Anurag describes evolution to post-gap conviction.	Represent pre-entry allowed branches and subsequent evidence; avoid unlimited discretionary changes to an existing attempt.
+W8.10	Open	Context changes management, but no mapping is taught.	Define mapping explicitly or require timestamped human selection before entry; compare alternatives without hindsight selection.
+W8.11	Answered	Tight and wide stops have different trade-offs.	Measure shake-outs, capital time, drawdown and net outcomes on common entries; no style chosen from one winning example.
+W8.12	Conflict	Reported failure/win/return distributions lack reconciled samples.	Keep source claims out of priors/readiness gates; define net win/scratch/loss and estimate independently.
+W8.13	Answered	Outcome alone does not decide whether the process was correct.	Score policy adherence before viewing later P&L; counterfactual alternatives stay separate research runs.
+W8.14	Reference	Conviction may be experience or ego; no reliable automatic test.	Record evidence, uncertainty and reviewer identity; do not infer operator fitness or extra risk allowance from language.
+W8.15	Partial	Coherent management is required; hybrid mechanics unspecified.	Compiler rejects internally incompatible packages and missing branches; conviction cannot override S10/S12 limits.
+W9.1	Conflict	One-minute entry is typical; DD also allows intrabar action.	Implement completed-bar clock first; intrabar variant requires actual sub-minute observations and its own replay/execution evidence.
+W9.2	Open	Green first bar needs a pause; tightness and duration unspecified.	D18 defines pause grammar, depth/range, doji treatment and expiry; test boundaries and runaway rejection.
+W9.3	Partial	First-bar high anchors the conditional entry.	Freeze causal anchor and tick-valid trigger; S10 reserves before resting conditional submission; distinguish setup readiness from price crossing.
+W9.4	Reference	Waaree entry price/time and bar ownership are partly ambiguous.	Keep cited narration as teaching; reconstruct original bars/adjustments before asserting exact fill or golden test sequence.
+W9.5	Partial	Red first-bar high/day-low example differs from failed-breakdown tracking.	Choose one completed-red-bar trigger/stop pair per variant; no fill using final bar before receipt.
+W9.6	Partial	Anticipation uses preformed bias but is not fully specified.	V03 needs auction/continuous route, max price, information cutoff, risk reservation and protection plan before activation.
+W9.7	Conflict	2% stop versus half-size/4% examples do not bound actual loss.	Compute actual risk/scenarios and valid quantity; simulate opening gaps and unavailable protection without guaranteed 2% exit.
+W9.8	Open	Confirmation level is trader-specific.	Make it an immutable variant parameter or reviewed pre-entry choice; do not reduce confirmation because price already moved.
+W9.9	Partial	Oversized gaps, rejection bars, extension and illiquidity are avoided.	Specify each measurable veto and reason; candidate may remain for a distinct family setup without bypassing Day-0 gates.
+W9.10	Conflict	MC missed-for-day versus DD later-day opportunities differ.	Use explicit time windows and new-structure requirements; expired signal never becomes a chase order.
+W9.11	Answered	A marketable buy limit is not a breakout trigger.	Map intended trigger to verified broker semantics/session support; simulate conditional, limit and auction orders separately.
+W9.12	Partial	Prepare order parameters early for speed.	Precompute geometry/size estimates but revalidate freshness and account resources before any submission; setup must already be observable.
+W9.13	Reference	Opening volatility motivates preparation, not guaranteed timing.	Benchmark capture-to-decision-to-dispatch latency; do not optimize away necessary completed-bar or risk gates.
+W9.14	Reference	Peak entries and BDL stop scale are uncertain.	Flag chart reconstruction work; synthetic tests use explicit internally consistent prices, not guessed source numbers.
+W9.15	Reference	Early price and liquidity are proposed advantages.	Measure fill quality, opportunity returns and capacity versus later entries; no assumption of institutional synchronization.
+W9.16	Partial	Staged entries use different stops and ambiguous source risk math.	Implement per-tranche intent/stop and combined event/account risk; half-size does not halve risk if stop distance doubles.
+W10.1	Conflict	Flat, bar-low, day-low and gap-low stops coexist.	Choose stop model with entry variant; compute only known anchors; never take whichever gives desired quantity after the fact.
+W10.2	Partial	2%-or-less is a source bracket, not an account setting.	D11/D25 define stop limits and risk independently; reject/wait if chosen structural model exceeds its permitted width.
+W10.3	Conflict	Wide bar may mean wait, fixed stop, smaller size or skip.	These are separate permitted branches/variants; no moving structural invalidation inside the bar to manufacture compliance.
+W10.4	Conflict	MC accepts narrow day-low stop; DD rejects day-low approach.	Keep distinct playbooks and source attribution; freeze session low at decision, not eventual daily low.
+W10.5	Partial	No-middle-stop principle lacks a mechanical bracket.	Require exact stop selection and maximum risk; classify ambiguous geometry as unspecified rather than use subjective conviction.
+W10.6	Answered	Source uses tight low-ADR stops without extra buffer.	Translate chosen stop into valid ticks; verify spread/cost/capacity; no inference that tiny price risk permits unlimited notional.
+W10.7	Partial	Rupee stops are used with inconsistent scope.	Represent all stops in price ticks plus percentage; whole-share feasibility and account caps handle high-priced shares.
+W10.8	Partial	0.5%/stop arithmetic is illustrative; account risk unstated.	Leave mandate fractions null until D25; size with max fill, exit allowance and effective nonlinear charges.
+W10.9	Answered	Preparation avoids mental arithmetic during entry.	Cache provisional sizing tables for UI; authoritative allocation recomputes current cash/risk/quotes before reservation.
+W10.10	Reference	Worked rupee examples omit friction and some caps.	Use as arithmetic teaching, plus cost-aware fixtures; prove final quantity satisfies every constraint after tick rounding.
+W10.11	Conflict	Half-size/double-stop and first-tranche risk were disputed.	Calculate each tranche explicitly in rupees; preserve combined event risk and cost, not ambiguous spoken percentages.
+W10.12	Partial	Holding objective can use different stop and size.	Package selects stop before entry; apply identical account/stress constraints and record carry eligibility independently.
+W10.13	Partial	Exact narrated stop price is uncertain; valid tick is mandatory.	Use dated security tick and broker trigger-limit rules; preserve historical price ambiguity rather than asserting an invalid old tick.
+W10.14	Partial	Stops follow fills; source broker anecdotes lack current proof.	D28 verifies capability; protect each confirmed partial residual and reconcile pending stop/order states without duplicating sells.
+W10.15	Answered	Carried stop does not bound opening loss.	Model joint overnight and multi-session unavailable-exit scenarios from marks and entry; no fixed maximum loss from one circuit band.
+W10.16	Open	No universal size cap or meaning of margin is taught.	D25 supplies explicit funded notional, issuer/theme, planned and stressed limits; bid count is display only.
+W11.1	Partial	Selling, stop adjustment and pyramid risk are the management steps.	Run verified-position state machine with selected package; fill/reconciliation events take priority over chart interpretation.
+W11.2	Open	Optimum thesis-failure point is subjective.	Define stop-change conditions and anchor availability; no risk reduction recorded until modification is verified.
+W11.3	Open	Selling pattern is undefined beyond examples.	D21 chooses explicit close/break/reclaim grammar; single red bar does not automatically imply selling pressure or exit.
+W11.4	Partial	Swing-low→breakout-low→cost sequence lacks complete triggers.	Specify causal pivot confirmation, R definition and cost-plus; register as one management version, not universal MC rule.
+W11.5	Partial	Persistent trail uses a breakout bar and a one-minute 10 MA.	Fix MA type/warm-up and red-bar-high crossing; keep daily 10-MA add separate; validate time availability.
+W11.6	Reference	Waaree sequence lacks exact exit and fill times.	Archive source sequence and uncertainty; measured replay requires original bars/fills; do not book an exact zero-cost scratch.
+W11.7	Conflict	Caption one hour may mean 1R.	Retain uncertainty; choose an explicit testable threshold with its own provenance, not claimed verbatim source authority.
+W11.8	Open	Trigger-limit precision/spacing was never resolved.	D19/D28 define supported tick-valid stop orders and contingency; test triggered-unfilled behaviour rather than universal spacing.
+W11.9	Conflict	11:00, fast cost and reclaimed-pullback rules differ.	Separate management versions on identical entries; specify any override before testing and compare net tails/missed winners.
+W11.10	Partial	Reclaim precedes trail but pullback boundaries unspecified.	Implement causal pullback/reclaim state machine; target under observed pullback, monotonic stop, verified modification.
+W11.11	Reference	BDL illustrates a tight trail failure with uncertain prices.	Review against the actually selected package; preserve new re-entry candidate without declaring original policy wrong solely from later gains.
+W11.12	Reference	Most action early is descriptive, not a monitoring cutoff.	Continue protection/feed/account monitoring after 11:00; schedule explicit package time rules and session cutoffs.
+W11.13	Partial	Pullback add and upper-band room examples exist.	Use actual effective limits and quantity capacity; add returns through S8–S10 with independent stop and combined stress.
+W11.14	Conflict	Tranche stops described but combined risk not reconciled.	Maintain separate lot stops and shared event budget; reduce/skip add if total risk fails, without forcing core stop upward.
+W11.15	Answered	Several positions compete for cash and attention.	Account allocator and monitoring cover all positions/working orders; visible tiles cannot release reservations or protection duties.
+W11.16	Conflict	Source distinguishes profits/capital as if cost stop were risk-free.	Report entry-based planned loss, current-mark giveback and gap stress separately; continue monitoring and cost accrual.
+W11.17	Partial	Bias examples keep original stop; package controls actual action.	Freeze wider-hold rule before entry; no retrospective change from fast trail to original wider stop.
+W11.18	Open	Hybrid partials and leftover velocity carry are unspecified.	D12/D22 require partials and cutoff branch; carry only preauthorized and passing current funding/stress/protection.
+W12.1	Answered	Carry classification must precede the trade.	Record eligibility before submission and recheck S12 conditions; failed day trade cannot self-convert into carry.
+W12.2	Partial	Original/deep stops and no-partial example do not define all holds.	Specify daily versus intraday invalidation, protection validity, partial rounding and residual stop; hybrid remains incomplete until chosen.
+W12.3	Partial	Upper-half close is proposed and unavailable before final close.	Choose provisional pre-cutoff measure or official-close/next-opportunity action; never combine final-close knowledge with same-close fill.
+W12.4	Reference	Ideal cool-off and strong later days are expectations.	Track observed path features; act only on selected invalidation/time rules, not failure to resemble an anecdotal ideal.
+W12.5	Partial	Conviction can build after three/four sessions.	Record dated evidence; changes allowed only within predeclared branches or fresh add/attempt evaluation.
+W12.6	Partial	Demand/relative strength observations inform conviction.	Compute benchmark-relative behaviour and price/volume proxies; do not assert holders refused to sell from OHLC alone.
+W12.7	Conflict	Waaree reversal day and actual stop execution are ambiguous.	Keep alternative case interpretations until original chart/order evidence resolves them; no fabricated definitive Day-2 label.
+W12.8	Reference	DCB illustrates carry/stop trade-off.	Compare fixed management versions on complete data; later winner does not validate an earlier funding or exit assumption.
+W12.9	Reference	Ashapura near-miss day and stop are uncertain.	Preserve source case with unresolved fields; use independently reconstructed data for measured conviction/exit features.
+W12.10	Reference	Early entry can give room for later adds/pullbacks.	Measure weighted costs and actual surviving inventory; early profits do not waive add or current-equity stress limits.
+W12.11	Partial	Extension suggests pause; no automatic sell rule taught.	Hold/manage under selected package; block adds until their own defined setup appears; no inferred profit target.
+W12.12	Partial	Multi-day pullback to 10 MA is an add example.	Specify daily MA and causal reclaim; size add through S10 and maintain core/residual protection after partial exits.
+W12.13	Open	Masterclass lacks full profit target/terminal exit rules.	D22 requires trailing, time and final-exit semantics; close-based exits execute next eligible opportunity with cost/fill modelling.
+W12.14	Conflict	DD calls partial long reduction a hedge and mentions shorts.	Implement actual owned-share reduction/rebuy only within mandate; separate short overlay is outside first long-cash route.
+W12.15	Partial	Quarterly review horizon is narrative, not a full holding policy.	Link next results to fresh thesis/risk review; choose stalled-hold and capital-reallocation rules before replay.
+W12.16	Answered	Phase transitions, funding and gap risk affect carry.	Load security/date/broker profile, validate next-session protection and run joint stress; future session rules do not apply early.
+W13.1	Answered	EP family permits later attempts under one catalyst.	Separate family setup, attempt and tranche IDs; preserve parent event and remaining budget through every route.
+W13.2	Conflict	Run-up usually defers Day 0; surprise exception is disputed.	Apply selected Day-0 gate and route deferred candidate to independently specified family setup; no hindsight exception.
+W13.3	Partial	Intraday results, overhead MAs and late news lead to later setups.	Retain original timing and rejection reason; compute new structure on its own clock rather than reuse first-bar entry.
+W13.4	Open	EP pullback needs depth, MA and confirmation definitions.	D23 specifies observed pullback and reclaim; daily-close version creates next-executable signal, with real structural stop.
+W13.5	Partial	Demand quality matters more than flag name.	Define causal demand/relative-strength/contraction metrics or reviewed rubric; do not infer hidden buyer intent.
+W13.6	Conflict	3M chart/stop absent; proposed capped structural stop is inconsistent.	Use defined structure low and reject if too wide; separate fixed-stop trial; reconstruct chart before case-specific assertions.
+W13.7	Partial	Next-day ORB after extension may be premature.	Implement extension/cool-off gate per family variant; DD fixed-stop later-entry method stays separate.
+W13.8	Answered	Do not enter simply from fear of missing an extended winner.	Require new structure, bounded fill and remaining budget; journal discretionary urge as a note, never a trigger.
+W13.9	Partial	Fresh logical entry after stop-out is allowed; exact trigger absent.	Re-entry creates new attempt with declared reclaim/stop/management and retained realized event losses/costs.
+W13.10	Reference	DCB re-entry can fail under fast trailing.	Compare source packages with identical causal inputs; do not choose magnitude after observing a future winning move.
+W13.11	Open	Second way to catch late movers was never stated.	Mark source gap; implement follow-up/re-entry only from separately specified supported rules, not invented attribution.
+W13.12	Partial	Failed earlier events can precede a new successful result.	Link distinct result catalysts and earlier outcomes; next event must be materially new, with issuer/account exposure still counted.
+W13.13	Partial	Repeated hyped failures are a warning, not a precise veto.	Use D15 popularity evidence and explicit attempt/loss caps; no unlimited attempts based on changing narrative labels.
+W13.14	Reference	Family mappings of Waaree/Ashapura/BDL are inferred.	Keep mapping provenance and day-count uncertainty; use actual chart evidence for calibrated reset/flag labels.
+W13.15	Conflict	Local stop-distance/time ranking differs from common ranker.	Operating-guide ranker governs; D24 separately tests time priority and records capital/attention contention across families.
+W13.16	Open	Attempt/add count, expiry and event loss budget are proposals.	D30 specifies counts, gain-replenishment and fixed rupee allowance; continuation failure does not delete reset research or holdings.
+W13.17	Partial	DD adds later-day monitoring and trading around a core.	Plan those as explicit variants with inventory/cash/cost transitions; original missed signal remains expired.
+W14.1	Answered	Process adherence and outcome are separate.	Compute compliance from frozen inputs/policy first, then economics; preserve correct losing trades and incorrect profitable trades.
+W14.2	Partial	Replay prompts exist without a formal journal template.	Turn prompts into structured review fields with evidence links and reviewer timestamps; subjective counterfactuals separate from actual decisions.
+W14.3	Answered	Decision-time context must be frozen.	Store immutable snapshots for every actual action, not only 09:20; allow replay clock to reveal information sequentially.
+W14.4	Answered	Study failures and all formed setups.	Use all-discovered cohort with rejects/unfilleds; report exclusions and sample selection before estimating performance.
+W14.5	Answered	Higher-timeframe review helps interpret noise and reclaim.	Generate causal 1/5-minute/daily views with shared adjustment basis; later review features cannot alter earlier decisions.
+W14.6	Answered	Journal asks process/capital-allocation questions rather than regret.	Capture allocation constraints and alternative opportunities at the time; evaluate opportunity cost in a portfolio simulation.
+W14.7	Partial	Event/attempt fields are proposed and contract adds operational lineage.	Implement linked event, attempt, tranche, decision, fill, reservation, cost and incident tables with reproducible case exports.
+W14.8	Answered	Blind replay on light days builds execution skill.	Use simulator isolated from account credentials; hide future bars and log recognition, sizing, cancellation and recovery latency.
+W14.9	Reference	Physical drills and small-account suggestions are personal advice.	Offer replay drills and measure operator task performance; no live capital allocation or readiness inferred from practice volume.
+W14.10	Reference	Price feedback and hindsight warnings motivate disciplined review.	Record hypothesis/invalidation before outcome; review against observed evidence instead of declaring market expectations known.
+W14.11	Reference	Conviction/ego distinction is not a measurable source rule.	Record explicit evidence and overrides; no language-model psychometric decision or budget escalation.
+W14.12	Answered	Trade-offs are judged against the preselected policy.	Compare net tails, shake-outs and capital time; early trail is a violation only if that package forbids it.
+W14.13	Partial	Rule changes need data; small diagnostic samples do not prove readiness.	Register all trials, chronological splits, costs and tail/winner sensitivity; promotion uses D35 evidence gates.
+W14.14	Conflict	Illustrative process scores risk retrospective judgement and uncertain fills.	Score only reconstructable decisions against their chosen policy; unresolved examples stay teaching cases, not verified performance.
+W14.15	Partial	Quarterly deep dive cadence exists; exact metrics are proposals.	Generate season cohort/coverage, net outcomes, matured participation and capacity reports; keep source distributions separate.
+W14.16	Reference	Psychology and edge claims are unverified teaching statements.	Use review prompts and mandate-defined drawdown/fitness actions; anecdotes cannot override account controls or evidence requirements.

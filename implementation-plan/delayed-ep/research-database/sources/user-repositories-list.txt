@@ -1,0 +1,150 @@
+Yes. For backtesting Indian stocks, NIFTY/BANKNIFTY futures and options, I found several useful open-source repositories—including ones designed to work with Claude Code and Codex.
+
+The most interesting are not just traditional backtest engines. Some allow AI agents to generate strategies, run historical simulations, optimize parameters and evaluate results automatically.
+
+## Top GitHub repositories for Indian-market backtesting
+
+| Repository                                                                                                              | Best for                                                  | Agentic capability                | My assessment                       |
+| ----------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- | --------------------------------- | ----------------------------------- |
+| [VectorBT Backtesting Skills](https://github.com/marketcalls/vectorbt-backtesting-skills?utm_source=chatgpt.com)        | NSE stocks, futures, strategy comparison                  | Claude Code / Codex skills        | Best overall starting point         |
+| [Backtesting Autoresearch](https://github.com/marketcalls/backtesting-autoresearch?utm_source=chatgpt.com)              | Autonomous AI strategy discovery                          | Repeated agent-driven experiments | Best for agentic research           |
+| [Bhav — Backtesting NSE](https://github.com/bhawuk-arora/Backtesting-NSE?utm_source=chatgpt.com)                        | NIFTY/BANKNIFTY options                                   | Claude-assisted strategy creation | Best for options                    |
+| [NIFTY Options Research Lab](https://github.com/sahilempire/nifty-options-research-lab?utm_source=chatgpt.com)          | Testing options strategies rigorously                     | Python research workflow          | Best for skepticism and validation  |
+| [Dalal Street Skills](https://github.com/Adityaraj0421/dalal-street-skills?utm_source=chatgpt.com)                      | Claude-driven Indian stock analysis and trade simulations | Native Claude Code skills         | Best for trade-level analysis       |
+| [Claude Trading Skills India](https://github.com/Shubhamkumartrichy/claude-trading-skills-india?utm_source=chatgpt.com) | Indian-market research and backtests                      | Includes a `backtest-lab` skill   | Best general-purpose Claude toolkit |
+
+All six are real public repositories. Their published features are documented, but none of these projects should be treated as proof of a consistently profitable trading strategy.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub+5
+
+
+
+## 1. VectorBT Backtesting Skills — my first choice
+
+This repository is designed for coding agents rather than requiring you to write every strategy manually.
+
+It includes 12 strategy templates, Indian trading-cost models, benchmark comparisons, parameter optimization, walk-forward validation and robustness testing. Data can come from OpenAlgo or your own files.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+Install in your Claude Code or Codex project:
+
+```
+npx skills add marketcalls/vectorbt-backtesting-skills
+```
+
+Then give your agent commands such as:
+
+```
+/backtest ema-crossover RELIANCE NSE D
+/backtest rsi SBIN NSE D
+/backtest supertrend NIFTY NFO 5m
+/optimize ema-crossover SBIN NSE D
+```
+
+These generate and execute strategy backtests once the Python environment and historical data source are configured. Indian-market data via OpenAlgo generally requires a connected broker/API setup.
+
+## 2. Backtesting Autoresearch — most interesting for AI research
+
+[GitHub: marketcalls/backtesting-autoresearch](https://github.com/marketcalls/backtesting-autoresearch?utm_source=chatgpt.com)
+
+This is closer to an autonomous strategy-discovery system.
+
+How its agent loop works
+
+AI modifies strategy.py
+
+Proposes a new trading hypothesis
+
+Runs VectorBT backtest
+
+Uses a fixed evaluation harness
+
+Scores performance
+
+40% CAGR · 30% Sharpe · 30% drawdown protection
+
+Keeps or reverts the strategy
+
+Records experiment in results.tsv and repeats
+
+Workflow described in the repository's README.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+marketcalls/backtesting-autoresearch · GitHub
+
+One caution: this is a very small experimental repository. Repeatedly optimizing the same historical period can easily produce a strategy that looks brilliant but has no future predictive ability. I would add a separate untouched final test set and require rolling out-of-sample results.
+
+## 3. Bhav — best if you want to test Indian options
+
+[GitHub: Bhav NSE Options Backtester](https://github.com/bhawuk-arora/Backtesting-NSE?utm_source=chatgpt.com)
+
+This is particularly useful for NIFTY and BANKNIFTY options because it operates on actual historical option premiums, not just underlying index movement.
+
+It supports 1-minute bar replay, option entry/exit simulation, historical expired contracts, partial position closing, Indian transaction costs, Monte Carlo summaries and a web dashboard. It can also generate a Python strategy using the local Claude CLI.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub+1
+
+
+
+For example:
+
+```
+bhav generate "Sell an ATM straddle at 09:20.
+Exit both legs if combined premium loss exceeds 30%.
+Otherwise exit at 15:15." --out straddle.py
+
+bhav run straddle.py --start 2025-08-01 --end 2025-09-30 --data-source excel
+```
+
+The repository includes a sample dataset for offline experimentation. For real expired-option candles through Upstox, the provider documents an Upstox Plus subscription requirement; verify how much history is available before choosing a multi-year test period.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://upstox.com\&sz=32)
+
+Upstox Developer API+2
+
+
+
+## 4. Established engines worth knowing
+
+If your priority is technically sound backtests rather than agent integrations, I would also consider these two foundations.
+
+| Engine                                                                      | When I'd choose it                                                                                                                        |
+| --------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| [VectorBT](https://github.com/polakowo/vectorbt?utm_source=chatgpt.com)     | Rapid testing of thousands of parameter combinations, equity momentum strategies, multi-asset portfolios and automated strategy research. |
+| [Backtrader](https://github.com/mementum/backtrader?utm_source=chatgpt.com) | Event-driven simulations, complex order handling, stop/limit orders, commission schemes and slippage.                                     |
+
+Both are market-agnostic Python engines; you supply Indian-market historical data and the correct market rules.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub+1
+
+
+
+OpenAlgo also now provides an OpenScript chart backtester, introduced in its September 2026 release. That is convenient for testing individual chart strategies, although I would still favor a dedicated engine for rigorous multi-year portfolio or options research.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+## What I'd build for Indian markets
+
+I would start with a NIFTY 200 swing-trading research environment before exploring intraday options. It is comparatively easier to collect historical data, estimate transaction costs and evaluate strategies without option-expiry and liquidity complications.
+
+The system would use Claude or Codex to propose strategy changes, VectorBT to evaluate them, OpenAlgo or saved data for market history, and a fixed out-of-sample test harness. Every report should include returns after charges, Sharpe, maximum drawdown, trade count, turnover and performance against NIFTY 50.
+
+For options, I would switch to Bhav and focus on actual traded contract prices, bid-ask slippage, expiry rules and lot sizes.
+
+My preferred combination: VectorBT Backtesting Skills + Backtesting Autoresearch for equities; Bhav for NSE options. These are research tools, not demonstrated sources of profit, but they give you a practical way to discover whether any agent-generated strategy has a repeatable edge.

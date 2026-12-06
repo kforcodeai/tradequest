@@ -1,0 +1,31 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local drafts and upstream checkouts used for research.
+/tmps/
+/repositiories/*/
+
+# Source transcripts and copied research material.
+/Ankur Patel-2119766962167595042-twitter-thread.com.md
+/videos/*/transcript.*
+/videos/*/parts/
+/implementation-plan/delayed-ep/sources/**/captions*.json
+/implementation-plan/delayed-ep/sources/**/transcript*.md
+/implementation-plan/delayed-ep/sources/hindi-delayed-ep-original.txt
+/implementation-plan/delayed-ep/sources/hindi-delayed-ep-paragraphs.md
+/implementation-plan/delayed-ep/sources/reference-threads/**/original-*
+/implementation-plan/delayed-ep/sources/stockbee/**/image-*.png
+/implementation-plan/delayed-ep/assets/illustrated-thread/
+
+# Cached market evidence and generated databases.
+/implementation-plan/delayed-ep/research-database/sources/market-pilot/objects/
+/implementation-plan/delayed-ep/research-database/sources/market-pilot/pdf-text/
+/implementation-plan/delayed-ep/research-database/sources/market-pilot/pdf-previews/
+/implementation-plan/delayed-ep/research-database/sources/market-pilot/web-*.txt
+/implementation-plan/delayed-ep/research-database/sources/market-pilot/vendor-normalized.json
+/implementation-plan/delayed-ep/research-database/sources/market-pilot/nse-collection-manifest.json
+/implementation-plan/delayed-ep/research-database/sources/market-pilot/nse-pilot-replay.json
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

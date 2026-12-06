@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-11-09",
+  "release_id": "pilot-5347e7dc0a9eae1dca21",
+  "python": "3.9.6",
+  "sqlite": "3.51.0",
+  "database_sha256": "673ed784f132e05338245b7df3d1c1323ef6772fa5bc2e669a5eafd1042bfacf",
+  "checks": {
+    "fictional_schema_cases": 30,
+    "fictional_replay_cases": 11,
+    "primary_event_dates": 44,
+    "nse_archives": 436,
+    "current_release_bars": 3842,
+    "current_release_daily_episodes": 44,
+    "separate_data_audits": 2,
+    "selected_cases_per_category": 2,
+    "selected_distinct_events": 10,
+    "modeled_completed_episode_ledgers_reconciled": 16,
+    "sqlite_integrity": "PASSED",
+    "foreign_keys": "PASSED",
+    "offline_idempotency": "PASSED_DATABASE_HASH_UNCHANGED",
+    "selected_document_and_chart_hashes": "PASSED",
+    "visual_review": "ALL_TEN_CHARTS_CONTACT_SHEET_INSPECTED",
+    "existing_generated_artifacts": 21
+  },
+  "scope": "Illustrative outcome-selected cases; hypothetical executions and proxy costs, no independently validated edge or actual broker fills"
+}

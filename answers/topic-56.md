@@ -1,0 +1,73 @@
+## 56. Masterclass peak-day replay: the 14th — Ashapura, BDL, Muthoot, GIC, Rubicon, the tiles
+
+*Agent use:* follow the [shared contract](agent-contract.md) and [current Indian-market reference](india-market-reference.md). Source teachings and proposed defaults are not automatically executable policy.
+
+On the peak day, “the 14th”, Anurag cut 15–20 gap-ups to 8–9 names at 9:07 with only a neglect, trend and liquidity screen, then traded six 1-minute tiles: margin limited him to Ashapura (~₹664, 2% stop) and BDL (₹30 stop), BDL was scratched at cost while Ashapura “just survived”, GIC went untaken for lack of margin, and Muthoot was skipped on a “mini bias”, his point being that even the busiest day comes down to 3–4 decisions.
+
+**Q847. Which day is the “14th” peak-day replay, and what counts did Anurag give for results, gap-ups and the final list?**
+*Taught.* Asked how to prioritise five or ten EPs, Anurag took “the worst of the days”, the 14th, “probably one of the peak days” (MC P6 ~2:54:22). Its gap-ups came from the 13th's results: 266 results, “roughly about 110” after filtering (garbled), and “about 15 to 20” gap-ups. Screening left “roughly about eight to nine stocks”, tiled eight-way (P6-R60 ~3:08:45). In P7 he says “100-plus results”, a priority list of “maximum 8 to 10”, and “only about 8–10 gap-ups” this season (P7-R23) (MC inconsistencies #4). The month isn't stated. The Persistent evening is also called the 14th, and the names suggest mid-November 2025, unconfirmed (inconsistencies #13).
+
+**Q848. What exactly was the 9:07 screen allowed to decide, and what was it not for?**
+*Taught + India fact.* At 9:07 (or 9:01 on some portals), sort the gap list and read the top 10–15 (MC P6-R44 ~3:00:32). Keep ~3–10% and don't focus on 10–12%+. A stock opening at the 20% circuit shows up but isn't taken (P6-R45). Ask only whether the gap is “workable”: neglected or not, in an uptrend or not, and how management would change (P6-R47). “You're not timing an entry; you're not looking for the stop loss.” Remove illiquid and tiny names, which cluster at the bottom of the list (P6-R46), and keep doubtful ones “in the tile” without priority (P6-R48). India fact, checked 8 November 2026: under NSE's current regular pre-open, order entry closes randomly during 09:08–09:10. Both 09:01 and 09:08 snapshots can remain indicative; use the published auction result and the date-specific session profile ([NSE pre-open](https://www.nseindia.com/static/products-services/equity-market-pre-open); see Q306 and Q959).
+
+**Q849. Which names survived the aye-or-nay pass on the 14th, which were dropped, and why?**
+*Taught.* Kept (MC P6 ~2:56–3:08):
+- BDL: “a decent context”;
+- the mining name, very likely Ashapura: debated, “not bad, keep a track”;
+- “Apar” [?]: “can work”;
+- Muthoot: “looked stretched”, kept as “an actual uptrend”;
+- Rubicon [?]: possibly an IPO with no previous-quarter result, “I'll take it for right now” (P6-R59).
+
+GIC was named with no verdict here but appears in P7's tiles. Dropped: a very small first name; a base-forming name, “very small” despite its base; a “not very liquid” name; a post-market illiquid name; “Dollar” [?]; three very illiquid names; “SRM” [?] (P6-R46). The verdict on a ₹1,600 cr stock that had “simply sunk” is garbled. Most names aren't spoken, so the full list needs the chart.
+
+**Q850. Why did Akshay say no to Ashapura, and how did Anurag and the others push back?**
+*Taught.* Akshay: “it has already run up” since June. The mining sector was doing well and the catalyst was “already known”, so the surprise “might not be that good”. The gap is “an emotional reaction”, institutions may not follow, and in a magnitude or hybrid hold “it might just retest the lows” (MC P6-R52 ~2:57:25–2:58:28). Anurag: “Are you defining neglect just because it's gone up since June?”, and does the gap negate that theory? (P6-R51). Akshay: “Not in its entirety.” Others: Vivek “would take it”; one participant was “close to no”; another saw “the mild-uptrend category”; another a possible Stage 3 start. Contrast: Chirag's skip rule covers a sharp ~5-day run-up, not a months-long trend (P4-R17), and Anurag reads neglect from momentum, not price level (P4-R10).
+
+**Q851. What was Mayank's base-depth hypothesis, and how did Anurag, Jitin and Vivek answer it?**
+*Taught.* Mayank: this stock's base was ~16% deep with its bottom formed, so an EP would come in the base's upper part. Thyrocare's base was ~25% deep, with its EP near the bottom. Is the latter more likely to fail, because supply from the start of the base remains? (MC P6-R53 ~2:58:28–3:00:32). Anurag: if the gap negates base depth and the earlier big bars, look only at neglect, uptrend or not, and whether it approaches the ATH “with force, or… with laxity”. If you still believe it, “keep it in the bias, in the tile, and then not prioritise it”. Jitin: Day 0 is “just good results… and the gap-up”. Vivek: “the EP is covering a lot of it”, apart from pre-EP behaviour over the last few days (P6-R54). A participant's counterpoint: avoid prior insider buying, intense sell-offs and spikes; a mild uptrend steepens, 30° → 45° (P6-R55–R57).
+
+**Q852. How did Muthoot go from “actual uptrend” to “extended” to “mini bias” across Parts 6 and 7?**
+*Taught.* In P6 a participant said it “looked stretched”. Anurag kept it: “this is in an actual uptrend”, and its approach to the ATH differs from Ashapura's, so “my management will differ” (MC P6-R50 ~3:08:45). In P7: “Muthoot for you was extended.” A participant refused it because the prior move and the first-candle move were “quite high compared to the ADR”, so the stop would be too wide. He'd skip even a pullback “unless it consolidates for a long period of time” (P7-R10, P7-R11 ~3:13:10). In hindsight Anurag: “we had a mini bias… Otherwise, even in Muthoot an entry was forming” (~3:18:22). Lesson: the extended filter is a judgement, and it can cost you a valid setup (MC inconsistencies #11).
+
+**Q853. What did the six tiles show after the first bar, and what did Vivek, Akshat and Anurag do with it?**
+*Taught.* The tiles appear to be GIC Re, Muthoot, BDL, Ashapura, a Jubilant company and “G Power”/GPIL [?] (MC P7 notes). Watchlists differ by person: Muthoot was extended for Anurag, and Ashapura “came into my list; it may not have come into others'” (P7-R2 ~3:10:06). Vivek: “three negative bars… look for a failed breakdown”, probably meaning three tiles opened red. Anurag: don't act yet, “you are just tracking” (P7-R3). Akshat: “wait for the next [bar]”. Jubilant then built “like an inside candle” and stayed on the watchlist (P7-R5). P6 ended with an eight-way tile; why P7 shows six isn't explained.
+
+**Q854. Why did Anurag say the early GIC and Muthoot entries were easy to miss, and what did margin and “get your first bias” change?**
+*Taught.* Both gave an entry that needed a bid “the moment the 9:16 [?] candle got over”. “I would have missed this too, unless I had a stock bias here” (MC P7-R4 ~3:11:06). The easier entries for him were BDL or Ashapura. “Get your first bias”: decide early which stocks you actually want (P7-R6). Under margin restrictions you get “only three to four bids… in a day”, and “I am already full on margin… Even if I want to put four, I can't” (P7-R7 ~3:12:07). Then re-rank bar by bar. GIC “became better” with a break above the first minute's high, then was “consolidating very well”: “either the bid will come, or you are getting ready for a bid” (P7-R8, P7-R9 ~3:13:10).
+
+**Q855. Which three entries triggered, which two did Anurag take, and what did he say about the Ashapura entry?**
+*Taught.* “Three entries till now”: GIC (heard as “GE”), Ashapura and BDL (MC P7 ~3:14:10). BDL looked “like the perfect opening range breakout”, and he thinks Priyanshu or Aditya took it. Marking a participant's Ashapura entry: “This is actually a very aggressive entry… but a good run, if you are aware about [it]” (P7-R12). Nobody was in G Power. “I am only taking Ashapura and BDL right now”, because margin allowed only two (~3:15:11). Earlier, “till now a pivot has not come here” referred to one of the names, probably Muthoot; which one is unclear (~3:13:10).
+
+**Q856. What initial stops went on Ashapura and BDL, what do they imply about price and size, and what doesn't fit?**
+*Taught + Inferred.* Ashapura: entry ~₹664, and “a 2% stop loss, ₹12–13” (2% of 664 = ₹13.3). The stop level itself is garbled, probably ~₹651 (MC P7-R14 ~3:15:11). BDL: “the same thing… let me take like a ₹30 stop loss”. Both were set in real time, “within the 5 minutes” (P7-R13). Who set them is uncertain, probably Anurag. Inferred: at 0.5% risk on ₹10 lakh, Ashapura's ₹5,000 ÷ ₹13 ≈ 384 shares ≈ ₹2.55 lakh, about 25%. If ₹30 is 2%, BDL was near ₹1,500, which conflicts with the later ₹320 → ₹314 trail example if “DEPL” there means BDL (MC inconsistencies #14). Needs the chart.
+
+**Q857. Why would Anish move Ashapura's stop to cost only above ₹710, and what happened to Ashapura?**
+*Taught.* Asked whether his Ashapura stop was at cost, Anish said: “only if it now crosses 710” (MC P7-R16 ~3:16:16). Anurag's paraphrase: wait for a pullback, then its reclaim. Anish's reason: price “is in that range where if one drop comes, it will blow straight through… it's too close to the stop loss now” (P7-R15). Anurag later endorsed this (P7-R20). Another participant said Ashapura's stop was “definitely” at cost. Intraday it “literally… gone to the moon”; on the higher timeframe, “Ashapura just survived” (~3:21:24). On the daily chart, Day 1 was “not a very great move”; it flagged for three days, and “if it had not reversed on the fourth day, this would have hit our stop loss” (P7-R36 ~3:28:03). Here Day 1 is the gap day (MC inconsistencies #1).
+
+**Q858. How was BDL lost, what did Anurag say about the failure, and how does it sit with the “no capital at risk by 11:00” rule?**
+*Taught + Default (test).* BDL's stop went to cost (“BDL had come to cost”), and it stopped out “at cost, or else below cost… just around that” (MC P7 ~3:17:20, ~3:20:24). On the 5-minute chart: “If after stopping out here it comes up, this now becomes the re-entry.” Quoting Chirag: “the entry has failed, but your stock has not actually failed… We failed here only because we raised our stop loss too tight” (P7-R19). Better: let the pullback be reclaimed, so “if at 320 your stop loss was moved to the 314 region, it would have stayed there” (P7-R20, P7-R21). Review: “BDL fails” (~3:21:24). Conflict: P6-R20 wants no capital at risk by ~11:00, while BDL shows that cost too early fails (MC inconsistencies #9). Default (test): move to cost after the first reclaimed pullback, or at 11:00 at the latest, and log which rule scratches more eventual winners.
+
+**Q859. Why wasn't GIC taken, what would have happened, and with margin for one more at 9:20, what would you do?**
+*Taught + Inferred.* “Because BDL is there, the third position was not taken.” Otherwise GIC “would have been taken at the entry of the second candle, or even at the fifth candle”, and “it would be dangling like now” (MC P7 ~3:17:20–3:18:22). Judge that choice on “the 9:20 context”, not hindsight (P7-R18). “If I had margin for the third stock, GIC would have entered”, and “even G Power would have”. A speaker added that he'd have moved it to cost and been stopped out. With positions for only two stocks, “we are still staying with them” (P7-R17). With margin for one more at 9:20 (Inferred): take GIC, the best-consolidating trigger, but don't sell a working position to fund it.
+
+**Q860. What were Anurag's peak-day takeaways about workload and timing?**
+*Taught.* “Even on the tightest day, the decision-making is not as hectic” (MC P7 ~3:20:24). With 100+ results the priority list was at most 8–10. With eight tiles, 2–3 drop out in the first 2–4 minutes, leaving 3–4 stocks, “which is what you would do on a normal day also” (P7-R23). Rider: on a real day, pullbacks in older EPs and existing positions also take time (P7-R24). Once a stop is at cost, the position needs no attention (P7-R22). “Most of your action got over within the first hour”; after that the only risk is a late pullback stopping you out at cost (P7-R25). Review on a higher timeframe: “BDL fails… Ashapura just survived… the GPIL is okay” (P7-R26).
+
+**Q861. Asked whether first-minute RVOL could rank Ashapura, BDL and GIC, and how many tiles to run, what did Anurag say?**
+*Taught.* RVOL: “in an EP the RVOL is always going to be high”. Day volume is “nowhere comparable” to the prior average, and the first half hour carries the bulk of the day's volume (MC P7-R27 ~3:22:47–3:23:57). On ranking candidates against each other by RVOL: “Practically, I don't think that has ever helped me.” No threshold or formula is given. Tiles: “normally there are eight”, and two screens allow 16, but beyond that it's “too difficult on the eye”, so 6–8 is enough on a normal day (P7-R31). He bought a third screen for EP days after tracking ~12 stocks at a time in April '23 (P7-R32). Tiling means the chart grid, not building a position in tranches (MC overview, Gaps).
+
+**Q862. After the 14th, where did Anurag's conviction in Ashapura come from, and why does he still value the Day-0 entry?**
+*Taught.* Ashapura's Day 1 was “not a very great move”. It flagged for three days and would have hit the stop had it not reversed on Day 4; that reversal “built up my conviction” (MC P7-R35, P7-R36 ~3:28:03). He used to pre-set objectives, giving more room for a very good gap, very good results, personal bias, IPOs, and news or theme stocks; now conviction comes from Days 2–5 (P7-R34). Day 0 still matters for three reasons:
+- it lets him pyramid more at a lower cost and hold through pullbacks (P7-R38);
+- it is “the earliest point of a Stage 2”, in sync with institutions (P7-R37);
+- it is the most liquid day to build size (P7-R39).
+
+On his own chart, a strong first entry let him hold when a second pyramid pulled back toward cost (P7-R40 ~3:30:05).
+
+### Agent implementation notes — 8 November 2026
+
+*Inferred + Default (test).* Proposed system requirements; no strategy validation is implied.
+
+- **Inputs:** per-tile signal times, candidate ranking, outstanding-order reservations, actual fills, and subsequent reclaims.
+- **Decision:** Reconstruct busy-day decisions in time order. A skipped GIC trigger and a stopped BDL trade must retain the capital and information constraints then visible.
+- **Acceptance check:** Do not fill every simultaneous trigger in a backtest when the account could not fund them. RVOL commentary does not eliminate the need for measured executable capacity.

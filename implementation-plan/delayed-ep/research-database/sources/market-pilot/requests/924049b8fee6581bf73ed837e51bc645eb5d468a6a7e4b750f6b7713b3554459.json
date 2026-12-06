@@ -1,0 +1,11 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/BSE.NS?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:13:58.471893+00:00",
+  "rights_status": "UNVERIFIED",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/BSE.NS?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "content_type": "application/json;charset=utf-8",
+  "sha256": "41018c43177c5634c5cf8829ccdcb19d42c031c5004aa1adaca2ca8459ad98f3",
+  "bytes": 63385,
+  "object_path": "objects/41018c43177c5634c5cf8829ccdcb19d42c031c5004aa1adaca2ca8459ad98f3"
+}

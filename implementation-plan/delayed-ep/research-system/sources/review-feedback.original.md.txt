@@ -1,0 +1,201 @@
+I like this direction much more than the original single-agent approach. It addresses the biggest problem with autonomous trading research: an agent can discover a strategy that looks extremely profitable simply by repeatedly optimizing against historical data.
+
+This proposal introduces the separation needed to make research credible: agents explore, a deterministic engine simulates, and an independent evaluator determines whether an improvement survives validation.
+
+However, I would make several important changes before approving the implementation.
+
+## My assessment
+
+Strong research architecture
+
+Separating hypothesis generation, execution simulation, experiment accounting, and protected evaluation is exactly the right long-term design.
+
+Potentially overengineered for the first milestone
+
+PostgreSQL, separate workers, protected evaluator infrastructure, console/API, 24 work items, and 48 research dimensions are substantial commitments before proving that the historical data is suitable.
+
+The biggest remaining risk is research validity
+
+Even a perfectly implemented platform can produce misleading results if the event universe, candidate definitions, historical information availability, or execution assumptions are wrong.
+
+## What I would keep, change, and challenge
+
+| Proposal                       | My view                                                                                                                       |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| Persistent research platform   | Keep. Research memory must survive agent sessions.                                                                            |
+| Bounded research agents        | Keep. Explicit experiment budgets prevent uncontrolled parameter searching.                                                   |
+| Deterministic simulator        | Essential. The LLM must not decide simulated fills or calculate its own performance.                                          |
+| Independent evaluator          | Essential conceptually. Strong technical isolation is needed before exposing agents to protected data.                        |
+| Original mental-model baseline | Essential. Preserve V0 and test it before modification.                                                                       |
+| 48 research dimensions         | Prioritize. Too many simultaneous hypotheses create serious multiple-testing risks.                                           |
+| PostgreSQL + DuckDB + Parquet  | Reasonable long-term. SQLite + DuckDB + Parquet may be sufficient initially.                                                  |
+| Research console/API           | Defer. Structured CLI and reports can establish the workflow first.                                                           |
+| Forward shadow testing         | Keep. It is important evidence once historical validation is credible.                                                        |
+| 61–100 engineer-days           | Plausible planning estimate, but not independently verified and potentially optimistic if source data is difficult to obtain. |
+
+## Five changes I consider critical
+
+### 1. Make the historical opportunity universe a first-class deliverable
+
+The plan mentions "full cohorts and causal feature snapshots." That is good, but I would make the coverage requirement much more explicit.
+
+Consider this scenario:
+
+You find 200 beautiful historical Delayed EP examples. You backtest 30 configurations. One achieves a 78% win rate.
+
+That result may be meaningless if the initial 200 examples were selected because their subsequent price action already looked attractive.
+
+The database must include not only recognized EPs, but the population of events and potential setups from which EPs were discovered.
+
+For example:
+
+Historical event universe
+
+All eligible timestamped company events, not just famous winners
+
+EP candidates
+
+Confirmed, failed, delayed, expired
+
+Non-EP events
+
+No reaction, weak reaction, unrelated moves
+
+Point-in-time strategy decisions
+
+Trade, watch, reject, or no trade—with reasons
+
+Otherwise, the system might become very good at explaining winners without becoming good at discovering future winners.
+
+### 2. Separate setup discovery from trade-management optimization
+
+I would introduce three independently evaluated research objectives.
+
+| Research layer            | What it optimizes                                                                         |
+| ------------------------- | ----------------------------------------------------------------------------------------- |
+| Opportunity discovery     | Recognize promising Delayed EP setups early, with acceptable false positives and coverage |
+| Trade selection and entry | Determine which setups justify risking capital, and when                                  |
+| Position management       | Optimize sizing, stops, pyramiding, trailing, and exits                                   |
+
+Why?
+
+Suppose a strategy's win rate improves from 52% to 65%.
+
+Was that because it found better setups? Entered later? Used a wider stop? Exited winners prematurely?
+
+Without this separation, the system may attribute improvement to the wrong rule.
+
+Each layer needs its own evaluation metrics, while the final funded portfolio determines overall economic value.
+
+### 3. Protect the evaluator from repeated indirect leakage
+
+This is an especially important issue in the proposed architecture.
+
+Even if the agent cannot read final test data, it might receive an evaluation result, modify the strategy, and submit another version.
+
+After enough repetitions, the protected evaluation set effectively becomes training data.
+
+I would enforce:
+
+- Development data: agents can experiment freely within budgets.
+- Rolling validation: used to select and refine challengers, with experiment accounting.
+- Final holdout: accessed only through a controlled, infrequent release evaluation.
+- Forward shadow data: accumulated chronologically after a strategy is frozen.
+
+A final evaluation should not become an endlessly callable score oracle.
+
+Also, freeze the simulator implementation and data version for each experiment. If agents can rewrite the execution assumptions while comparing strategies, improvement may be caused by simulator changes rather than better trading rules.
+
+### 4. Build a proper mechanism for learning why trades failed
+
+Your original goal goes beyond detecting statistically profitable configurations.
+
+You want the research agent to develop a stronger understanding of Delayed EPs.
+
+This requires analyzing not only trade-level metrics but also the sequence of observations.
+
+For example:
+
+A trade was stopped out after a breakout. Was the problem weak relative volume, insufficient consolidation, a market-wide selloff, entry extension, or an unnecessarily tight stop?
+
+The agent should compare historical cohorts, measure differences available before the trade, and generate falsifiable hypotheses.
+
+It should also compare similar setups that took different paths. Avoid letting an LLM invent confident explanations for outcomes that may be driven by noise.
+
+I would add a dedicated failure taxonomy and counterfactual research protocol to the learning plan.
+
+### 5. Define what constitutes a successful research iteration
+
+The proposed first vertical slice is sensible:
+
+`Event cohort → Baseline → Features → Replay → Challenger → Evaluation`
+
+But success at that milestone should mean the research procedure works correctly, not that the new strategy has demonstrated alpha.
+
+I would require proof that:
+
+- The same dataset, strategy, and simulator version reproduce identical results.
+- A deliberately introduced lookahead rule is detected or prevented.
+- Corporate-event timestamps are aligned to when traders could actually act.
+- An adverse gap or Indian exchange circuit restriction is handled conservatively.
+- Rejected setups and missed opportunities remain visible.
+- One challenger is evaluated against a frozen baseline.
+- An invalid or inconclusive challenger cannot be promoted.
+
+These are much more useful initial acceptance tests than a sophisticated UI or the ability to launch dozens of parallel agents.
+
+## How I would actually build it
+
+I'd retain the full architecture as the long-term blueprint, but implement it in this order:
+
+1. Stage 1 — Establish ground truth
+
+   Preserve original rules. Acquire qualified event/price data. Build representative candidate cohorts and exact information-availability timestamps.
+
+   Success = a historical setup can be reconstructed without hindsight.
+2. Stage 2 — Establish backtest correctness
+
+   Build a deterministic simulator, account for execution realism, implement the unoptimized baseline, and verify funded portfolio results.
+
+   Success = baseline results are reproducible and pass leakage/execution tests.
+3. Stage 3 — Establish scientific improvement
+
+   Add one research agent, experiment registration, hypothesis comparison, bounded iteration, and controlled walk-forward validation.
+
+   Success = the agent can propose, test, and reject or provisionally accept a measurable improvement.
+4. Stage 4 — Establish independent evidence
+
+   Add isolated holdout evaluation, champion promotion policies, forward shadow trading, and independent risk review.
+
+   Success = results survive evaluation the research agent cannot manipulate.
+5. Stage 5 — Scale research throughput
+
+   Add parallel agents, experiment scheduling, advanced statistical search, full console, observability, and additional research dimensions.
+
+   Success = more experiments are completed without weakening evidence quality.
+
+## One particular concern: 48 research dimensions
+
+Forty-eight dimensions are fine as a long-term investigation catalogue.
+
+They are dangerous as a simultaneous search space.
+
+Suppose you investigate delay duration, RVOL, ATR contraction, relative strength, market breadth, moving-average distance, sector momentum, catalyst quality, and several stop types. Even modest numbers of thresholds and combinations can generate thousands of candidate strategies.
+
+You may discover a fantastic historical result by chance alone.
+
+I would use a research priority queue, based on data availability, plausible mechanism, suspected impact, and cost of testing.
+
+Start by testing the few dimensions central to the actual Delayed EP thesis. Expand only when baseline failures or credible new evidence justify it.
+
+## My final recommendation
+
+Approve this as the target architecture, but change the implementation strategy from platform-first to evidence-first.
+
+It is not inherently wrong to build an entire research system. In fact, your objective eventually benefits from one. What matters is avoiding a scenario where you spend 100 engineering days building experiment infrastructure without ever establishing that the underlying Delayed EP observations are historically trustworthy.
+
+The strongest part of the proposal is the separation between creative research agents and deterministic, independently evaluated evidence. Preserve that separation even in the smallest implementation.
+
+The biggest missing emphasis is the construction and validation of the complete historical opportunity universe, without which nearly every subsequent optimization can be misleading.
+
+And one last point: I haven't inspected the contents of the seven linked documents, the 48 dimensions, or the machine-readable contracts. This assessment is based on the overview you've pasted, not a line-by-line audit of those artifacts.

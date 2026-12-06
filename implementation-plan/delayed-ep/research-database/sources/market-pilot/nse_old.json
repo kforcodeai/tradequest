@@ -1,0 +1,10 @@
+{
+  "key": "nse_old",
+  "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2024/AUG/cm12AUG2024bhav.csv.zip",
+  "captured_at": "2026-11-09T16:06:38.598323+00:00",
+  "status": 404,
+  "error": "HTTP Error 404: Not Found",
+  "sha256": "41fd81290608a684e8c2e9912890d5e77734a2f4f631ab9e4298274e485fa4e1",
+  "object_path": "objects/41fd81290608a684e8c2e9912890d5e77734a2f4f631ab9e4298274e485fa4e1",
+  "bytes": 3425
+}

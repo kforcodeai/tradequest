@@ -1,0 +1,10 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/PERSISTENT.NS?period1=1699315200&period2=1699401600&interval=1m&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:22:37.640674+00:00",
+  "rights_status": "UNVERIFIED",
+  "status": 422,
+  "error": "HTTP Error 422: Unprocessable Entity",
+  "sha256": "680d0d6bc99ad0dc9d75d06b1912e4db9d672e1be167ec351de60be4849b99eb",
+  "bytes": 205,
+  "object_path": "objects/680d0d6bc99ad0dc9d75d06b1912e4db9d672e1be167ec351de60be4849b99eb"
+}

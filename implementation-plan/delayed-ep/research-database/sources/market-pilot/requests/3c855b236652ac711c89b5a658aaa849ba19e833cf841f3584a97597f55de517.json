@@ -1,0 +1,11 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:09:25.850816+00:00",
+  "rights_status": "UNVERIFIED",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "content_type": "application/json;charset=utf-8",
+  "sha256": "b271582e3c7ce6ba0a307de0012fc9d9bfc1a736c487fc33a65ed5bd80996598",
+  "bytes": 55666,
+  "object_path": "objects/b271582e3c7ce6ba0a307de0012fc9d9bfc1a736c487fc33a65ed5bd80996598"
+}

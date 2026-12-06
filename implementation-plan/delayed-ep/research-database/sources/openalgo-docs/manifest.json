@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-11-09",
+  "pages": [
+    {
+      "file": "overview.md.txt",
+      "url": "https://docs.openalgo.in/readme.md",
+      "retrieved_on": "2026-11-09",
+      "status": "RETRIEVED",
+      "sha256": "4b9843433d6cccfb39cb781d10cd1bf2eac134e4164428775ddee957259b5dd8",
+      "bytes": 18115
+    },
+    {
+      "file": "historify.md.txt",
+      "url": "https://docs.openalgo.in/new-features/historify.md",
+      "retrieved_on": "2026-11-09",
+      "status": "RETRIEVED",
+      "sha256": "5ab9d37e1ce9f8afdd3f088f8173d2d1cb2f76c0be1dac1bad87436bdca15e57",
+      "bytes": 6081
+    },
+    {
+      "file": "openscript.md.txt",
+      "url": "https://docs.openalgo.in/new-features/openscript.md",
+      "retrieved_on": "2026-11-09",
+      "status": "RETRIEVED",
+      "sha256": "4e45dac426e443445dee4033734f09a930f7148004d54ab04dd2720a3f6d2e43",
+      "bytes": 6067
+    },
+    {
+      "file": "history-api.md.txt",
+      "url": "https://docs.openalgo.in/api-documentation/v1/data-api/history.md",
+      "retrieved_on": "2026-11-09",
+      "status": "RETRIEVED",
+      "sha256": "31e57a4be194dcca1855c5510c8243be73d36cf9b0e2f99843f2af2d3ccd94fe",
+      "bytes": 6447
+    },
+    {
+      "file": "portfolio-analytics.md.txt",
+      "url": "https://docs.openalgo.in/new-features/portfolio-analytics.md",
+      "retrieved_on": "2026-11-09",
+      "status": "RETRIEVED",
+      "sha256": "67b31064956bb9a69c84578a4c1d3f02faa422377aa92c2c359417828ab8a789",
+      "bytes": 5479
+    },
+    {
+      "file": "backtesting-skill.md.txt",
+      "url": "https://docs.openalgo.in/skills/backtesting.md",
+      "retrieved_on": "2026-11-09",
+      "status": "RETRIEVED",
+      "sha256": "ca67af9fb83c64cab01cefb4307a80a2ba9c55e9a5691910fbb822f299823ac5",
+      "bytes": 26445
+    },
+    {
+      "file": "historify-design.md.txt",
+      "url": "https://docs.openalgo.in/developers/design-documentation/utilities.md",
+      "retrieved_on": "2026-11-09",
+      "status": "RETRIEVED",
+      "sha256": "1fe06ebdc4c4cfc09fc0e5d1e68e9d6e12ac2fa5a82f2162805ec0eabfc4e54e",
+      "bytes": 4365
+    }
+  ],
+  "archive_note": "Unmodified upstream Markdown stored with .md.txt extension; root-relative GitBook links belong to docs.openalgo.in, not this workspace."
+}

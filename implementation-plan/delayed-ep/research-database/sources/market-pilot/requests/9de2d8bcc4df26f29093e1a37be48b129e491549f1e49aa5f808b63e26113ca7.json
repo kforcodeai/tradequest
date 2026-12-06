@@ -1,0 +1,11 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/KPITTECH.NS?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:15:30.881492+00:00",
+  "rights_status": "UNVERIFIED",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/KPITTECH.NS?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "content_type": "application/json;charset=utf-8",
+  "sha256": "1a1c98b7ff4f930b681532b8b04a70ffab448c73f919e82852362da451c4faa1",
+  "bytes": 57460,
+  "object_path": "objects/1a1c98b7ff4f930b681532b8b04a70ffab448c73f919e82852362da451c4faa1"
+}

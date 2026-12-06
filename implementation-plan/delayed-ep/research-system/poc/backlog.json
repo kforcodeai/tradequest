@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "version": "POC",
+  "items": [
+    {
+      "id": "PC01",
+      "title": "Freeze existing baseline and reproduce it",
+      "depends_on": [],
+      "acceptance": "Exact profile/engine/input hashes retained; all 44 daily episodes and two separate audits reconcile with the existing release; no parameter tuning before V0 report.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "PC02",
+      "title": "Declare and audit a research population",
+      "depends_on": [
+        "PC01"
+      ],
+      "acceptance": "Exposed seed use is explicit; broader work declares historical instruments, event categories, dates, collection coverage and missing cases before outcomes; protected partitions reserved before inspection.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "PC03",
+      "title": "Add a serial runner and complete run log",
+      "depends_on": [
+        "PC01"
+      ],
+      "acceptance": "New local ledger and immutable run folders record profile/engine/data/cohort hashes, every case, costs, failures and cached reruns; unsupported profile fields fail instead of being ignored.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "PC04",
+      "title": "Diagnose success and failure sequences",
+      "depends_on": [
+        "PC02",
+        "PC03"
+      ],
+      "acceptance": "Full funnel, time-ordered observations, structured tags, matched comparisons, skipped opportunities and uncertainty are reported; explanations are labeled facts, associations or untested mechanisms.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "PC05",
+      "title": "Test one registered rule change",
+      "depends_on": [
+        "PC04"
+      ],
+      "acceptance": "One hypothesis and explicit rule diff are recorded before replay; baseline and incumbent remain visible; wins/losses/coverage/costs and changed cases produce reject, provisional keep or inconclusive verdict.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "PC06",
+      "title": "Repeat, resume and hand over",
+      "depends_on": [
+        "PC05"
+      ],
+      "acceptance": "Up to three bounded rounds preserve all trials, unsuccessful ideas, findings and exact next action; restart retains budget/exposure; result is a development finding with limits, not a final profitability certification.",
+      "status": "PLANNED",
+      "passed": false
+    }
+  ]
+}

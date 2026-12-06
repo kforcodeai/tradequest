@@ -1,0 +1,13 @@
+{
+  "id": "SB03",
+  "url": "https://stockbee.blogspot.com/2024/05/delayed-reaction-episodic-pivots.html",
+  "retrieved_on": "2026-11-09",
+  "videos": [
+    "uW95Cj44cLk"
+  ],
+  "images": [],
+  "title": "Stockbee: Delayed reaction Episodic Pivots",
+  "body_text": "Delayed reaction Episodic Pivots\nMay 15, 2024\nShare:\nfunction pinIt()\n\t\t\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\t\tvar e = document.createElement('script');\n\t\t\t\t\t\t\t\t\t\t\te.setAttribute('type','text/javascript');\n\t\t\t\t\t\t\t\t\t\t\te.setAttribute('charset','UTF-8');\n\t\t\t\t\t\t\t\t\t\t\te.setAttribute('src','https://assets.pinterest.com/js/pinmarklet.js?r='+Math.random()*99999999);\n\t\t\t\t\t\t\t\t\t\t\tdocument.body.appendChild(e);\n\t\t\t\t\t\t\t\t\t\t\t}",
+  "page_sha256_at_retrieval": "6d8dc4f9bbaafcda57764c5049dd5d48e7c6a77f43fc5632ebdb8cb98bd64483",
+  "status": "POST_RETRIEVED"
+}

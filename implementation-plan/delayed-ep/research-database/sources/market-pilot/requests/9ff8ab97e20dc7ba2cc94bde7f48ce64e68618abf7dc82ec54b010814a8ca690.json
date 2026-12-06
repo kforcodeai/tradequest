@@ -1,0 +1,11 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/TCS.NS?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:09:24.614582+00:00",
+  "rights_status": "UNVERIFIED",
+  "status": 200,
+  "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/TCS.NS?period1=1672531200&period2=1751328000&interval=1d&events=div%2Csplits",
+  "content_type": "application/json;charset=utf-8",
+  "sha256": "d14a3ba1289516ec05b9544298b3206d902b84bb30e163b44bdaedb2f84e8759",
+  "bytes": 55389,
+  "object_path": "objects/d14a3ba1289516ec05b9544298b3206d902b84bb30e163b44bdaedb2f84e8759"
+}

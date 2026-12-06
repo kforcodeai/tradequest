@@ -1,0 +1,72 @@
+[
+  {
+    "event_id": "TCS-2025-04-10",
+    "date": "2025-04-30",
+    "reason": "INTRADAY_TRIGGER_STOP_SEQUENCE_UNRESOLVED",
+    "sequence": {
+      "event_id": "TCS-2025-04-10",
+      "symbol": "TCS",
+      "event_date": "2025-04-10",
+      "profile_id": "DEP-CASEBOOK-INTRADAY-SEQUENCE-AUDIT-1",
+      "date": "2025-04-30",
+      "hypothetical_trigger": 3498.4949999999994,
+      "hypothetical_stop": 3401.595,
+      "bar": {
+        "date": "2025-04-30",
+        "symbol": "TCS",
+        "isin": "INE467B01029",
+        "series": "EQ",
+        "artifact_sha": "a48baf6e9d044fcd99a5ed143964ed814ca28e2fd376229a1f0becac51714e3d",
+        "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20250430_F_0000.csv.zip",
+        "price_basis": "NSE_CONTEMPORANEOUS_RAW",
+        "open": 3472.0,
+        "high": 3509.9,
+        "low": 3366.0,
+        "close": 3453.7,
+        "volume": 2809332.0
+      },
+      "base_dates": [
+        "2025-04-25",
+        "2025-04-28",
+        "2025-04-29"
+      ],
+      "classification": "DATA_MISSING",
+      "reason": "INTRADAY_TRIGGER_STOP_SEQUENCE_UNRESOLVED",
+      "trades": [],
+      "trace": []
+    },
+    "request": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TCS.NS?period1=1745971200&period2=1746057600&interval=1m&events=div%2Csplits",
+      "captured_at": "2026-11-09T16:19:23.003273+00:00",
+      "rights_status": "UNVERIFIED",
+      "status": 422,
+      "error": "HTTP Error 422: Unprocessable Entity",
+      "sha256": "3b520d11d479b2d93a9ba3c6129b37d6743ff4b082c7578e96635df62c0a38bc",
+      "bytes": 205,
+      "object_path": "objects/3b520d11d479b2d93a9ba3c6129b37d6743ff4b082c7578e96635df62c0a38bc"
+    },
+    "classification": "DATA_MISSING",
+    "outcome": "UNKNOWN",
+    "profile_id": "DEP-CASEBOOK-DATA-QUALIFICATION-1",
+    "source_error": "1m data not available for startTime=1745971200 and endTime=1746057600. The requested range must be within the last 30 days."
+  },
+  {
+    "event_id": "PERSISTENT-2023-10-18",
+    "date": "2023-11-07",
+    "reason": "INTRADAY_STOP_EXECUTION_NOT_VERIFIED",
+    "request": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/PERSISTENT.NS?period1=1699315200&period2=1699401600&interval=1m&events=div%2Csplits",
+      "captured_at": "2026-11-09T16:22:37.640674+00:00",
+      "rights_status": "UNVERIFIED",
+      "status": 422,
+      "error": "HTTP Error 422: Unprocessable Entity",
+      "sha256": "680d0d6bc99ad0dc9d75d06b1912e4db9d672e1be167ec351de60be4849b99eb",
+      "bytes": 205,
+      "object_path": "objects/680d0d6bc99ad0dc9d75d06b1912e4db9d672e1be167ec351de60be4849b99eb"
+    },
+    "classification": "DATA_MISSING",
+    "outcome": "UNKNOWN",
+    "profile_id": "DEP-CASEBOOK-DATA-QUALIFICATION-1",
+    "source_error": "1m data not available for startTime=1699315200 and endTime=1699401600. The requested range must be within the last 30 days."
+  }
+]

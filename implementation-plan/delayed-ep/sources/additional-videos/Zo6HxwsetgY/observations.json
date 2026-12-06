@@ -1,0 +1,603 @@
+{
+  "as_of": "2026-11-09",
+  "source_id": "TM02",
+  "observations": [
+    {
+      "id": "TS-O01",
+      "source_id": "TM02",
+      "topic": "REVIEW_LIST_REBUILD",
+      "evidence_start_seconds": 153,
+      "evidence_end_seconds": 226,
+      "first_caption_index": 31,
+      "last_caption_index": 43,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o01",
+      "affected_questions": [
+        "DEP-Q11",
+        "DEP-Q12",
+        "DEP-Q39",
+        "DEP-Q42",
+        "DEP-Q44"
+      ],
+      "decision_ids": [
+        "DP09",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "SS08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O02",
+      "source_id": "TM02",
+      "topic": "PERSISTENCE_SCREEN_UNDEFINED",
+      "evidence_start_seconds": 232,
+      "evidence_end_seconds": 318,
+      "first_caption_index": 44,
+      "last_caption_index": 56,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o02",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q05",
+        "DEP-Q09",
+        "DEP-Q14",
+        "DEP-Q38",
+        "DEP-Q40"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "SS03",
+        "SS10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O03",
+      "source_id": "TM02",
+      "topic": "SOURCE_REVIEW_SHORTHAND",
+      "evidence_start_seconds": 318,
+      "evidence_end_seconds": 420,
+      "first_caption_index": 56,
+      "last_caption_index": 75,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o03",
+      "affected_questions": [
+        "DEP-Q06",
+        "DEP-Q07",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q46",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "SS05",
+        "SS10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O04",
+      "source_id": "TM02",
+      "topic": "INDEPENDENT_MOMENTUM_AXES",
+      "evidence_start_seconds": 457,
+      "evidence_end_seconds": 490,
+      "first_caption_index": 82,
+      "last_caption_index": 89,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o04",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q02",
+        "DEP-Q07",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q38"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "SS01",
+        "SS02"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O05",
+      "source_id": "TM02",
+      "topic": "CHART_VERSUS_CAPACITY",
+      "evidence_start_seconds": 884,
+      "evidence_end_seconds": 1158,
+      "first_caption_index": 160,
+      "last_caption_index": 213,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o05",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q15",
+        "DEP-Q18",
+        "DEP-Q24",
+        "DEP-Q28",
+        "DEP-Q48"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "SS04"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O06",
+      "source_id": "TM02",
+      "topic": "PEER_CONTEXT",
+      "evidence_start_seconds": 1450,
+      "evidence_end_seconds": 1470,
+      "first_caption_index": 262,
+      "last_caption_index": 266,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o06",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q23",
+        "DEP-Q38"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "SS05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O07",
+      "source_id": "TM02",
+      "topic": "FULL_CONTEXT_AND_RENEWED_SIGNAL",
+      "evidence_start_seconds": 1610,
+      "evidence_end_seconds": 1786,
+      "first_caption_index": 292,
+      "last_caption_index": 323,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o07",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q12",
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q20",
+        "DEP-Q34"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "SS05",
+        "SS10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O08",
+      "source_id": "TM02",
+      "topic": "OBJECTIVE_COMPATIBILITY",
+      "evidence_start_seconds": 1897,
+      "evidence_end_seconds": 1930,
+      "first_caption_index": 345,
+      "last_caption_index": 353,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o08",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q24",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q33"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07"
+      ],
+      "acceptance_ids": [
+        "SS05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O09",
+      "source_id": "TM02",
+      "topic": "QUALITY_FLOOR",
+      "evidence_start_seconds": 2087,
+      "evidence_end_seconds": 2127,
+      "first_caption_index": 377,
+      "last_caption_index": 385,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o09",
+      "affected_questions": [
+        "DEP-Q15",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q45",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "SS04",
+        "SS05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O10",
+      "source_id": "TM02",
+      "topic": "WATCH_BUCKET_NOT_ORDER_ACTION",
+      "evidence_start_seconds": 2127,
+      "evidence_end_seconds": 2292,
+      "first_caption_index": 385,
+      "last_caption_index": 422,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o10",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q13",
+        "DEP-Q15",
+        "DEP-Q35",
+        "DEP-Q38",
+        "DEP-Q45"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "SS02",
+        "SS06"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O11",
+      "source_id": "TM02",
+      "topic": "MULTIPLE_SETUP_HYPOTHESES",
+      "evidence_start_seconds": 3024,
+      "evidence_end_seconds": 3142,
+      "first_caption_index": 566,
+      "last_caption_index": 589,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o11",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q13",
+        "DEP-Q17",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q38",
+        "DEP-Q41"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "SS02",
+        "SS07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O12",
+      "source_id": "TM02",
+      "topic": "CONTEXT_AND_THEME_HYPOTHESIS",
+      "evidence_start_seconds": 3560,
+      "evidence_end_seconds": 3641,
+      "first_caption_index": 677,
+      "last_caption_index": 694,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o12",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q23",
+        "DEP-Q49",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "SS05",
+        "SS10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O13",
+      "source_id": "TM02",
+      "topic": "TIMEFRAME_PERSPECTIVE",
+      "evidence_start_seconds": 3665,
+      "evidence_end_seconds": 3780,
+      "first_caption_index": 699,
+      "last_caption_index": 719,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o13",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q16",
+        "DEP-Q38"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "SS02",
+        "SS05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O14",
+      "source_id": "TM02",
+      "topic": "DISCRETIONARY_RANKING",
+      "evidence_start_seconds": 3925,
+      "evidence_end_seconds": 3943,
+      "first_caption_index": 748,
+      "last_caption_index": 752,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o14",
+      "affected_questions": [
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q45",
+        "DEP-Q46",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "SS05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O15",
+      "source_id": "TM02",
+      "topic": "PRIMARY_SECONDARY_TIERS",
+      "evidence_start_seconds": 4000,
+      "evidence_end_seconds": 4132,
+      "first_caption_index": 763,
+      "last_caption_index": 788,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o15",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q11",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q37",
+        "DEP-Q39",
+        "DEP-Q45"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "SS04",
+        "SS07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O16",
+      "source_id": "TM02",
+      "topic": "OPENING_SCENARIO_MATRIX",
+      "evidence_start_seconds": 4132,
+      "evidence_end_seconds": 4360,
+      "first_caption_index": 788,
+      "last_caption_index": 834,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o16",
+      "affected_questions": [
+        "DEP-Q11",
+        "DEP-Q15",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q20",
+        "DEP-Q42"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP08",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "SS07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O17",
+      "source_id": "TM02",
+      "topic": "REVOKE_INFEASIBLE_PRIORITY",
+      "evidence_start_seconds": 4470,
+      "evidence_end_seconds": 4515,
+      "first_caption_index": 854,
+      "last_caption_index": 861,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o17",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q15",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q28",
+        "DEP-Q42"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "SS04"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O18",
+      "source_id": "TM02",
+      "topic": "MORNING_REVALIDATION",
+      "evidence_start_seconds": 4524,
+      "evidence_end_seconds": 4624,
+      "first_caption_index": 863,
+      "last_caption_index": 885,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o18",
+      "affected_questions": [
+        "DEP-Q11",
+        "DEP-Q17",
+        "DEP-Q19",
+        "DEP-Q39",
+        "DEP-Q41",
+        "DEP-Q42",
+        "DEP-Q44"
+      ],
+      "decision_ids": [
+        "DP08",
+        "DP09",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "SS07",
+        "SS08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O19",
+      "source_id": "TM02",
+      "topic": "IPO_HISTORY_AND_DEPTH",
+      "evidence_start_seconds": 4629,
+      "evidence_end_seconds": 4790,
+      "first_caption_index": 887,
+      "last_caption_index": 919,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o19",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q10",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q49",
+        "DEP-Q50"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "SS03",
+        "SS10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "TS-O20",
+      "source_id": "TM02",
+      "topic": "UPCOMING_EARNINGS_RISK",
+      "evidence_start_seconds": 4795,
+      "evidence_end_seconds": 4851,
+      "first_caption_index": 920,
+      "last_caption_index": 931,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "notes": "../../../12-tradetm-stock-selection.md#ts-o20",
+      "affected_questions": [
+        "DEP-Q06",
+        "DEP-Q12",
+        "DEP-Q27",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q33"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP06",
+        "DP07"
+      ],
+      "acceptance_ids": [
+        "SS09"
+      ],
+      "chart_prices_and_fills_verified": false
+    }
+  ]
+}

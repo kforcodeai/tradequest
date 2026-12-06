@@ -1,0 +1,46 @@
+{
+  "created_on": "2026-11-09",
+  "research_only": true,
+  "inputs": {
+    "schema.sql": "00b8e2b1f4bf0f214c9ff10900e86340ab644366cf716919285baf6f161700b2",
+    "pilot-schema.sql": "df9ecc2f00304cdbd222270e64a7ad77223fca62de0469d38f87e2a31d13f047",
+    "pilot-profile.json": "46d9b125cd117a4d6e5b06e97634a77a449717d5a7c9cd040eaae3589f4c9130",
+    "pilot-data-audit-profile.json": "bb101cc7de92c745607f7163cfe9203e19a3586ea0a04b0eef9ca03d34c5e44e",
+    "pilot-seeds.json": "b2e4d63d2cfddae001aa67c5fc6ec40d8ac339a09eac0d7dbd805e76d7937838",
+    "tools/pilot_replay.py": "62512ff06e937430cdf783c11e8b43c9157fbb362348468cf75b58b5631975f9",
+    "tools/build_pilot_database.py": "26fd5eecedc4c5581ee3a74d91cbe45792650d413ff2f4fe54af762156933388",
+    "tools/prepare_pilot.py": "48d092cb03c2db67e165db77f6061fec695b00ba997799bb4bf8db01d460c287",
+    "tools/authenticate_pilot_events.py": "332627ca2a58168a5558f5626e1b673e03b9b3d9068bd2688e10e1eff02be522",
+    "tools/collect_pilot_sources.py": "a2e72967a5201eb8bd40460cf4b7b7f2f6f68cae8139edcf84bbde1c6666c93e",
+    "sources/market-pilot/collection-manifest.json": "ef75f945991fe23a11723250efd0b434b113670e39c0a754d20213ba2586ed4a",
+    "sources/market-pilot/event-authentication.json": "a3bfae985627825924f6255019bd2dd1de7d01c4cb7c9a56e0cfa3e4506ac65a",
+    "sources/market-pilot/vendor-normalized.json": "9dc13966e32a95c30f0d1081ff204790c6ce3cd88e546d2b782805a87140278d",
+    "sources/market-pilot/nse-collection-manifest.json": "45a672943ed404a9e6076cb8027b2a4032b66b65feabd82efc3b9b59e469910b",
+    "sources/market-pilot/data-audits.json": "09aef680dd5dfb899668c5db73666e91fdf3b0de26e3f00b77ebf2cf6d56ca7a"
+  },
+  "population": "44 manually discovered earnings seeds; outcome-selected case examples; not unbiased validation",
+  "execution_clock": "Close planning; open-only review after the following opening print; hypothetical adverse open proxy. No contemporaneous post-open quote verified.",
+  "selection": {
+    "daily": [
+      "COCHINSHIP-2024-05-24",
+      "KPITTECH-2024-01-30",
+      "PERSISTENT-2023-01-18",
+      "PERSISTENT-2024-10-22",
+      "TCS-2023-07-12",
+      "TCS-2025-01-09",
+      "TRENT-2023-08-09",
+      "ZOMATO-2024-08-01"
+    ],
+    "data_audits": [
+      "TCS-2025-04-10",
+      "PERSISTENT-2023-10-18"
+    ]
+  },
+  "limitations": [
+    "Proxy friction, not certified historical tariff",
+    "No queue/circuit sellability proof",
+    "No funded multi-stock portfolio",
+    "Reconstructed daily timing, not original collector receipts",
+    "Dividend amounts from vendor actions after unit reconciliation"
+  ]
+}

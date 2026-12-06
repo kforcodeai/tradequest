@@ -1,0 +1,407 @@
+{
+  "as_of": "2026-11-08",
+  "updated_at": "2026-11-09",
+  "status": "planning_proposals_not_approved",
+  "decisions": [
+    {
+      "id": "D01",
+      "title": "Operating mode",
+      "status": "OPEN",
+      "question": "Is the target research, alerts, human-confirmed orders or autonomous execution?",
+      "proposed_answer": "Start research and supervised decision support; execution is a later separately enabled milestone.",
+      "owner_role": "Product owner + AO",
+      "blocks": "G0/G4",
+      "closure_evidence": "Written scope, allowed actions and excluded actions; do not infer trading authorization from this planning request."
+    },
+    {
+      "id": "D02",
+      "title": "Market scope",
+      "status": "OPEN",
+      "question": "Which venues, series and instruments are in the first release?",
+      "proposed_answer": "Long Indian cash equities; implement one venue execution route first while preserving both-venue evidence and identity. Select that venue explicitly.",
+      "owner_role": "AO + QR",
+      "blocks": "G0",
+      "closure_evidence": "Named universe and exclusions; test dual listings, SME/illiquid segments and special auctions separately."
+    },
+    {
+      "id": "D03",
+      "title": "Mandate and attention",
+      "status": "OPEN",
+      "question": "Which account, capital, monitoring hours and human decisions are available?",
+      "proposed_answer": "Account-specific mandate; record monitoring capacity and operator coverage. No account values supplied.",
+      "owner_role": "AO + OP",
+      "blocks": "G2/G4",
+      "closure_evidence": "Completed mandate and escalation roster; demonstrate behaviour when operator unavailable."
+    },
+    {
+      "id": "D04",
+      "title": "Filings access",
+      "status": "OPEN",
+      "question": "Which licensed source provides original announcements, revisions and usable timestamps?",
+      "proposed_answer": "Qualify exchange/distributor corporate feed; preserve original attachments; use calendars only for discovery.",
+      "owner_role": "DE",
+      "blocks": "G1",
+      "closure_evidence": "Sample ingestion plus official reconciliation, revision coverage, delivery semantics and agreement."
+    },
+    {
+      "id": "D05",
+      "title": "Historical market data",
+      "status": "OPEN",
+      "question": "Can we obtain comparable daily/minute/auction data and inactive listings for the study horizon?",
+      "proposed_answer": "Trial at least one permitted historical source; separate adjusted and executable raw prices.",
+      "owner_role": "DE + QR",
+      "blocks": "G1",
+      "closure_evidence": "Coverage matrix and mismatch report; documented limits for unavailable tick/depth/receipts."
+    },
+    {
+      "id": "D06",
+      "title": "Live market feed",
+      "status": "OPEN",
+      "question": "Does the selected feed expose auction finality, reliable completed bars, spread/depth and reconnect gaps?",
+      "proposed_answer": "Measure a full-universe discovery stream and rich subscriptions for active candidates; no auction finality inferred from the clock.",
+      "owner_role": "DE + BE",
+      "blocks": "G3/G4",
+      "closure_evidence": "Captured session, timestamps, packet semantics, limits and failover behaviour; supported no-auction path."
+    },
+    {
+      "id": "D07",
+      "title": "Reference data",
+      "status": "OPEN",
+      "question": "Who supplies historical and current identity, eligibility, bands, ticks and session rules?",
+      "proposed_answer": "Effective-dated exchange reference service with separate broker restrictions.",
+      "owner_role": "DE",
+      "blocks": "G1/G4",
+      "closure_evidence": "Unique identity joins; special-session and rule-change fixtures; historical status availability assessed."
+    },
+    {
+      "id": "D08",
+      "title": "Data rights",
+      "status": "OPEN",
+      "question": "Which automated-use, storage, model-processing and display rights are granted?",
+      "proposed_answer": "Obtain explicit entitlement for intended use; retain license tags and avoid redistributing raw data by default.",
+      "owner_role": "Product owner",
+      "blocks": "G1",
+      "closure_evidence": "Recorded supplier terms for research, non-display, retention, derived data, export and cloud use."
+    },
+    {
+      "id": "D09",
+      "title": "Freshness and service budgets",
+      "status": "OPEN",
+      "question": "What stale-data cutoffs, polling cadence and processing deadline are tolerable per input?",
+      "proposed_answer": "Measure first; distinguish price age from transport health and static reference validity. Set per-phase thresholds in policy.",
+      "owner_role": "DE + BE + QR",
+      "blocks": "G3/G4",
+      "closure_evidence": "Latency distribution on burst sessions; outage tests and no trade with stale required inputs."
+    },
+    {
+      "id": "D10",
+      "title": "Broker route",
+      "status": "OPEN",
+      "question": "Which broker/account/product/API route is supported and applicable?",
+      "proposed_answer": "Choose one after capability and current framework review; use a simulator until route is verified.",
+      "owner_role": "AO + BE",
+      "blocks": "G4",
+      "closure_evidence": "Documented capability matrix, authentication/network/identification requirements and controlled verification evidence."
+    },
+    {
+      "id": "D11",
+      "title": "Entry variant",
+      "status": "OPEN",
+      "question": "Which complete entry variant is first?",
+      "proposed_answer": "Following the user's delayed-EP focus and new Hindi/Stockbee sources, prioritize V04 post-reaction continuation with V05 pullbacks distinct. DEP-POST-REACTION-IN-DRAFT-1 records unresolved entry/stop/expiry/management choices and cannot compile for execution. Preserve DEP-DR-BASE-1 / V09 and its management as a quiet-response comparator. Exact profile adoption and validation remain open.",
+      "owner_role": "QR + AO",
+      "blocks": "G2",
+      "closure_evidence": "Signed research manifest with source claims, required inputs and all branches; no source conflict unresolved inside one variant."
+    },
+    {
+      "id": "D12",
+      "title": "Management package",
+      "status": "OPEN",
+      "question": "Which stop, trail, partial, carry and terminal-exit package accompanies each entry?",
+      "proposed_answer": "Compare fast/reclaim/wider hold as independent versions; undefined hybrid remains disabled.",
+      "owner_role": "QR + AO",
+      "blocks": "G2",
+      "closure_evidence": "Complete state transitions including flat/no-follow-through scenarios and residual quantity rules."
+    },
+    {
+      "id": "D13",
+      "title": "Season state",
+      "status": "OPEN",
+      "question": "What does worked mean, which population/window is used, and how does it affect permission?",
+      "proposed_answer": "W1.5 ten-matured-event definition is one experiment; compare Q187 separately. No automatic anticipation permission.",
+      "owner_role": "QR",
+      "blocks": "G2",
+      "closure_evidence": "Definition, maturity calendar, same-time tie order, missing outcomes and minimum sample tested."
+    },
+    {
+      "id": "D14",
+      "title": "Market permission",
+      "status": "OPEN",
+      "question": "Which regime features gate which variants; what happens when readings conflict or are missing?",
+      "proposed_answer": "One decision table with explicit precedence; do not invent an index gate from MC.",
+      "owner_role": "QR + AO",
+      "blocks": "G2",
+      "closure_evidence": "Versioned formula/universe/windows and downgrade actions for new versus existing risk."
+    },
+    {
+      "id": "D15",
+      "title": "Neglect and attention",
+      "status": "OPEN",
+      "question": "Can reviewers identify neglect consistently, and which measurable components are valid?",
+      "proposed_answer": "Human rubric and blind annotations before automated classification; separate popularity from price consolidation.",
+      "owner_role": "QR",
+      "blocks": "G2",
+      "closure_evidence": "Annotated set, disagreement log, rubric version and unknown/short-history cases."
+    },
+    {
+      "id": "D16",
+      "title": "Trend and extension",
+      "status": "OPEN",
+      "question": "What exactly are steep, mild, strong and extended?",
+      "proposed_answer": "Record pre-event returns and volatility-normalized distances; freeze windows and test thresholds without outcome selection.",
+      "owner_role": "QR",
+      "blocks": "G2",
+      "closure_evidence": "Feature formulas, threshold trials and abstention at missing or zero-volatility denominators."
+    },
+    {
+      "id": "D17",
+      "title": "Structure and indicators",
+      "status": "OPEN",
+      "question": "How are bases, pivots, ATH, overhead room and MAs computed causally?",
+      "proposed_answer": "Explicit lookbacks, SMA/EMA/timeframe/warm-up; reviewed structure first; delayed pivot confirmation recorded.",
+      "owner_role": "QR + BE",
+      "blocks": "G2",
+      "closure_evidence": "Golden feature cases, cross-listing/adjustment checks and no future pivot leakage."
+    },
+    {
+      "id": "D18",
+      "title": "Trigger geometry",
+      "status": "OPEN",
+      "question": "What pause, red-bar, doji, failed-breakdown and reclaim conditions create a signal?",
+      "proposed_answer": "Finite-state completed-bar rules first; exact counts, range/depth, trigger offset and valid stop anchor are required.",
+      "owner_role": "QR + BE",
+      "blocks": "G2",
+      "closure_evidence": "Positive, boundary and reject fixtures for every permitted opening path."
+    },
+    {
+      "id": "D19",
+      "title": "Entry order policy",
+      "status": "OPEN",
+      "question": "Which conditional mechanism, maximum fill, expiry and cancellation conditions are used?",
+      "proposed_answer": "Size at maximum fill; distinguish broker-resting triggers from software triggers; no chase after expiry.",
+      "owner_role": "AO + BE + QR",
+      "blocks": "G2/G4",
+      "closure_evidence": "Tick-valid geometry, supported session/order type and stale-signal/cancel-race tests."
+    },
+    {
+      "id": "D20",
+      "title": "Bias and objectives",
+      "status": "OPEN",
+      "question": "How does a human choose a package and record conviction without retrospective changes?",
+      "proposed_answer": "Dated evidence statement plus immutable package selection; bias cannot override hard risk or required evidence.",
+      "owner_role": "QR + OP",
+      "blocks": "G2",
+      "closure_evidence": "Reviewed example cards, versioned decisions and stale-approval handling."
+    },
+    {
+      "id": "D21",
+      "title": "Trail and adds",
+      "status": "OPEN",
+      "question": "Which event moves protection and how is a pyramid authorized?",
+      "proposed_answer": "Explicit fast/reclaim/time variants; monotonic long stop under normal management; adds return through allocation.",
+      "owner_role": "QR + BE",
+      "blocks": "G2/G4",
+      "closure_evidence": "Reclaim availability, modify rejection and aggregate-tranche risk fixtures; no stop raised solely to finance an add."
+    },
+    {
+      "id": "D22",
+      "title": "Carry and final exits",
+      "status": "OPEN",
+      "question": "When may exposure cross the close, and what ends a stalled or profitable hold?",
+      "proposed_answer": "Pre-entry carry branch plus funding/stress/protection; choose provisional-cutoff versus completed-close/next-fill logic.",
+      "owner_role": "AO + QR",
+      "blocks": "G2/G4",
+      "closure_evidence": "Weekend, CAS, gap, daily-MA/time exit and unfilled liquidation cases."
+    },
+    {
+      "id": "D23",
+      "title": "Family setups",
+      "status": "OPEN",
+      "question": "What defines follow-through, pullback, immediate reset, late surge and expiry?",
+      "proposed_answer": "Separate structure state machines with shared event budgets; a low breach can invalidate continuation but enable reset review.",
+      "owner_role": "QR",
+      "blocks": "G2",
+      "closure_evidence": "Causal boundaries, timing/depth thresholds and new-event/old-position cases."
+    },
+    {
+      "id": "D24",
+      "title": "Ranking and allocation",
+      "status": "OPEN",
+      "question": "How do evening, opening and family candidates compete, including simultaneous triggers?",
+      "proposed_answer": "One context/capacity/catalyst/gap/stable-ID ranker experiment; define batch timing and optional family time priority.",
+      "owner_role": "QR + BE",
+      "blocks": "G2",
+      "closure_evidence": "Portfolio contention replay, unknown-feature policy and deterministic ties without future signals."
+    },
+    {
+      "id": "D25",
+      "title": "Account risk values",
+      "status": "OPEN",
+      "question": "What NAV base, attempt/event/issuer/theme/portfolio/drawdown/cash limits are authorized?",
+      "proposed_answer": "Leave numeric mandate values unset until AO selects them; compile all required limits and include working orders.",
+      "owner_role": "AO",
+      "blocks": "G2/G4",
+      "closure_evidence": "All relevant register fields complete with units, effective dates, scenario references and risk-base reconciliation."
+    },
+    {
+      "id": "D26",
+      "title": "Liquidity and stress",
+      "status": "OPEN",
+      "question": "What participation, spread, impact and stressed liquidation limits fit intended quantity?",
+      "proposed_answer": "Estimate ordinary and adverse capacity separately; multi-session joint shocks from marks and entry; no cap-to-band loss assumption.",
+      "owner_role": "QR + AO",
+      "blocks": "G2/G4",
+      "closure_evidence": "Empirical cost/capacity curves, no-buyer scenarios, minimum executable quantity and sensitivity report."
+    },
+    {
+      "id": "D27",
+      "title": "Costs and accounting",
+      "status": "OPEN",
+      "question": "What are effective broker/statutory charges and treatment of account cash flows/tax reserves?",
+      "proposed_answer": "Version quantity-dependent fees; reconcile contract notes; keep income tax/account treatment separate from strategy transaction costs.",
+      "owner_role": "AO + BE",
+      "blocks": "G2/G4",
+      "closure_evidence": "Actual tariff schedule, fee rounding examples and ledger/contract-note reconciliation."
+    },
+    {
+      "id": "D28",
+      "title": "Protection capability",
+      "status": "OPEN",
+      "question": "Which protection works after partial fills and across phase/day transitions?",
+      "proposed_answer": "Verify broker-specific stop/conditional behaviour and delivery authorization; maintain desired versus working protection separately.",
+      "owner_role": "BE + OP",
+      "blocks": "G4",
+      "closure_evidence": "Controlled order lifecycle evidence; rejected/triggered-unfilled/expired stop and oversell prevention tests."
+    },
+    {
+      "id": "D29",
+      "title": "Unknown-order incidents",
+      "status": "OPEN",
+      "question": "How are timeout, failed protection, cancel/fill races and broker outages handled?",
+      "proposed_answer": "Inhibit new risk, retain valid protection, query before retry, reduce verified residual exposure through declared route.",
+      "owner_role": "BE + OP + AO",
+      "blocks": "G4",
+      "closure_evidence": "Fault-injection and operator drill; no duplicate send or double exit; recovery ownership proved."
+    },
+    {
+      "id": "D30",
+      "title": "Event and inventory accounting",
+      "status": "OPEN",
+      "question": "How do attempts, adds, gains, partial sales, next results and manual trades affect budgets and deliverability?",
+      "proposed_answer": "Frozen event rupee budget; no default replenishment by gains; explicit add count; import all account exposure.",
+      "owner_role": "AO + QR + BE",
+      "blocks": "G2/G4",
+      "closure_evidence": "Cross-venue issuer totals, settlement/sell authorization and event rollover reconciliation."
+    },
+    {
+      "id": "D31",
+      "title": "Human labels and case truth",
+      "status": "OPEN",
+      "question": "Which examples can be independently reconstructed and used as ground truth?",
+      "proposed_answer": "Source-only examples retain uncertainty; build adjudicated point-in-time labels from actual records.",
+      "owner_role": "QR",
+      "blocks": "G1/G2",
+      "closure_evidence": "Case provenance and ambiguous chart/date ledger; blind labeling protocol and agreement measurements."
+    },
+    {
+      "id": "D32",
+      "title": "Financial extraction",
+      "status": "OPEN",
+      "question": "Which fields can be accepted automatically and which require review?",
+      "proposed_answer": "Structured extraction then PDF/OCR, with schema/arithmetic checks and per-field evidence; LLM proposes only.",
+      "owner_role": "DE + QR",
+      "blocks": "G2",
+      "closure_evidence": "Stratified gold set, held-out field/error report, unit/period/sector cases and calibrated review thresholds."
+    },
+    {
+      "id": "D33",
+      "title": "Quality release criteria",
+      "status": "OPEN",
+      "question": "What exact data coverage/error/latency thresholds are acceptable for each use?",
+      "proposed_answer": "Zero tolerated risk-invariant violations in required fixtures; empirical numeric quality targets selected before holdout evaluation.",
+      "owner_role": "DE + QR + BE",
+      "blocks": "G2/G3",
+      "closure_evidence": "Acceptance matrix with denominators, tolerances, missingness, sign-off and a measured result rather than aspirational accuracy."
+    },
+    {
+      "id": "D34",
+      "title": "Study design",
+      "status": "OPEN",
+      "question": "Which cohorts, horizons, splits and fill/availability models will be evaluated?",
+      "proposed_answer": "All-discovered opportunities; chronological evaluation with overlapping labels/holdings controlled; costs and capacity included.",
+      "owner_role": "QR",
+      "blocks": "G2",
+      "closure_evidence": "Frozen manifests, all-trial log, independent evaluation and adverse fill scenarios."
+    },
+    {
+      "id": "D35",
+      "title": "Promotion evidence",
+      "status": "OPEN",
+      "question": "What would justify moving research to shadow or limited live operation?",
+      "proposed_answer": "Separate completeness, economic evidence, observed execution and account mandate gates; no fixed trade-count shortcut.",
+      "owner_role": "AO + QR + BE",
+      "blocks": "G3/G4",
+      "closure_evidence": "Reproducible evaluation, uncertainty/tail analysis, forward reconciliation and verified broker controls."
+    },
+    {
+      "id": "D36",
+      "title": "Budget and feasibility",
+      "status": "OPEN",
+      "question": "What engineering, license, hosting and review budget is available?",
+      "proposed_answer": "Time-box data feasibility first; use quote-based recurring cost model and phase estimates, then revise scope deliberately.",
+      "owner_role": "Product owner + AO",
+      "blocks": "G0/G1",
+      "closure_evidence": "Budget ceiling, vendor quotes, staffing/availability and accepted cost-to-benefit uncertainty."
+    },
+    {
+      "id": "D37",
+      "title": "Deployment and recovery",
+      "status": "OPEN",
+      "question": "Where will it run and what availability/recovery targets are required?",
+      "proposed_answer": "Local research first; isolated runtime and a fenced single account executor for observed/live stages; choose host after measurements.",
+      "owner_role": "BE + OP",
+      "blocks": "G3/G4",
+      "closure_evidence": "Restore/restart drill, backup plan, failover fencing, time sync and incident-path availability."
+    },
+    {
+      "id": "D38",
+      "title": "Security and retention",
+      "status": "OPEN",
+      "question": "Who may see account data, edit policy, approve decisions and access data exports?",
+      "proposed_answer": "Least privilege, secret store, authenticated UI, audit trail, separate research/live credentials and license-aware retention.",
+      "owner_role": "AO + BE",
+      "blocks": "G3/G4",
+      "closure_evidence": "Access matrix, credential rotation, retention schedule, malicious-document tests and no secrets in logs."
+    },
+    {
+      "id": "D39",
+      "title": "Operational ownership",
+      "status": "OPEN",
+      "question": "Who watches alerts, reconciles every session and handles degraded mode?",
+      "proposed_answer": "Named operator/on-call coverage; incident priorities, runbooks, daily reconciliation and no-new-risk health gates.",
+      "owner_role": "OP + AO",
+      "blocks": "G3/G4",
+      "closure_evidence": "Successful failure drills, acknowledgment routing, escalation and reopen checklist."
+    },
+    {
+      "id": "D40",
+      "title": "Knowledge and change governance",
+      "status": "OPEN",
+      "question": "How do upstream edits, source conflicts and policy versions remain synchronized?",
+      "proposed_answer": "Hash source snapshots, validate W/checklist/policy coverage, append decisions and regenerate documentation; policy activation is separate.",
+      "owner_role": "BE + QR",
+      "blocks": "G0 onward",
+      "closure_evidence": "Coverage checks pass; source drift visible; changes cannot mutate existing attempts or silently adopt prose defaults."
+    }
+  ]
+}

@@ -1,0 +1,1317 @@
+{
+  "as_of": "2026-11-09",
+  "source_id": "TM05",
+  "observations": [
+    {
+      "id": "PS-O01",
+      "source_id": "TM05",
+      "topic": "FAT_FINGER_AND_LOSS_CONTEXT",
+      "evidence_start_seconds": 140,
+      "evidence_end_seconds": 237,
+      "first_caption_index": 10,
+      "last_caption_index": 32,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o01",
+      "affected_questions": [
+        "DEP-Q24",
+        "DEP-Q28",
+        "DEP-Q38",
+        "DEP-Q40",
+        "DEP-Q41",
+        "DEP-Q44",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP08",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "PS01",
+        "PS18"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O02",
+      "source_id": "TM05",
+      "topic": "PERSONAL_GOALS_AND_METRIC_AMBIGUITY",
+      "evidence_start_seconds": 240,
+      "evidence_end_seconds": 480,
+      "first_caption_index": 33,
+      "last_caption_index": 84,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o02",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q48",
+        "DEP-Q53",
+        "DEP-Q58",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP10",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS02",
+        "PS05",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O03",
+      "source_id": "TM05",
+      "topic": "PRECOMMITTED_RISK_CHANGES",
+      "evidence_start_seconds": 502,
+      "evidence_end_seconds": 736,
+      "first_caption_index": 87,
+      "last_caption_index": 140,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o03",
+      "affected_questions": [
+        "DEP-Q20",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q42",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS03",
+        "PS16",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O04",
+      "source_id": "TM05",
+      "topic": "LARGE_POSITION_PARTIAL_MANAGEMENT",
+      "evidence_start_seconds": 738,
+      "evidence_end_seconds": 1116,
+      "first_caption_index": 141,
+      "last_caption_index": 217,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o04",
+      "affected_questions": [
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q33",
+        "DEP-Q35",
+        "DEP-Q43"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "PS02",
+        "PS15",
+        "PS16"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O05",
+      "source_id": "TM05",
+      "topic": "PERSONAL_ALLOCATION_BANDS",
+      "evidence_start_seconds": 1117,
+      "evidence_end_seconds": 1449,
+      "first_caption_index": 217,
+      "last_caption_index": 283,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o05",
+      "affected_questions": [
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q35",
+        "DEP-Q38",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP07"
+      ],
+      "acceptance_ids": [
+        "PS02",
+        "PS15",
+        "PS16"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O06",
+      "source_id": "TM05",
+      "topic": "OPEN_RISK_COUNT_AND_MTF",
+      "evidence_start_seconds": 1506,
+      "evidence_end_seconds": 1610,
+      "first_caption_index": 297,
+      "last_caption_index": 322,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o06",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q20",
+        "DEP-Q28",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q41",
+        "DEP-Q43",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "PS03",
+        "PS04",
+        "PS16"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O07",
+      "source_id": "TM05",
+      "topic": "RETURN_QUOTA_NOT_EVIDENCE",
+      "evidence_start_seconds": 1680,
+      "evidence_end_seconds": 1900,
+      "first_caption_index": 336,
+      "last_caption_index": 378,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o07",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q48",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q58",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O08",
+      "source_id": "TM05",
+      "topic": "SETUP_REPERTOIRE_AND_MARKET_CONTEXT",
+      "evidence_start_seconds": 2107,
+      "evidence_end_seconds": 2285,
+      "first_caption_index": 421,
+      "last_caption_index": 455,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o08",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q02",
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q36",
+        "DEP-Q48",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS11",
+        "PS13",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O09",
+      "source_id": "TM05",
+      "topic": "DISCRETIONARY_CONTEXT_NOT_MAGIC_LEVEL",
+      "evidence_start_seconds": 2285,
+      "evidence_end_seconds": 2505,
+      "first_caption_index": 455,
+      "last_caption_index": 501,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o09",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q21",
+        "DEP-Q46",
+        "DEP-Q49",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS08",
+        "PS12",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O10",
+      "source_id": "TM05",
+      "topic": "ADJUSTED_INACTIVE_SECURITY_DATABASE",
+      "evidence_start_seconds": 2520,
+      "evidence_end_seconds": 2697,
+      "first_caption_index": 503,
+      "last_caption_index": 541,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o10",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q09",
+        "DEP-Q10",
+        "DEP-Q14",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP02",
+        "DP10",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS05",
+        "PS07",
+        "PS11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O11",
+      "source_id": "TM05",
+      "topic": "CYCLE_AND_BREAKOUT_RESEARCH",
+      "evidence_start_seconds": 2697,
+      "evidence_end_seconds": 2865,
+      "first_caption_index": 541,
+      "last_caption_index": 579,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o11",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q21",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS05",
+        "PS08",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O12",
+      "source_id": "TM05",
+      "topic": "AI_CALENDAR_AND_EVENT_ALERTS",
+      "evidence_start_seconds": 2876,
+      "evidence_end_seconds": 2948,
+      "first_caption_index": 581,
+      "last_caption_index": 597,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o12",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q04",
+        "DEP-Q06",
+        "DEP-Q11",
+        "DEP-Q37",
+        "DEP-Q38",
+        "DEP-Q39",
+        "DEP-Q40",
+        "DEP-Q44",
+        "DEP-Q45",
+        "DEP-Q46"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP02",
+        "DP09",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS07",
+        "PS08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O13",
+      "source_id": "TM05",
+      "topic": "CROSS_ASSET_BRIEF_AND_AI_COMPOSITE",
+      "evidence_start_seconds": 2948,
+      "evidence_end_seconds": 3158,
+      "first_caption_index": 597,
+      "last_caption_index": 643,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o13",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q37",
+        "DEP-Q38",
+        "DEP-Q39",
+        "DEP-Q45",
+        "DEP-Q46",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP03",
+        "DP09",
+        "DP10",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O14",
+      "source_id": "TM05",
+      "topic": "CONTEXT_HORIZONS_AND_ALERTNESS",
+      "evidence_start_seconds": 3290,
+      "evidence_end_seconds": 3930,
+      "first_caption_index": 671,
+      "last_caption_index": 808,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o14",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q19",
+        "DEP-Q20",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q36",
+        "DEP-Q42",
+        "DEP-Q45"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS04",
+        "PS08",
+        "PS13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O15",
+      "source_id": "TM05",
+      "topic": "LIQUIDITY_UNITS_AND_SPREAD",
+      "evidence_start_seconds": 3990,
+      "evidence_end_seconds": 4020,
+      "first_caption_index": 820,
+      "last_caption_index": 826,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o15",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q09",
+        "DEP-Q18",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP05",
+        "DP10"
+      ],
+      "acceptance_ids": [
+        "PS02",
+        "PS09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O16",
+      "source_id": "TM05",
+      "topic": "VENDOR_LIMIT_DEPENDENCY",
+      "evidence_start_seconds": 4020,
+      "evidence_end_seconds": 4093,
+      "first_caption_index": 826,
+      "last_caption_index": 841,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o16",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q05",
+        "DEP-Q09",
+        "DEP-Q10",
+        "DEP-Q11",
+        "DEP-Q37",
+        "DEP-Q39",
+        "DEP-Q44",
+        "DEP-Q48"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP09",
+        "DP10",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O17",
+      "source_id": "TM05",
+      "topic": "SCAN_PURPOSE_CLOCK_AND_EXPECTED_RESULTS",
+      "evidence_start_seconds": 4093,
+      "evidence_end_seconds": 4290,
+      "first_caption_index": 841,
+      "last_caption_index": 883,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o17",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q05",
+        "DEP-Q06",
+        "DEP-Q08",
+        "DEP-Q11",
+        "DEP-Q19",
+        "DEP-Q23",
+        "DEP-Q37",
+        "DEP-Q39",
+        "DEP-Q45"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP02",
+        "DP03",
+        "DP04",
+        "DP09",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS07",
+        "PS10",
+        "PS11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O18",
+      "source_id": "TM05",
+      "topic": "STRONG_ADVANCE_AND_CONTROLLED_PAUSE",
+      "evidence_start_seconds": 4291,
+      "evidence_end_seconds": 4458,
+      "first_caption_index": 883,
+      "last_caption_index": 917,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o18",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q05",
+        "DEP-Q07",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q21",
+        "DEP-Q49",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS11",
+        "PS12"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O19",
+      "source_id": "TM05",
+      "topic": "VISUAL_LIBRARY_AND_EVOLVING_PLAN",
+      "evidence_start_seconds": 4470,
+      "evidence_end_seconds": 4890,
+      "first_caption_index": 920,
+      "last_caption_index": 1005,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o19",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q15",
+        "DEP-Q29",
+        "DEP-Q45",
+        "DEP-Q46",
+        "DEP-Q47",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q54",
+        "DEP-Q57",
+        "DEP-Q58",
+        "DEP-Q59",
+        "DEP-Q60"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS05",
+        "PS12",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O20",
+      "source_id": "TM05",
+      "topic": "INTRADAY_CONFIRMATION_AND_PRIORITY",
+      "evidence_start_seconds": 4892,
+      "evidence_end_seconds": 5100,
+      "first_caption_index": 1006,
+      "last_caption_index": 1046,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o20",
+      "affected_questions": [
+        "DEP-Q08",
+        "DEP-Q14",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q21",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q29"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP05",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS09",
+        "PS11",
+        "PS12",
+        "PS13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O21",
+      "source_id": "TM05",
+      "topic": "TIMEFRAME_RETURNS_PAUSE_AND_ANCHOR",
+      "evidence_start_seconds": 5100,
+      "evidence_end_seconds": 5400,
+      "first_caption_index": 1046,
+      "last_caption_index": 1114,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o21",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q03",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q20",
+        "DEP-Q21",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q49",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP05",
+        "DP07"
+      ],
+      "acceptance_ids": [
+        "PS02",
+        "PS11",
+        "PS12",
+        "PS13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O22",
+      "source_id": "TM05",
+      "topic": "READINESS_LISTS_AND_MISSED_TRIGGER",
+      "evidence_start_seconds": 5400,
+      "evidence_end_seconds": 5650,
+      "first_caption_index": 1114,
+      "last_caption_index": 1165,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o22",
+      "affected_questions": [
+        "DEP-Q11",
+        "DEP-Q12",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q38",
+        "DEP-Q39",
+        "DEP-Q42",
+        "DEP-Q45"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP09",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS11",
+        "PS12",
+        "PS13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O23",
+      "source_id": "TM05",
+      "topic": "ANTICIPATION_AND_MISSED_LIQUIDITY_CHECK",
+      "evidence_start_seconds": 5650,
+      "evidence_end_seconds": 5870,
+      "first_caption_index": 1165,
+      "last_caption_index": 1213,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o23",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q28",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS02",
+        "PS09",
+        "PS12",
+        "PS13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O24",
+      "source_id": "TM05",
+      "topic": "ORDER_TYPES_PRODUCT_AND_FUNDS",
+      "evidence_start_seconds": 5880,
+      "evidence_end_seconds": 6010,
+      "first_caption_index": 1215,
+      "last_caption_index": 1242,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o24",
+      "affected_questions": [
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q32",
+        "DEP-Q33",
+        "DEP-Q35",
+        "DEP-Q40",
+        "DEP-Q43",
+        "DEP-Q44",
+        "DEP-Q48"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP08",
+        "DP09",
+        "DP10"
+      ],
+      "acceptance_ids": [
+        "PS14",
+        "PS15"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O25",
+      "source_id": "TM05",
+      "topic": "STOP_ALLOCATION_RISK_ARITHMETIC",
+      "evidence_start_seconds": 6016,
+      "evidence_end_seconds": 6100,
+      "first_caption_index": 1243,
+      "last_caption_index": 1253,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o25",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07"
+      ],
+      "acceptance_ids": [
+        "PS02",
+        "PS13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O26",
+      "source_id": "TM05",
+      "topic": "DERISKING_UNITS_AND_VALID_LOSS",
+      "evidence_start_seconds": 6130,
+      "evidence_end_seconds": 6380,
+      "first_caption_index": 1259,
+      "last_caption_index": 1313,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o26",
+      "affected_questions": [
+        "DEP-Q20",
+        "DEP-Q25",
+        "DEP-Q27",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q34",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS05",
+        "PS12",
+        "PS13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O27",
+      "source_id": "TM05",
+      "topic": "PYRAMID_VARIANTS_AND_VISUALS",
+      "evidence_start_seconds": 6400,
+      "evidence_end_seconds": 6660,
+      "first_caption_index": 1318,
+      "last_caption_index": 1368,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o27",
+      "affected_questions": [
+        "DEP-Q20",
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q38",
+        "DEP-Q41",
+        "DEP-Q43",
+        "DEP-Q47"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "PS03",
+        "PS15",
+        "PS16"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O28",
+      "source_id": "TM05",
+      "topic": "R_MILESTONE_VERSUS_TRAIL",
+      "evidence_start_seconds": 6660,
+      "evidence_end_seconds": 7040,
+      "first_caption_index": 1368,
+      "last_caption_index": 1447,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o28",
+      "affected_questions": [
+        "DEP-Q25",
+        "DEP-Q27",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q33",
+        "DEP-Q35",
+        "DEP-Q36",
+        "DEP-Q43",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS05",
+        "PS15",
+        "PS16",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O29",
+      "source_id": "TM05",
+      "topic": "IPO_AND_MANAGEMENT_FAMILY_LIMITS",
+      "evidence_start_seconds": 7040,
+      "evidence_end_seconds": 7225,
+      "first_caption_index": 1447,
+      "last_caption_index": 1485,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o29",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q04",
+        "DEP-Q09",
+        "DEP-Q14",
+        "DEP-Q25",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q36",
+        "DEP-Q48"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP04",
+        "DP05",
+        "DP07",
+        "DP08"
+      ],
+      "acceptance_ids": [
+        "PS11",
+        "PS13",
+        "PS14"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O30",
+      "source_id": "TM05",
+      "topic": "REVIEW_CALENDAR_AND_OPENING_PROTECTION",
+      "evidence_start_seconds": 7225,
+      "evidence_end_seconds": 7570,
+      "first_caption_index": 1485,
+      "last_caption_index": 1558,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o30",
+      "affected_questions": [
+        "DEP-Q10",
+        "DEP-Q11",
+        "DEP-Q22",
+        "DEP-Q30",
+        "DEP-Q37",
+        "DEP-Q39",
+        "DEP-Q43",
+        "DEP-Q44",
+        "DEP-Q45",
+        "DEP-Q46",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q54",
+        "DEP-Q57"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP07",
+        "DP08",
+        "DP09",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS05",
+        "PS07",
+        "PS13",
+        "PS15"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O31",
+      "source_id": "TM05",
+      "topic": "PARTITION_RECONCILIATION_AND_ROUTINE",
+      "evidence_start_seconds": 7630,
+      "evidence_end_seconds": 7930,
+      "first_caption_index": 1571,
+      "last_caption_index": 1637,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o31",
+      "affected_questions": [
+        "DEP-Q05",
+        "DEP-Q09",
+        "DEP-Q10",
+        "DEP-Q11",
+        "DEP-Q23",
+        "DEP-Q37",
+        "DEP-Q38",
+        "DEP-Q39",
+        "DEP-Q41",
+        "DEP-Q44",
+        "DEP-Q45",
+        "DEP-Q48",
+        "DEP-Q57"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP05",
+        "DP09",
+        "DP10",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS10",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O32",
+      "source_id": "TM05",
+      "topic": "MFE_TRADE_PORTFOLIO_ATTRIBUTION",
+      "evidence_start_seconds": 7990,
+      "evidence_end_seconds": 8225,
+      "first_caption_index": 1651,
+      "last_caption_index": 1702,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o32",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q38",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS05",
+        "PS06",
+        "PS18"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O33",
+      "source_id": "TM05",
+      "topic": "NEW_LOSSES_VERSUS_WINNER_GIVEBACK",
+      "evidence_start_seconds": 8220,
+      "evidence_end_seconds": 8400,
+      "first_caption_index": 1701,
+      "last_caption_index": 1742,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o33",
+      "affected_questions": [
+        "DEP-Q20",
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q34",
+        "DEP-Q36",
+        "DEP-Q38",
+        "DEP-Q49",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS03",
+        "PS04",
+        "PS18"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O34",
+      "source_id": "TM05",
+      "topic": "WEEKLY_THRESHOLDS_AND_PORTFOLIO_TRIM",
+      "evidence_start_seconds": 8400,
+      "evidence_end_seconds": 8670,
+      "first_caption_index": 1742,
+      "last_caption_index": 1801,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o34",
+      "affected_questions": [
+        "DEP-Q20",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q33",
+        "DEP-Q34",
+        "DEP-Q38",
+        "DEP-Q41",
+        "DEP-Q42",
+        "DEP-Q43",
+        "DEP-Q53",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP08",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS03",
+        "PS04",
+        "PS15",
+        "PS17",
+        "PS18"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O35",
+      "source_id": "TM05",
+      "topic": "CONCENTRATION_AND_INDIAN_GAP_CLAIMS",
+      "evidence_start_seconds": 8780,
+      "evidence_end_seconds": 8995,
+      "first_caption_index": 1826,
+      "last_caption_index": 1873,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o35",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q32",
+        "DEP-Q35",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP08",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "PS02",
+        "PS03",
+        "PS04",
+        "PS14",
+        "PS16",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "PS-O36",
+      "source_id": "TM05",
+      "topic": "FEEDBACK_NOT_SUCCESS_GUARANTEE",
+      "evidence_start_seconds": 8995,
+      "evidence_end_seconds": 9029,
+      "first_caption_index": 1873,
+      "last_caption_index": 1881,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "notes": "../../../15-tradetm-personalized-system.md#ps-o36",
+      "affected_questions": [
+        "DEP-Q36",
+        "DEP-Q45",
+        "DEP-Q47",
+        "DEP-Q48",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q55",
+        "DEP-Q56",
+        "DEP-Q57",
+        "DEP-Q58",
+        "DEP-Q59",
+        "DEP-Q60"
+      ],
+      "decision_ids": [
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "PS05",
+        "PS17"
+      ],
+      "chart_prices_and_fills_verified": false
+    }
+  ]
+}

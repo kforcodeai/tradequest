@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0",
+  "scope": "DESIGN_ONLY",
+  "items": [
+    {
+      "id": "RS01",
+      "phase": "P0",
+      "title": "Freeze ontology and reconcile mental model",
+      "components": [
+        "RC03"
+      ],
+      "depends_on": [],
+      "acceptance": "Source-to-rule ledger resolves FT priority, separate PB/FR/DR and every baseline field; unresolved items block compilation.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS02",
+      "phase": "P1",
+      "title": "Create control database and migration discipline",
+      "components": [
+        "RC10"
+      ],
+      "depends_on": [
+        "RS01"
+      ],
+      "acceptance": "Migrations, roles, immutable version keys and backup/restore of a small empty campaign pass; no broker credentials.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS03",
+      "phase": "P1",
+      "title": "Implement immutable evidence ingestion",
+      "components": [
+        "RC01"
+      ],
+      "depends_on": [
+        "RS02"
+      ],
+      "acceptance": "Same raw input is content-deduplicated; revisions remain separate; partial collection resumes without rewriting prior releases.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS04",
+      "phase": "P1",
+      "title": "Qualify historical reference inputs",
+      "components": [
+        "RC02"
+      ],
+      "depends_on": [
+        "RS03"
+      ],
+      "acceptance": "Identity/symbol changes, sessions, actions, bands, costs and settlement have effective dates, coverage reports and explicit unknowns.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS05",
+      "phase": "P1",
+      "title": "Extract and authenticate events",
+      "components": [
+        "RC01",
+        "RC04"
+      ],
+      "depends_on": [
+        "RS03",
+        "RS04"
+      ],
+      "acceptance": "Two-source conflict, revision, date-only and after-hours fixtures retain evidence and availability precision; reviewed extraction sample passes frozen criteria.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS06",
+      "phase": "P2",
+      "title": "Build full cohorts and controls",
+      "components": [
+        "RC04"
+      ],
+      "depends_on": [
+        "RS05"
+      ],
+      "acceptance": "Both event-first and reaction-first pipelines reconcile IDs, retain no-setup/missing/blocked cases and emit a population coverage denominator.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS07",
+      "phase": "P2",
+      "title": "Implement dimension and feature contracts",
+      "components": [
+        "RC03"
+      ],
+      "depends_on": [
+        "RS01",
+        "RS02"
+      ],
+      "acceptance": "All 48 dimensions have owners, measurable tests and readiness states; invalid units, missing clocks and future dependencies are rejected.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS08",
+      "phase": "P2",
+      "title": "Compute causal features and contexts",
+      "components": [
+        "RC05"
+      ],
+      "depends_on": [
+        "RS04",
+        "RS06",
+        "RS07"
+      ],
+      "acceptance": "Prefix invariance, publication-lag perturbation, revised-filing and historical membership tests pass for qualified features.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS09",
+      "phase": "P3",
+      "title": "Compile baseline and safe rule language",
+      "components": [
+        "RC06"
+      ],
+      "depends_on": [
+        "RS07",
+        "RS08"
+      ],
+      "acceptance": "Frozen baseline produces typed intents and reason traces; incomplete grammar fails; no arbitrary eval or network from rule predicates.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS10",
+      "phase": "P3",
+      "title": "Implement reference fill and protection semantics",
+      "components": [
+        "RC07"
+      ],
+      "depends_on": [
+        "RS04",
+        "RS09"
+      ],
+      "acceptance": "Next-opportunity fills, gaps, partials, bands, unknown paths and stop timing meet adversarial reference fixtures without fictitious fills.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS11",
+      "phase": "P3",
+      "title": "Implement funded cash and position ledger",
+      "components": [
+        "RC07"
+      ],
+      "depends_on": [
+        "RS10"
+      ],
+      "acceptance": "Concurrent candidates, adds, fees, settlements, corporate actions and unresolved liquidation reconcile cash, quantities and equity.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS12",
+      "phase": "P4",
+      "title": "Build metrics and controlled comparisons",
+      "components": [
+        "RC08"
+      ],
+      "depends_on": [
+        "RS06",
+        "RS11"
+      ],
+      "acceptance": "Every metric has a denominator and source ledger; clustered uncertainty, ablations, controls and funnel reports reproduce independently.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS13",
+      "phase": "P4",
+      "title": "Enforce splits and exposure boundaries",
+      "components": [
+        "RC10",
+        "RC11"
+      ],
+      "depends_on": [
+        "RS02",
+        "RS06"
+      ],
+      "acceptance": "Purged chronological splits and event clusters are frozen; proposer cannot access final data or labels; every reveal has an audit receipt.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS14",
+      "phase": "P4",
+      "title": "Implement durable trials, budgets and recovery",
+      "components": [
+        "RC10"
+      ],
+      "depends_on": [
+        "RS02",
+        "RS12",
+        "RS13"
+      ],
+      "acceptance": "Atomic reservation, duplicate workers, expired leases, crash-after-artifact and retry exhaustion leave one verified effect and a complete budget history.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS15",
+      "phase": "P5",
+      "title": "Constrain proposal and coding agents",
+      "components": [
+        "RC09"
+      ],
+      "depends_on": [
+        "RS07",
+        "RS14"
+      ],
+      "acceptance": "Only typed proposals and permitted tools; fabricated metrics, holdout requests, unsafe code and budget overrides are rejected in sandbox tests.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS16",
+      "phase": "P0",
+      "title": "Import pilot as exposed regression evidence",
+      "components": [
+        "RC01",
+        "RC04"
+      ],
+      "depends_on": [
+        "RS01"
+      ],
+      "acceptance": "Existing DB and hashes remain unchanged; imported release retains outcome-selection and development-exposure labels, with zero final-holdout eligibility.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS17",
+      "phase": "P5",
+      "title": "Run first controlled baseline/challenger loop",
+      "components": [
+        "RC08",
+        "RC09",
+        "RC10"
+      ],
+      "depends_on": [
+        "RS12",
+        "RS14",
+        "RS15",
+        "RS16"
+      ],
+      "acceptance": "One registered hypothesis flows through data gate, replay, comparison, reject/accept/inconclusive and resumable report; no profitability pass requirement.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS18",
+      "phase": "P6",
+      "title": "Build atlas and research console",
+      "components": [
+        "RC12"
+      ],
+      "depends_on": [
+        "RS12",
+        "RS14",
+        "RS17"
+      ],
+      "acceptance": "Blinded review hides future bars; case drilldown reproduces each intent and denominator; views log partition exposure and never bypass final access.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS19",
+      "phase": "P6",
+      "title": "Implement conditional market meta-policy",
+      "components": [
+        "RC05",
+        "RC06"
+      ],
+      "depends_on": [
+        "RS08",
+        "RS12",
+        "RS17"
+      ],
+      "acceptance": "Lagged states and child rules are frozen together; funded evaluation includes no-trade, missed opportunities and selector complexity.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS20",
+      "phase": "P5",
+      "title": "Allocate exploration and bounded search",
+      "components": [
+        "RC09",
+        "RC10"
+      ],
+      "depends_on": [
+        "RS14",
+        "RS17"
+      ],
+      "acceptance": "21/6/3 slot defaults and stopping rules enforced; all suggestions, failures and external runs recorded; optional optimizer sees training folds only.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS21",
+      "phase": "P6",
+      "title": "Implement independent release decision",
+      "components": [
+        "RC11"
+      ],
+      "depends_on": [
+        "RS13",
+        "RS18",
+        "RS19",
+        "RS20"
+      ],
+      "acceptance": "Candidate bundle frozen before one final reveal; failed or inconclusive results remain visible; signature binds code/data/rules and cannot enable orders.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS22",
+      "phase": "P7",
+      "title": "Capture forward shadow and drift evidence",
+      "components": [
+        "RC13"
+      ],
+      "depends_on": [
+        "RS21"
+      ],
+      "acceptance": "Original receipts and timestamped intents retained; frozen champion/shadow parity checked; stale data blocks signals; changes create a new version.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS23",
+      "phase": "P7",
+      "title": "Exercise recovery and access controls",
+      "components": [
+        "RC01",
+        "RC10",
+        "RC11",
+        "RC13"
+      ],
+      "depends_on": [
+        "RS14",
+        "RS22"
+      ],
+      "acceptance": "Restore run reconstructs manifests/ledger; unauthorized final access fails; restart preserves budgets; health escalation and rollback are rehearsed.",
+      "status": "PLANNED",
+      "passed": false
+    },
+    {
+      "id": "RS24",
+      "phase": "P7",
+      "title": "Complete acceptance and operator handoff",
+      "components": [
+        "RC03",
+        "RC12",
+        "RC13"
+      ],
+      "depends_on": [
+        "RS18",
+        "RS21",
+        "RS22",
+        "RS23"
+      ],
+      "acceptance": "All 48 dimensions have evidence or explicit defer/unsupported reasons; reproducible end-to-end release and research handbook pass; live remains disabled.",
+      "status": "PLANNED",
+      "passed": false
+    }
+  ]
+}

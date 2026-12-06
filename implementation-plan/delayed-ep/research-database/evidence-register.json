@@ -1,0 +1,312 @@
+{
+  "as_of": "2026-11-09",
+  "scope": "Selected-path read-only review, not full audit or independent results replication",
+  "code_executed": false,
+  "repositories": [
+    {
+      "repository": "marketcalls/openalgo",
+      "commit": "a1b9e32506bce21403a8614dddeed0ab61fd519a",
+      "license_observed": "AGPL-3.0 text",
+      "license_file": "License.md",
+      "inspected_files": [
+        {
+          "file": "License.md",
+          "sha256": "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "database/historify_db.py",
+          "sha256": "61a3298b11dbf920d5fe48f688220724feebc2c824f45439960bcf04c51e8a39",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "services/history_service.py",
+          "sha256": "e44bd7e082d99ad7997f28fa702b39d4926a1526d673fe9dd5a7a1de32d1ff9a",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "restx_api/data_schemas.py",
+          "sha256": "e9c4c05d78e8604009e9cc232ac0cf7d3d3bfdd0b0323839ccb7b688b0dd8c12",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "frontend/src/lib/trading/backtestRun.ts",
+          "sha256": "ccb0e3071a3008216470fbee3e242ef3f574a3146c5c7e16e549ccf1e4d9ccc5",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "frontend/src/lib/trading/backtestFold.ts",
+          "sha256": "a2da69c2f5cbad5965c75942bafc2b197c7a7018b9bea5b22a70128b7cb6b6d7",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ]
+    },
+    {
+      "repository": "marketcalls/vectorbt-backtesting-skills",
+      "commit": "05d9e8b12fa408f1373c6b79620f8a5473fb874c",
+      "license_observed": "MIT declared in README; no standalone license text among tracked files",
+      "license_file": null,
+      "inspected_files": [
+        {
+          "file": "README.md",
+          "sha256": "528dcc3c00f58767a8436e12cdff0fba40b5802e78c4fbb564831b2acc6a4913",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "backtesting/SBIN_ema_crossover_backtest.py",
+          "sha256": "66994618be078ad6381e7faf7040bf2cc518bf982eaf63c8fd676337d3175304",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": ".claude/skills/vectorbt-expert/rules/pitfalls.md",
+          "sha256": "f7dd3848c0b440b1c7b9a6d6b2f88d3505c60e6c4d12e8dfbb16b66ea2779347",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": ".claude/skills/vectorbt-expert/rules/assets/walk_forward/template.py",
+          "sha256": "cf078b412baad2a61300daa1318b883a6a5ecb12b583f97b263a6aeb4e74942e",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": ".claude/skills/vectorbt-expert/rules/assets/realistic_costs/template.py",
+          "sha256": "6f94ec6a4493b970d4c8cc53e1eceb2412f91e7b92f491b6441f32454c2a9d7a",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ],
+      "license_declaration": "README.md:499"
+    },
+    {
+      "repository": "marketcalls/backtesting-autoresearch",
+      "commit": "771f5a4835445f5891dabcb0badc2237603bbbb4",
+      "license_observed": "MIT",
+      "license_file": "LICENSE",
+      "inspected_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "3d24f350e149c7154a7b5942c9376bb8f558884f6cd613330ca4485eb774361e",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "README.md",
+          "sha256": "8ca04150be3124338883626222315cc20c11cebdf980e2aa4de479a5cc05c55d",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "ema_crossover_sbin/program.md",
+          "sha256": "1f82a9a09e4156c2f563917d5c7d1a2fbbe93e7d74c72d2237d42fe7f0bdc485",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "ema_crossover_sbin/backtest.py",
+          "sha256": "2c4845cc44ff05b5ae66b3e8d60ca36727fe910bf58ddfdc9494aa0b9deeb80a",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "ema_crossover_sbin/strategy.py",
+          "sha256": "f511dbc0fa4d859a6925de71d72b5b5d1d9dd98a20100a3983fefd87b8e90596",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ]
+    },
+    {
+      "repository": "bhawuk-arora/Backtesting-NSE",
+      "commit": "562dc214416fd974eb41082b05e131c523e49023",
+      "license_observed": "MIT",
+      "license_file": "LICENSE",
+      "inspected_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "b3bd9cdd2edbf69ef0332fdd85af4f6c75623695c93ccc96e4e97179d7b60759",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "README.md",
+          "sha256": "8ccd5b8ab936734136d920880bb579a83d38c495cec078aed1f6b741fdcd95cf",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "bhav/engine/bar_engine.py",
+          "sha256": "0de99ddbb79c3d91c001051b8bd062cfa9fec3565e3408a4443beaf9f30fb045",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "bhav/engine/strategy.py",
+          "sha256": "ee789c7c9600fa0b214cad76ef4add01cccd38700773aed61831e0aef947cc79",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "bhav/engine/costs.py",
+          "sha256": "22a5bbca62fd5a2764c78cbdb5db778289818f2a9bab57ca0afa91045407e9c4",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "scripts/build_sample_data.py",
+          "sha256": "f3480060b6c6658ada5c2a2869ff214aa8f46d2eeca26104065e68a629e2e343",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ]
+    },
+    {
+      "repository": "sahilempire/nifty-options-research-lab",
+      "commit": "8074a5c612beb12f592e78c4f9b9ac7f00e933f5",
+      "license_observed": "MIT",
+      "license_file": "LICENSE",
+      "inspected_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "9db72af9e13b288728c0588dd5954f086a2cbf213410f2514bc8d88a0cf8180c",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "README.md",
+          "sha256": "d3b9164031c953c4ce72f68c5ccc9d20db56802474ca5bbeb8594e64de534bb2",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "src/gab/research.py",
+          "sha256": "6aa4f3eaccb146fc41910858f639e4688b1137edf96ede66e77313b5582eb51a",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "src/gab/backtest.py",
+          "sha256": "c2a0aa91eb51581d1ea1b82c54ac3be0eaa63222260829154c71cd9d42fe7c91",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "docs/research/03-our-test-results.md",
+          "sha256": "92945f5900330e032d5e64f71ad204b345aff8132de518cd414c1d0006063d46",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ]
+    },
+    {
+      "repository": "Adityaraj0421/dalal-street-skills",
+      "commit": "6fcc8d46032dd551ad89c51745fd95a32db5edfa",
+      "license_observed": "MIT",
+      "license_file": "LICENSE",
+      "inspected_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "e5f44c780b611868fa2194d70dbe21220ae3bfaeb8984ca75684776d3dceb106",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "README.md",
+          "sha256": "8919c6e374fb18761a46ad4b33b9ea9a1f07cf7e44d05ade114349fe71c96ec7",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "nse-timemachine/timemachine.py",
+          "sha256": "551a3995f79914f068c76a631f309940f0da7839b8ad73b91826f1e7fcd35b6a",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ]
+    },
+    {
+      "repository": "Shubhamkumartrichy/claude-trading-skills-india",
+      "commit": "ef36e754d0d634b4f7f3df532f16e4506ee79a4d",
+      "license_observed": "MIT",
+      "license_file": "LICENSE",
+      "inspected_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "a87ed6af4ea0f00ed9b318b062e1f8c7897f58531503ab12db53504b2db566ae",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "README.md",
+          "sha256": "ee9b58ad10bb93d9f5fedf9c910d97929631e81da6416d2914dfb1ec0594ae6f",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "skills/backtest-lab/scripts/backtest.py",
+          "sha256": "84df73158bde83ff772731a7face58dc7e3483f8478eb1d763552231fdc01f54",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ]
+    },
+    {
+      "repository": "polakowo/vectorbt",
+      "commit": "07f5e85e83a5286c396f4ecfd55dfaa05f25442d",
+      "license_observed": "Apache-2.0 WITH Commons Clause",
+      "license_file": "LICENSE.md",
+      "inspected_files": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "a914859a115b70e80956a3cbd613139ad74c04e5d1bd38da8bcc16725822ec84",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "README.md",
+          "sha256": "ef9fe7a9a36d2bffa8117965e2072d9ec8f3821b97428cdd6d06e30a234d444d",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "vectorbt/portfolio/base.py",
+          "sha256": "1762c6597013ff2084316b15ece1d3ad3110230ead03f98a195024c348c2ca4e",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ]
+    },
+    {
+      "repository": "mementum/backtrader",
+      "commit": "b853d7c90b6721476eb5a5ea3135224e33db1f14",
+      "license_observed": "GPL-3.0 text",
+      "license_file": "LICENSE",
+      "inspected_files": [
+        {
+          "file": "LICENSE",
+          "sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "README.rst",
+          "sha256": "a8f4230185291ab0c44e569ae334f98f5e2352d93d315b4d75e8acaaaaf50cbe",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        },
+        {
+          "file": "backtrader/brokers/bbroker.py",
+          "sha256": "0fd397a72814f0de31fcd318b4a1da2030412ae9bea426c0d5dcdd001a52965e",
+          "review_scope": "Relevant sections; hash pins entire file, not a claim of exhaustive audit"
+        }
+      ]
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "checked_on": "2026-11-09",
+      "status": "PAGE_ACCESSIBLE_NOT_ARCHIVE_QUALIFIED"
+    },
+    {
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-financial-results",
+      "checked_on": "2026-11-09",
+      "status": "PAGE_ACCESSIBLE_NOT_ARCHIVE_QUALIFIED"
+    },
+    {
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
+      "checked_on": "2026-11-09",
+      "status": "PAGE_ACCESSIBLE_NOT_ARCHIVE_QUALIFIED"
+    },
+    {
+      "url": "https://www.nseindia.com/resources/historical-reports-capital-market-daily-monthly-archives",
+      "checked_on": "2026-11-09",
+      "status": "OFFICIAL_ARCHIVE_DIRECTORY_DISCOVERED_NO_DATA_INGESTION"
+    },
+    {
+      "url": "https://www.nseindia.com/static/nse-data-and-analytics",
+      "checked_on": "2026-11-09",
+      "status": "OFFICIAL_PRODUCT_OVERVIEW_NO_PROCUREMENT"
+    },
+    {
+      "url": "https://www.niftyindices.com/offerings/data-subscription",
+      "checked_on": "2026-11-09",
+      "status": "OFFICIAL_CONSTITUENT_PRODUCT_PAGE_NO_PROCUREMENT"
+    },
+    {
+      "url": "https://www.bseindia.com/corporates/ann.html",
+      "checked_on": "2026-11-09",
+      "status": "HTTP_403_NO_ACCESS_BYPASS"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "declared_on": "2026-11-09",
+  "selection": "MANUAL_SOURCE_DISCOVERY_NOT_VALIDATION_POPULATION",
+  "events": [
+    {
+      "id": "INFY-2023-01-12",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2023-01-12",
+      "period": "2022-2023-q3",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2022-2023/q3.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2023-04-13",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2023-04-13",
+      "period": "2022-2023-q4",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2022-2023/q4.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2023-07-20",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2023-07-20",
+      "period": "2023-2024-q1",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2023-2024/q1.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2023-10-12",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2023-10-12",
+      "period": "2023-2024-q2",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2023-2024/q2.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2024-01-11",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2024-01-11",
+      "period": "2023-2024-q3",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2023-2024/q3.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2024-04-18",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2024-04-18",
+      "period": "2023-2024-q4",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2023-2024/q4.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2024-07-18",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2024-07-18",
+      "period": "2024-2025-q1",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q1.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2024-10-17",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2024-10-17",
+      "period": "2024-2025-q2",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q2.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2025-01-16",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2025-01-16",
+      "period": "2024-2025-q3",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q3.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "INFY-2025-04-17",
+      "symbol": "INFY",
+      "name": "Infosys Limited",
+      "price_symbol": "INFY.NS",
+      "event_date": "2025-04-17",
+      "period": "2024-2025-q4",
+      "event_url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q4.html",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2023-01-09",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2023-01-09",
+      "period": "q3-FY2023",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q3-fy-2023",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2023-04-12",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2023-04-12",
+      "period": "q4-FY2023",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q4-fy-2023",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2023-07-12",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2023-07-12",
+      "period": "q1-FY2024",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q1-fy-2024",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2023-10-11",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2023-10-11",
+      "period": "q2-FY2024",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q2-fy-2024",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2024-01-11",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2024-01-11",
+      "period": "q3-FY2024",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q3-fy-2024",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2024-04-12",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2024-04-12",
+      "period": "q4-FY2024",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q4-fy-2024",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2024-07-11",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2024-07-11",
+      "period": "q1-FY2025",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q1-fy-2025",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2024-10-10",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2024-10-10",
+      "period": "q2-FY2025",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q2-fy-2025",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2025-01-09",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2025-01-09",
+      "period": "q3-FY2025",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q3-fy-2025",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TCS-2025-04-10",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Limited",
+      "price_symbol": "TCS.NS",
+      "event_date": "2025-04-10",
+      "period": "q4-FY2025",
+      "event_url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q4-fy-2025",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_TEXT"
+    },
+    {
+      "id": "TRENT-2023-08-09",
+      "symbol": "TRENT",
+      "name": "Trent Limited",
+      "price_symbol": "TRENT.NS",
+      "event_date": "2023-08-09",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://docs.trent-tata.com/TrentLimited/Financial%20Results/2023-24/Q1/Press%20Release%20and%20Investor%20Presentation%20-%20Q1%20FY%202024.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "discovery_url": "https://trentlimited.com/pages/financial-information"
+    },
+    {
+      "id": "TRENT-2023-11-07",
+      "symbol": "TRENT",
+      "name": "Trent Limited",
+      "price_symbol": "TRENT.NS",
+      "event_date": "2023-11-07",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://docs.trent-tata.com/TrentLimited/Financial%20Results/2023-24/Q2/Press%20Release%20Q2%20FY%202024.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "discovery_url": "https://trentlimited.com/pages/financial-information"
+    },
+    {
+      "id": "TRENT-2024-02-07",
+      "symbol": "TRENT",
+      "name": "Trent Limited",
+      "price_symbol": "TRENT.NS",
+      "event_date": "2024-02-07",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://docs.trent-tata.com/TrentLimited/Financial%20Results/2023-24/Q3/Press%20Release%20-%20Q3%20FY%202024.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "discovery_url": "https://trentlimited.com/pages/financial-information"
+    },
+    {
+      "id": "TRENT-2024-04-29",
+      "symbol": "TRENT",
+      "name": "Trent Limited",
+      "price_symbol": "TRENT.NS",
+      "event_date": "2024-04-29",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://docs.trent-tata.com/TrentLimited/Financial%20Results/2023-24/Q4/Press%20Release%20Q4%20FY%202024.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "discovery_url": "https://trentlimited.com/pages/financial-information"
+    },
+    {
+      "id": "TRENT-2024-08-09",
+      "symbol": "TRENT",
+      "name": "Trent Limited",
+      "price_symbol": "TRENT.NS",
+      "event_date": "2024-08-09",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://docs.trent-tata.com//TrentLimited/Financial%20Results/2024-25/Q1/Press%20Release%20Q1%20FY%202024.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "discovery_url": "https://trentlimited.com/pages/financial-information"
+    },
+    {
+      "id": "TRENT-2024-11-07",
+      "symbol": "TRENT",
+      "name": "Trent Limited",
+      "price_symbol": "TRENT.NS",
+      "event_date": "2024-11-07",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://docs.trent-tata.com/TrentLimited/Financial%20Results/2024-25/Q2/Press%20Release%20Q2%20FY%202025.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "discovery_url": "https://trentlimited.com/pages/financial-information"
+    },
+    {
+      "id": "TRENT-2025-02-06",
+      "symbol": "TRENT",
+      "name": "Trent Limited",
+      "price_symbol": "TRENT.NS",
+      "event_date": "2025-02-06",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://docs.trent-tata.com/Press_release_Q3_FY_2025.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "discovery_url": "https://trentlimited.com/pages/financial-information"
+    },
+    {
+      "id": "TRENT-2025-04-29",
+      "symbol": "TRENT",
+      "name": "Trent Limited",
+      "price_symbol": "TRENT.NS",
+      "event_date": "2025-04-29",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://docs.trent-tata.com/Press_release_Q4_FY25_V3_%2829042025%29.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "discovery_url": "https://trentlimited.com/pages/financial-information"
+    },
+    {
+      "id": "ZOMATO-2024-08-01",
+      "symbol": "ZOMATO",
+      "name": "Zomato Limited (now Eternal Limited)",
+      "price_symbol": "ETERNAL.NS",
+      "event_date": "2024-08-01",
+      "period": "Q1FY25",
+      "event_url": "https://b.zmtcdn.com/investor-relations/ea5e8afdd60798d4e7da186a5f2bcd2a_1722506180.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_PDF",
+      "identity_note": "Historical NSE symbol ZOMATO; provider uses successor symbol ETERNAL. Cross-check identity against NSE historical ISIN."
+    },
+    {
+      "id": "PERSISTENT-2023-01-18",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2023-01-18",
+      "period": "PERSISTENT-2023-01",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2023/01/press-release-q3fy23.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2023-04-25",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2023-04-25",
+      "period": "PERSISTENT-2023-04",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2023/04/Press-Release-Q4FY23.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2023-07-20",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2023-07-20",
+      "period": "PERSISTENT-2023-07",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2023/07/press-release-q1fy24.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2023-10-18",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2023-10-18",
+      "period": "PERSISTENT-2023-10",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2023/10/press-release-q2fy24.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2024-01-20",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2024-01-20",
+      "period": "PERSISTENT-2024-01",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2024/01/press-release-q3fy24.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2024-04-21",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2024-04-21",
+      "period": "PERSISTENT-2024-04",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2024/04/press-release-q4fy24.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2024-07-18",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2024-07-18",
+      "period": "PERSISTENT-2024-07",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2024/07/press-release-q1fy25.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2024-10-22",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2024-10-22",
+      "period": "PERSISTENT-2024-10",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2024/10/press-release-q2fy25.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2025-01-22",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2025-01-22",
+      "period": "PERSISTENT-2025-01",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2025/01/press-release-q3fy25.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "PERSISTENT-2025-04-24",
+      "symbol": "PERSISTENT",
+      "name": "Persistent Systems Limited",
+      "price_symbol": "PERSISTENT.NS",
+      "event_date": "2025-04-24",
+      "period": "PERSISTENT-2025-04",
+      "event_url": "https://www.persistent.com/wp-content/uploads/2025/04/press-release-q4fy25.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT",
+      "discovery_url": "https://www.persistent.com/investors/quarterly-results/"
+    },
+    {
+      "id": "BSE-2023-08-09",
+      "symbol": "BSE",
+      "name": "BSE Limited",
+      "price_symbol": "BSE.NS",
+      "event_date": "2023-08-09",
+      "period": "Q1FY24",
+      "event_url": "https://archives.nseindia.com/corporate/BSE_09082023173026_Nseintimationfinal.pdf",
+      "date_verification": "PRIMARY_PDF_TEXT"
+    },
+    {
+      "id": "M&M-2024-02-14",
+      "symbol": "M&M",
+      "name": "Mahindra & Mahindra Limited",
+      "price_symbol": "M&M.NS",
+      "event_date": "2024-02-14",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://www.mahindra.com/news-room/press-release/m-and-m-results-q3-f24-and-nine-months-f24",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_SOURCE"
+    },
+    {
+      "id": "M&M-2024-05-16",
+      "symbol": "M&M",
+      "name": "Mahindra & Mahindra Limited",
+      "price_symbol": "M&M.NS",
+      "event_date": "2024-05-16",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://www.mahindra.com/news-room/press-release/mm-results-q4-fy24-and-fy24",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_SOURCE"
+    },
+    {
+      "id": "COCHINSHIP-2024-05-24",
+      "symbol": "COCHINSHIP",
+      "name": "Cochin Shipyard Limited",
+      "price_symbol": "COCHINSHIP.NS",
+      "event_date": "2024-05-24",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://nsearchives.nseindia.com/corporate/SE_Intimation_24052024170303.pdf",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_SOURCE"
+    },
+    {
+      "id": "KPITTECH-2024-01-30",
+      "symbol": "KPITTECH",
+      "name": "KPIT Technologies Limited",
+      "price_symbol": "KPITTECH.NS",
+      "event_date": "2024-01-30",
+      "period": "QUARTERLY_EARNINGS",
+      "event_url": "https://www.kpit.com/news/kpit-q3-fy-24-results/",
+      "date_verification": "REQUIRE_DATE_IN_PRIMARY_SOURCE"
+    }
+  ],
+  "expansion_note": "Expanded after the first vendor screen to obtain illustrative outcome categories, with unchanged profile. Not a validation cohort."
+}

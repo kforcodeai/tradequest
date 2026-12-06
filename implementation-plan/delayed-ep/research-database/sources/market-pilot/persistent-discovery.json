@@ -1,0 +1,122 @@
+[
+  {
+    "key": "PERSISTENT-2023-01",
+    "url": "https://www.persistent.com/wp-content/uploads/2023/01/press-release-q3fy23.pdf",
+    "captured_at": "2026-11-09T16:13:19.619504+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2023/01/press-release-q3fy23.pdf",
+    "content_type": "application/pdf",
+    "sha256": "64d61109af61808e43c84ed74b06e3ad061f028837cb686c0d63615edb10ce86",
+    "bytes": 234534,
+    "object_path": "objects/64d61109af61808e43c84ed74b06e3ad061f028837cb686c0d63615edb10ce86"
+  },
+  {
+    "key": "PERSISTENT-2023-04",
+    "url": "https://www.persistent.com/wp-content/uploads/2023/04/Press-Release-Q4FY23.pdf",
+    "captured_at": "2026-11-09T16:13:19.620049+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2023/04/Press-Release-Q4FY23.pdf",
+    "content_type": "application/pdf",
+    "sha256": "510e5a8f81a9636465b09bbb541fdb7a9ac5ac12c1d4470446088107a81970a6",
+    "bytes": 166529,
+    "object_path": "objects/510e5a8f81a9636465b09bbb541fdb7a9ac5ac12c1d4470446088107a81970a6"
+  },
+  {
+    "key": "PERSISTENT-2023-07",
+    "url": "https://www.persistent.com/wp-content/uploads/2023/07/press-release-q1fy24.pdf",
+    "captured_at": "2026-11-09T16:13:19.619950+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2023/07/press-release-q1fy24.pdf",
+    "content_type": "application/pdf",
+    "sha256": "3a4279da44354d3b3765cef7f81c0f80ae61719346475b6bfc5468a95d98d5cd",
+    "bytes": 206736,
+    "object_path": "objects/3a4279da44354d3b3765cef7f81c0f80ae61719346475b6bfc5468a95d98d5cd"
+  },
+  {
+    "key": "PERSISTENT-2023-10",
+    "url": "https://www.persistent.com/wp-content/uploads/2023/10/press-release-q2fy24.pdf",
+    "captured_at": "2026-11-09T16:13:21.361478+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2023/10/press-release-q2fy24.pdf",
+    "content_type": "application/pdf",
+    "sha256": "11234794c7cee9b5df2b73421c4e238e3959e0b40588b6a3f690616995c39919",
+    "bytes": 182232,
+    "object_path": "objects/11234794c7cee9b5df2b73421c4e238e3959e0b40588b6a3f690616995c39919"
+  },
+  {
+    "key": "PERSISTENT-2024-01",
+    "url": "https://www.persistent.com/wp-content/uploads/2024/01/press-release-q3fy24.pdf",
+    "captured_at": "2026-11-09T16:13:21.601677+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2024/01/press-release-q3fy24.pdf",
+    "content_type": "application/pdf",
+    "sha256": "4c22fc3c0efb3a69cd5bc35ede8ed8865b78937176aca2a7bfb0f90f12504d96",
+    "bytes": 147571,
+    "object_path": "objects/4c22fc3c0efb3a69cd5bc35ede8ed8865b78937176aca2a7bfb0f90f12504d96"
+  },
+  {
+    "key": "PERSISTENT-2024-04",
+    "url": "https://www.persistent.com/wp-content/uploads/2024/04/press-release-q4fy24.pdf",
+    "captured_at": "2026-11-09T16:13:21.667789+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2024/04/press-release-q4fy24.pdf",
+    "content_type": "application/pdf",
+    "sha256": "e0e2efd7f20ab5b07ba2f914dd4eb317218d7e7dbfa5f435627433ba8250cf14",
+    "bytes": 199819,
+    "object_path": "objects/e0e2efd7f20ab5b07ba2f914dd4eb317218d7e7dbfa5f435627433ba8250cf14"
+  },
+  {
+    "key": "PERSISTENT-2024-07",
+    "url": "https://www.persistent.com/wp-content/uploads/2024/07/press-release-q1fy25.pdf",
+    "captured_at": "2026-11-09T16:13:22.222693+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2024/07/press-release-q1fy25.pdf",
+    "content_type": "application/pdf",
+    "sha256": "4406b7ead027483a3c6dec6532b8e22e8f7f88482807cd635a5f418251e6a393",
+    "bytes": 184937,
+    "object_path": "objects/4406b7ead027483a3c6dec6532b8e22e8f7f88482807cd635a5f418251e6a393"
+  },
+  {
+    "key": "PERSISTENT-2024-10",
+    "url": "https://www.persistent.com/wp-content/uploads/2024/10/press-release-q2fy25.pdf",
+    "captured_at": "2026-11-09T16:13:22.242076+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2024/10/press-release-q2fy25.pdf",
+    "content_type": "application/pdf",
+    "sha256": "3876ce21efcf19205b9f3bad87378b3e4550f5f1d1c55969a201437c42748478",
+    "bytes": 189255,
+    "object_path": "objects/3876ce21efcf19205b9f3bad87378b3e4550f5f1d1c55969a201437c42748478"
+  },
+  {
+    "key": "PERSISTENT-2025-01",
+    "url": "https://www.persistent.com/wp-content/uploads/2025/01/press-release-q3fy25.pdf",
+    "captured_at": "2026-11-09T16:13:23.245646+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2025/01/press-release-q3fy25.pdf",
+    "content_type": "application/pdf",
+    "sha256": "76b20e926a75927e53dc774676a5b95b9f9e9ec66543587f99c26b42a9dc11a5",
+    "bytes": 230340,
+    "object_path": "objects/76b20e926a75927e53dc774676a5b95b9f9e9ec66543587f99c26b42a9dc11a5"
+  },
+  {
+    "key": "PERSISTENT-2025-04",
+    "url": "https://www.persistent.com/wp-content/uploads/2025/04/press-release-q4fy25.pdf",
+    "captured_at": "2026-11-09T16:13:23.959964+00:00",
+    "rights_status": "UNVERIFIED",
+    "status": 200,
+    "final_url": "https://www.persistent.com/wp-content/uploads/2025/04/press-release-q4fy25.pdf",
+    "content_type": "application/pdf",
+    "sha256": "16480f947bb9ffb1b1bc1367659dfa36f20d2773dcb8f5ddc52f0f5f22d99e4b",
+    "bytes": 208169,
+    "object_path": "objects/16480f947bb9ffb1b1bc1367659dfa36f20d2773dcb8f5ddc52f0f5f22d99e4b"
+  }
+]

@@ -1,0 +1,1188 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-09",
+  "scope": "DESIGN_ONLY",
+  "registry_extensible": true,
+  "thresholds_are_hypotheses": true,
+  "groups": {
+    "G01": "Evidence and business mechanism",
+    "G02": "Initial response and context",
+    "G03": "Formation and structure",
+    "G04": "Entry and execution",
+    "G05": "Risk and trade management",
+    "G06": "Event lifecycle and portfolio",
+    "G07": "Market situation and abstention",
+    "G08": "Inference and research operations"
+  },
+  "dimensions": [
+    {
+      "id": "RD01",
+      "group": "G01",
+      "name": "Event provenance and knowledge clock",
+      "kind": "INTEGRITY",
+      "components": [
+        "RC01",
+        "RC04"
+      ],
+      "hypothesis_id": "RH01",
+      "hypothesis": "Original, unrevised event evidence with conservative availability reduces false EP classifications.",
+      "measurements": [
+        "publication precision",
+        "first receipt",
+        "version",
+        "issuer match",
+        "extraction confidence"
+      ],
+      "availability_and_data_contract": "Original exchange/company objects, receipts, amendments and extraction audit; use max(public availability, receipt) for prospective replay and label reconstructed historical clocks separately.",
+      "test_and_falsifier": "Compare adjudicated event matches and chronology violations; any future revision or falsely precise timestamp invalidates the affected release, irrespective of P&L.",
+      "current_readiness": "Pilot dates only; receipts/revision history incomplete",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": false
+    },
+    {
+      "id": "RD02",
+      "group": "G01",
+      "name": "Economic newness versus repeated news",
+      "kind": "ALPHA",
+      "components": [
+        "RC03",
+        "RC04"
+      ],
+      "hypothesis_id": "RH02",
+      "hypothesis": "New material information has more incremental response than recycled headlines.",
+      "measurements": [
+        "semantic duplicate cluster",
+        "prior disclosure age",
+        "incremental fact change"
+      ],
+      "availability_and_data_contract": "Only documents available before decision; retain earlier disclosure versions and cross-source identities.",
+      "test_and_falsifier": "Compare fresh versus repeated facts within event type and period; reject the filter if net expectancy or useful coverage does not improve after deduplication.",
+      "current_readiness": "Needs broad event/document archive",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD03",
+      "group": "G01",
+      "name": "Catalyst materiality",
+      "kind": "ALPHA",
+      "components": [
+        "RC03",
+        "RC05"
+      ],
+      "hypothesis_id": "RH03",
+      "hypothesis": "Event size relative to the business distinguishes meaningful catalysts from attention alone.",
+      "measurements": [
+        "order value / trailing revenue",
+        "earnings revision / size",
+        "catalyst category"
+      ],
+      "availability_and_data_contract": "Use pre-event denominators, currency and scope; unknown order duration or unverified value stays unknown.",
+      "test_and_falsifier": "Predeclare event-specific bins and matched controls; falsified by no stable incremental benefit or concentration in one issuer/event.",
+      "current_readiness": "Needs point-in-time fundamentals",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD04",
+      "group": "G01",
+      "name": "Surprise relative to expectations",
+      "kind": "ALPHA",
+      "components": [
+        "RC03",
+        "RC05"
+      ],
+      "hypothesis_id": "RH04",
+      "hypothesis": "A genuine expectations gap explains more than absolute growth.",
+      "measurements": [
+        "consensus snapshot age",
+        "historical seasonal surprise",
+        "guidance change"
+      ],
+      "availability_and_data_contract": "Historical consensus only when licensed and timestamped; seasonal surprise is separately named, never substituted as consensus.",
+      "test_and_falsifier": "Compare surprise features against growth-only baseline on eligible coverage; reject if apparent lift vanishes outside covered large caps.",
+      "current_readiness": "Consensus coverage unresolved",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD05",
+      "group": "G01",
+      "name": "Recurring financial quality",
+      "kind": "ALPHA",
+      "components": [
+        "RC03",
+        "RC05"
+      ],
+      "hypothesis_id": "RH05",
+      "hypothesis": "Operating improvement has more durable follow-through than exceptional-item EPS spikes.",
+      "measurements": [
+        "revenue",
+        "operating margin",
+        "operating cash flow",
+        "exceptional share",
+        "EPS sign state"
+      ],
+      "availability_and_data_contract": "Read original consolidated/standalone periods without mixing; growth from negative or near-zero bases gets explicit sign categories.",
+      "test_and_falsifier": "Test incremental net expectancy with missingness and sample composition reported; reject if exclusions remove winners without improving risk-adjusted outcomes.",
+      "current_readiness": "Needs extracted original statements",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD06",
+      "group": "G01",
+      "name": "Issuer and business state",
+      "kind": "ALPHA",
+      "components": [
+        "RC02",
+        "RC05"
+      ],
+      "hypothesis_id": "RH06",
+      "hypothesis": "Listing age, restructuring and business changes alter event comparability and continuation risk.",
+      "measurements": [
+        "listing age",
+        "business model",
+        "governance/audit flags",
+        "insolvency",
+        "float changes"
+      ],
+      "availability_and_data_contract": "Historical classifications and public status at decision, including delisted/merged names.",
+      "test_and_falsifier": "Use issuer-disjoint and time-disjoint checks; reject business-state filter if unstable or dependent on current survivor lists.",
+      "current_readiness": "Historical master incomplete",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD07",
+      "group": "G02",
+      "name": "Pre-event neglect and trend",
+      "kind": "ALPHA",
+      "components": [
+        "RC05"
+      ],
+      "hypothesis_id": "RH07",
+      "hypothesis": "Neglected stocks and already extended leaders respond differently to new information.",
+      "measurements": [
+        "pre-event returns",
+        "distance from highs",
+        "turnover trend",
+        "prior catalyst count"
+      ],
+      "availability_and_data_contract": "All windows end before event availability; no retrospectively chosen pre-event anchor.",
+      "test_and_falsifier": "Compare named neglect/trend buckets with turnover-matched controls; no monotone relationship is required; reject unreplicated bucket benefit.",
+      "current_readiness": "Pilot prices narrow; broad history needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD08",
+      "group": "G02",
+      "name": "Initial reaction path and anchor",
+      "kind": "ALPHA",
+      "components": [
+        "RC03",
+        "RC05"
+      ],
+      "hypothesis_id": "RH08",
+      "hypothesis": "Reaction shape, rather than a mandatory gap, distinguishes continuation, pullback and quiet-response families.",
+      "measurements": [
+        "event-session gap",
+        "range",
+        "close location",
+        "delay",
+        "reaction anchor"
+      ],
+      "availability_and_data_contract": "Map after-hours events to the next eligible session; only completed observations define a daily anchor; intraday requires qualified bars.",
+      "test_and_falsifier": "Compare separate FT/PB/FR/DR cohorts and fixed anchor variants; reject definitions that depend on later highs or merge incompatible families.",
+      "current_readiness": "Daily seed exists; intraday not qualified",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD09",
+      "group": "G02",
+      "name": "Initial relative volume",
+      "kind": "ALPHA",
+      "components": [
+        "RC05"
+      ],
+      "hypothesis_id": "RH09",
+      "hypothesis": "A response unusual for that stock is more useful than an absolute-volume threshold.",
+      "measurements": [
+        "relative volume",
+        "traded value",
+        "free-float turnover",
+        "history length"
+      ],
+      "availability_and_data_contract": "Use preceding-session denominators excluding the event bar; intraday compare elapsed time against past equivalent clock buckets.",
+      "test_and_falsifier": "Test after controlling for size/liquidity and event category; reject if results are only spread/capacity effects or fail net costs.",
+      "current_readiness": "Daily volume seed; float/history gaps",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD10",
+      "group": "G02",
+      "name": "Reaction durability and price acceptance",
+      "kind": "ALPHA",
+      "components": [
+        "RC05"
+      ],
+      "hypothesis_id": "RH10",
+      "hypothesis": "Holding the initial repricing conveys information beyond a large one-day return.",
+      "measurements": [
+        "close location",
+        "retracement",
+        "sessions above reaction level",
+        "gap retention"
+      ],
+      "availability_and_data_contract": "Each update uses observations available then; do not define acceptance by the eventual breakout.",
+      "test_and_falsifier": "Incremental ablation versus reaction size alone; reject if the confirmation delay removes more expectancy than it adds.",
+      "current_readiness": "Requires wider daily cohort",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD11",
+      "group": "G02",
+      "name": "Style and tradability population",
+      "kind": "POLICY",
+      "components": [
+        "RC02",
+        "RC06"
+      ],
+      "hypothesis_id": "RH11",
+      "hypothesis": "Setup thresholds may need to differ across liquidity, capitalization and listing-age populations.",
+      "measurements": [
+        "historical market cap",
+        "turnover",
+        "price",
+        "listing age",
+        "availability rates"
+      ],
+      "availability_and_data_contract": "Use historical shares/float and membership; retain ineligible names in the funnel with reason codes.",
+      "test_and_falsifier": "Compare one frozen conditional policy against pooled rules, with capacity and coverage; reject sparse style-specific exceptions.",
+      "current_readiness": "Historical shares and universe needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD12",
+      "group": "G02",
+      "name": "Competing catalysts and event congestion",
+      "kind": "ALPHA",
+      "components": [
+        "RC04",
+        "RC05"
+      ],
+      "hypothesis_id": "RH12",
+      "hypothesis": "Overlapping disclosures change attribution and may invalidate an old setup.",
+      "measurements": [
+        "new disclosure count",
+        "same-day event bundle",
+        "days to scheduled results"
+      ],
+      "availability_and_data_contract": "Only announced dates and events known then; future actual release dates cannot be assumed known.",
+      "test_and_falsifier": "Compare bundled, isolated and superseded episodes; reject if benefit disappears when duplicate episodes and shared exposure are removed.",
+      "current_readiness": "Needs complete event calendar",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD13",
+      "group": "G03",
+      "name": "Base and pullback geometry",
+      "kind": "ALPHA",
+      "components": [
+        "RC03",
+        "RC06"
+      ],
+      "hypothesis_id": "RH13",
+      "hypothesis": "A reproducibly bounded consolidation identifies a better trade location than visually selected bases.",
+      "measurements": [
+        "base length/depth",
+        "touches",
+        "slope",
+        "range overlap",
+        "pullback depth"
+      ],
+      "availability_and_data_contract": "Causal grammar with a start rule and frozen levels; any anchor revision creates a new structure version.",
+      "test_and_falsifier": "Blind agreement study plus out-of-sample strategy comparison; fail if humans/code disagree materially or benefit requires future-defined pivots.",
+      "current_readiness": "Source-informed grammar unresolved",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD14",
+      "group": "G03",
+      "name": "Volatility contraction",
+      "kind": "ALPHA",
+      "components": [
+        "RC05"
+      ],
+      "hypothesis_id": "RH14",
+      "hypothesis": "Contraction relative to the stock's own volatility improves entry efficiency.",
+      "measurements": [
+        "ATR ratio",
+        "range compression",
+        "realized volatility",
+        "stop distance"
+      ],
+      "availability_and_data_contract": "Lagged normalization, minimum history and missingness rules; completed bars only.",
+      "test_and_falsifier": "Add one contraction condition at a time; reject if it merely tightens stops and inflates R without improving net portfolio outcomes.",
+      "current_readiness": "Needs baseline and broader cohort",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD15",
+      "group": "G03",
+      "name": "Volume contraction and renewal",
+      "kind": "ALPHA",
+      "components": [
+        "RC05"
+      ],
+      "hypothesis_id": "RH15",
+      "hypothesis": "Quiet formation followed by renewed demand is useful beyond initial event volume.",
+      "measurements": [
+        "base / prior turnover",
+        "breakout relative volume",
+        "up/down volume"
+      ],
+      "availability_and_data_contract": "Daily breakout volume is known after close; intraday uses elapsed-time denominators and a later executable action.",
+      "test_and_falsifier": "Compare pre-entry-only volume rules against price-only, including missed breakouts; reject same-close or final-volume leakage.",
+      "current_readiness": "Daily possible; intraday unqualified",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD16",
+      "group": "G03",
+      "name": "Relative-strength trajectory",
+      "kind": "ALPHA",
+      "components": [
+        "RC05"
+      ],
+      "hypothesis_id": "RH16",
+      "hypothesis": "Improving strength versus market and sector helps distinguish leadership from a broad rally.",
+      "measurements": [
+        "lagged stock-minus-index returns",
+        "RS slope",
+        "rank",
+        "sector-relative return"
+      ],
+      "availability_and_data_contract": "Point-in-time universe for ranks; identical observation clocks for stock and benchmark.",
+      "test_and_falsifier": "Ablate market/sector relative features separately; reject if the effect is only market beta or unstable ranking coverage.",
+      "current_readiness": "Historical sector mapping needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD17",
+      "group": "G03",
+      "name": "Overhead supply and extension",
+      "kind": "ALPHA",
+      "components": [
+        "RC05",
+        "RC06"
+      ],
+      "hypothesis_id": "RH17",
+      "hypothesis": "Distance to prior congestion and event/base extension affects payoff and failed breakouts.",
+      "measurements": [
+        "distance to prior highs",
+        "congestion zones",
+        "advance in ATR",
+        "adverse volume zones"
+      ],
+      "availability_and_data_contract": "Only prior bars and declared causal zone algorithm; no claim that bars reveal institutional inventory.",
+      "test_and_falsifier": "Compare bounded-extension versus unrestricted entries with missed-winner costs; reject if payoff reduction exceeds avoided losses.",
+      "current_readiness": "Requires qualified longer history",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD18",
+      "group": "G03",
+      "name": "Anchors and multi-timeframe agreement",
+      "kind": "ALPHA",
+      "components": [
+        "RC03",
+        "RC05"
+      ],
+      "hypothesis_id": "RH18",
+      "hypothesis": "Weekly context and causal daily/intraday levels can improve timing without hindsight.",
+      "measurements": [
+        "completed weekly trend",
+        "daily structure",
+        "intraday reclaim",
+        "anchor age"
+      ],
+      "availability_and_data_contract": "Incomplete weekly bars remain partial; daily-derived levels cannot be traded before availability; record each feature clock.",
+      "test_and_falsifier": "Factorial test limited to registered combinations; reject if complexity or delay erases benefit or signal depends on future swing labels.",
+      "current_readiness": "Weekly feasible; intraday data gate",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD19",
+      "group": "G04",
+      "name": "Trigger family and order intent",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC07"
+      ],
+      "hypothesis_id": "RH19",
+      "hypothesis": "Breakout, reclaim and pullback triggers offer different expectancy/fill trade-offs.",
+      "measurements": [
+        "trigger level",
+        "confirmation rule",
+        "order type",
+        "expiration",
+        "family"
+      ],
+      "availability_and_data_contract": "A trigger is an intent, not a fill; a close-derived trigger acts no earlier than the next eligible opportunity.",
+      "test_and_falsifier": "Compare complete entry packages on identical opportunities and separate families; reject better-looking results that rely on impossible fills.",
+      "current_readiness": "Entry grammar unresolved",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD20",
+      "group": "G04",
+      "name": "Confirmation versus lateness",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC08"
+      ],
+      "hypothesis_id": "RH20",
+      "hypothesis": "Extra confirmation helps only when avoided false starts exceed lost payoff and missed trades.",
+      "measurements": [
+        "delay",
+        "entry extension",
+        "false starts",
+        "opportunity coverage",
+        "net expectancy"
+      ],
+      "availability_and_data_contract": "Each confirmation must be available before the actionable entry price; preserve the unrestricted opportunity set.",
+      "test_and_falsifier": "Paired opportunity study plus funded replay; reject confirmation if lift is only conditional win-rate selection with worse net economics.",
+      "current_readiness": "Needs baseline and realistic fills",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD21",
+      "group": "G04",
+      "name": "Price bounds and next-open scenarios",
+      "kind": "EXECUTION",
+      "components": [
+        "RC06",
+        "RC07"
+      ],
+      "hypothesis_id": "RH21",
+      "hypothesis": "A bounded gap/extension protocol avoids poor trades without discarding most large winners.",
+      "measurements": [
+        "gap",
+        "maximum executable price",
+        "cancel/timeout",
+        "flat/down/up scenario"
+      ],
+      "availability_and_data_contract": "Rules fixed before open; no automatic preference for a gap direction; gap reversal requires observed confirmation.",
+      "test_and_falsifier": "Replay all scenario branches and canceled opportunities; reject thresholds sensitive to one gap or unobserved opening sequence.",
+      "current_readiness": "Historical opening/intraday coverage gate",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD22",
+      "group": "G04",
+      "name": "Spread, impact and capacity",
+      "kind": "EXECUTION",
+      "components": [
+        "RC02",
+        "RC07"
+      ],
+      "hypothesis_id": "RH22",
+      "hypothesis": "An edge survives only at realistic order size relative to available liquidity.",
+      "measurements": [
+        "spread",
+        "participation",
+        "impact curve",
+        "fill fraction",
+        "delay",
+        "capacity frontier"
+      ],
+      "availability_and_data_contract": "Quote/trade evidence where available; daily OHLCV cannot certify spread, queue or impact; stress assumptions explicitly.",
+      "test_and_falsifier": "Net expectancy/capacity sensitivity; fail executable-edge claim if reasonable adverse assumptions remove it.",
+      "current_readiness": "Quote/fill evidence unavailable",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD23",
+      "group": "G04",
+      "name": "Bands, halts, product and route",
+      "kind": "EXECUTION",
+      "components": [
+        "RC02",
+        "RC07"
+      ],
+      "hypothesis_id": "RH23",
+      "hypothesis": "Historical exchange and product constraints materially change entries and exits.",
+      "measurements": [
+        "dated bands",
+        "suspensions",
+        "auction state",
+        "tick/lot",
+        "delivery eligibility"
+      ],
+      "availability_and_data_contract": "Historical reference release, not current instrument master; a bar touching a circuit is not proof of fill or no fill.",
+      "test_and_falsifier": "Adversarial replay and unknown-fill bounds; fail engine if it fabricates fills or flattens an untradeable position.",
+      "current_readiness": "Historical restrictions incomplete",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD24",
+      "group": "G04",
+      "name": "Granularity, latency and attention",
+      "kind": "EXECUTION",
+      "components": [
+        "RC05",
+        "RC07"
+      ],
+      "hypothesis_id": "RH24",
+      "hypothesis": "Finer data and faster action add value only after data, friction and operational costs.",
+      "measurements": [
+        "daily/15m/5m/1m",
+        "decision latency",
+        "alerts",
+        "manual interventions"
+      ],
+      "availability_and_data_contract": "Qualified clocks/session coverage; replay delay distributions fixed from measured or clearly hypothetical evidence.",
+      "test_and_falsifier": "Compare same decision family across data resolutions and latency stress; reject extra granularity if gain fails net cost/workload constraints.",
+      "current_readiness": "Daily pilot only; latency unmeasured",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD25",
+      "group": "G05",
+      "name": "Initial structural and volatility stop",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC07"
+      ],
+      "hypothesis_id": "RH25",
+      "hypothesis": "Stop placement must trade off genuine invalidation, noise and executable gap loss.",
+      "measurements": [
+        "structure level",
+        "ATR buffer",
+        "risk distance",
+        "gap loss",
+        "MAE"
+      ],
+      "availability_and_data_contract": "Level and sizing frozen at intent; adjusted coordinates translated to contemporaneous tradable prices.",
+      "test_and_falsifier": "Compare structural/volatility/hybrid packages with matched risk and capacity; reject apparent improvement from stop clipping or altered denominators.",
+      "current_readiness": "Stop grammar unresolved",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD26",
+      "group": "G05",
+      "name": "Position sizing and risk allocation",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC07"
+      ],
+      "hypothesis_id": "RH26",
+      "hypothesis": "Volatility/capacity-aware sizing improves funded outcomes over independent equal-risk episodes.",
+      "measurements": [
+        "planned cash risk",
+        "gap stress",
+        "quantity",
+        "concentration",
+        "available cash"
+      ],
+      "availability_and_data_contract": "Research capital/risk assumptions versioned separately from actual account policy; recheck at each fill.",
+      "test_and_falsifier": "Replay funded portfolios under the same cash constraints; reject if gain comes only from leverage or one concentrated winner.",
+      "current_readiness": "Pilot independent episodes only",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD27",
+      "group": "G05",
+      "name": "Early failure and time hazard",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC08"
+      ],
+      "hypothesis_id": "RH27",
+      "hypothesis": "Failure to progress or hold a level can justify an early exit, but early MAE alone is hindsight.",
+      "measurements": [
+        "time to progress",
+        "stalled bars",
+        "reclaim failure",
+        "conditional hazard"
+      ],
+      "availability_and_data_contract": "A failure condition is observed before exit intent; MFE/MAE after entry are diagnostics, not future inputs.",
+      "test_and_falsifier": "Test registered time/failure exits versus same baseline; reject if whipsaws and re-entry costs outweigh reduced losses.",
+      "current_readiness": "Needs completed lifecycle labels",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD28",
+      "group": "G05",
+      "name": "Trailing and adaptive management",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC07"
+      ],
+      "hypothesis_id": "RH28",
+      "hypothesis": "A small predeclared management package can protect gains without excessive trend truncation.",
+      "measurements": [
+        "structural trail",
+        "MA/ATR trail",
+        "update clock",
+        "MFE giveback",
+        "capture"
+      ],
+      "availability_and_data_contract": "Trail activation after observation; new stop effective only after allowed latency; frozen state transitions.",
+      "test_and_falsifier": "Compare fixed packages and one lagged adaptive selector; reject post-hoc best-trail selection or fragility to one trend.",
+      "current_readiness": "Management package unresolved",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD29",
+      "group": "G05",
+      "name": "Partial profits, targets and exit capture",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC08"
+      ],
+      "hypothesis_id": "RH29",
+      "hypothesis": "Partial exits improve drawdown only if they compensate for lost right-tail returns and added costs.",
+      "measurements": [
+        "fraction/target",
+        "net exit capture",
+        "skew",
+        "turnover",
+        "final liquidation state"
+      ],
+      "availability_and_data_contract": "Only predeclared tranches; mark unresolved positions separately from forced liquidation at an invented price.",
+      "test_and_falsifier": "Paired funded replay, remove largest winners and cost stress; reject higher win rate with inferior expectancy or tail behavior.",
+      "current_readiness": "Needs package and fill engine",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD30",
+      "group": "G05",
+      "name": "Pyramiding and shared risk",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC07"
+      ],
+      "hypothesis_id": "RH30",
+      "hypothesis": "Adds on new structures can improve return if total correlated downside remains controlled.",
+      "measurements": [
+        "add trigger",
+        "add stop",
+        "aggregate stop/gap risk",
+        "cash",
+        "incremental P&L"
+      ],
+      "availability_and_data_contract": "Each add is a new intent linked to the episode; unrealized profit is not risk-free funding.",
+      "test_and_falsifier": "Compare no-add baseline versus bounded adds, including failed adds; reject if aggregate risk/cost breaches or a single trend dominates.",
+      "current_readiness": "Pilot has no adds",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD31",
+      "group": "G06",
+      "name": "Retries, reset and episode expiry",
+      "kind": "POLICY",
+      "components": [
+        "RC04",
+        "RC06"
+      ],
+      "hypothesis_id": "RH31",
+      "hypothesis": "Limited fresh attempts can rescue valid setups without double-counting events or repeated stop-outs.",
+      "measurements": [
+        "attempt number",
+        "new structure",
+        "elapsed sessions",
+        "expiry",
+        "net episode P&L"
+      ],
+      "availability_and_data_contract": "New attempt requires an explicit causal reset and remaining event validity; all attempts share one event/cluster identity.",
+      "test_and_falsifier": "Event-level comparison of no retry versus bounded retry; reject trade-win improvement with worse event P&L or exposure duplication.",
+      "current_readiness": "Pilot has no retries",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD32",
+      "group": "G06",
+      "name": "New catalysts and overnight carry",
+      "kind": "POLICY",
+      "components": [
+        "RC04",
+        "RC06"
+      ],
+      "hypothesis_id": "RH32",
+      "hypothesis": "Known upcoming events and superseding news should alter carry risk or terminate old hypotheses.",
+      "measurements": [
+        "announced calendar",
+        "exposure overnight",
+        "new catalyst",
+        "gap stress"
+      ],
+      "availability_and_data_contract": "Only calendar announcements available then; unexpected later news is a realized hazard, not a prior exclusion.",
+      "test_and_falsifier": "Compare frozen carry/supersession rules; reject if benefits require hindsight knowledge of exact earnings dates or adverse news.",
+      "current_readiness": "Calendar history needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD33",
+      "group": "G06",
+      "name": "Corporate actions and entitlements",
+      "kind": "INTEGRITY",
+      "components": [
+        "RC02",
+        "RC07"
+      ],
+      "hypothesis_id": "RH33",
+      "hypothesis": "Correct action and cash treatment prevents artificial price signals and P&L.",
+      "measurements": [
+        "split/bonus factors",
+        "dividends",
+        "rights",
+        "merger/delist cash",
+        "positions"
+      ],
+      "availability_and_data_contract": "Preserve raw prices, announcement/effective dates and revision clocks; adjustments for analysis cannot rewrite historical fills.",
+      "test_and_falsifier": "Accounting fixtures and independent reference reconciliation; any unexplained artificial profit or lost entitlement blocks release.",
+      "current_readiness": "Full action history incomplete",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": false
+    },
+    {
+      "id": "RD34",
+      "group": "G06",
+      "name": "Ranking and cash competition",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC07"
+      ],
+      "hypothesis_id": "RH34",
+      "hypothesis": "Selecting among concurrent candidates changes the result relative to independent episode tests.",
+      "measurements": [
+        "candidate rank",
+        "tie-break",
+        "cash queue",
+        "rejected opportunity",
+        "turnover"
+      ],
+      "availability_and_data_contract": "Cross-sectional ranks use the available candidate population and deterministic tie-breaks; cash/settlement state at action.",
+      "test_and_falsifier": "Compare complete funded policies, including skips and idle cash; reject cherry-picked per-trade gains that vanish under simultaneous signals.",
+      "current_readiness": "Portfolio engine absent",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD35",
+      "group": "G06",
+      "name": "Correlated and concentrated tail risk",
+      "kind": "POLICY",
+      "components": [
+        "RC05",
+        "RC07"
+      ],
+      "hypothesis_id": "RH35",
+      "hypothesis": "Cluster limits can reduce correlated failures while preserving useful opportunity coverage.",
+      "measurements": [
+        "issuer/sector exposure",
+        "rolling correlation",
+        "stress loss",
+        "drawdown duration"
+      ],
+      "availability_and_data_contract": "Lagged correlations; no future crisis labels; risk limits fixed independently of outcome tuning.",
+      "test_and_falsifier": "Stress multi-name gap/circuit scenarios plus historical portfolios; reject if risk reduction is only less invested time with worse declared objectives.",
+      "current_readiness": "Broad universe/history needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD36",
+      "group": "G06",
+      "name": "Fees, cash settlement and turnover",
+      "kind": "EXECUTION",
+      "components": [
+        "RC02",
+        "RC07"
+      ],
+      "hypothesis_id": "RH36",
+      "hypothesis": "Apparent gross edge survives only if dated charges and investable cash are modeled.",
+      "measurements": [
+        "brokerage",
+        "taxes",
+        "statutory charges",
+        "rounding",
+        "settlement",
+        "turnover"
+      ],
+      "availability_and_data_contract": "Effective-dated verified schedules by product/exchange; unspecified items remain assumptions with bounds.",
+      "test_and_falsifier": "Reconcile charge/settlement fixtures and net-cost frontier; fail edge claim if plausible friction removes it.",
+      "current_readiness": "Pilot proxy costs only",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD37",
+      "group": "G07",
+      "name": "Market trend and market exposure",
+      "kind": "ALPHA",
+      "components": [
+        "RC05",
+        "RC08"
+      ],
+      "hypothesis_id": "RH37",
+      "hypothesis": "Lagged index state can identify when continuation risk is favorable.",
+      "measurements": [
+        "index MA/trend",
+        "drawdown",
+        "return",
+        "participation",
+        "beta exposure"
+      ],
+      "availability_and_data_contract": "Use index history available then; distributions and trend states computed causally.",
+      "test_and_falsifier": "Compare filtered strategy to same baseline and exposure/time-matched alternatives; reject simple market-timing gain misattributed to stock selection.",
+      "current_readiness": "Index series not pilot-qualified",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD38",
+      "group": "G07",
+      "name": "Historical breadth",
+      "kind": "ALPHA",
+      "components": [
+        "RC02",
+        "RC05"
+      ],
+      "hypothesis_id": "RH38",
+      "hypothesis": "Broad participation may support follow-through beyond index returns.",
+      "measurements": [
+        "advance/decline",
+        "percent above MAs",
+        "new highs/lows",
+        "coverage fraction"
+      ],
+      "availability_and_data_contract": "Point-in-time eligible universe including exits/delistings; stale/missing names reported in denominator.",
+      "test_and_falsifier": "Incremental test versus index-only state with missing-data stress; reject if lift comes from current constituents or survivor bias.",
+      "current_readiness": "PIT broad universe needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD39",
+      "group": "G07",
+      "name": "Sector and peer leadership",
+      "kind": "ALPHA",
+      "components": [
+        "RC02",
+        "RC05"
+      ],
+      "hypothesis_id": "RH39",
+      "hypothesis": "Peer participation can distinguish industry repricing from isolated noise.",
+      "measurements": [
+        "sector-relative return",
+        "peer event clusters",
+        "group breadth",
+        "leadership rank"
+      ],
+      "availability_and_data_contract": "Historical sector/peer definitions; classify before outcome and retain changes.",
+      "test_and_falsifier": "Time/sector-disjoint checks and ablation versus market state; reject if concentrated in one hand-selected sector cycle.",
+      "current_readiness": "Historical group mapping needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD40",
+      "group": "G07",
+      "name": "Volatility and correlation regime",
+      "kind": "ALPHA",
+      "components": [
+        "RC05",
+        "RC06"
+      ],
+      "hypothesis_id": "RH40",
+      "hypothesis": "A small number of lagged volatility states may justify different risk or no-trade rules.",
+      "measurements": [
+        "realized volatility",
+        "VIX if available",
+        "dispersion",
+        "correlation",
+        "transition"
+      ],
+      "availability_and_data_contract": "Fit state boundaries on training only; no full-history normalized clusters or future regime labels.",
+      "test_and_falsifier": "Evaluate one frozen state selector plus child policies as a whole; reject if state switching and complexity erase gains.",
+      "current_readiness": "Qualified index/cross-section needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD41",
+      "group": "G07",
+      "name": "Calendar, macro and cross-asset risk",
+      "kind": "ALPHA",
+      "components": [
+        "RC04",
+        "RC05"
+      ],
+      "hypothesis_id": "RH41",
+      "hypothesis": "Known scheduled events or externally observable stress can change overnight risk.",
+      "measurements": [
+        "announced policy/calendar",
+        "holidays",
+        "oil/FX/global move",
+        "session clock"
+      ],
+      "availability_and_data_contract": "Vintage announcements and actual time-zone availability; do not use foreign-session closing values before they existed.",
+      "test_and_falsifier": "Test small predeclared mechanisms after index controls; reject data-mined calendar anecdotes or unavailable macro vintages.",
+      "current_readiness": "Vintage feeds unresolved",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD42",
+      "group": "G07",
+      "name": "Conditional abstention and meta-policy",
+      "kind": "POLICY",
+      "components": [
+        "RC06",
+        "RC11"
+      ],
+      "hypothesis_id": "RH42",
+      "hypothesis": "A frozen trade/no-trade policy can improve net utility without pretending to work in every state.",
+      "measurements": [
+        "reason-coded skip",
+        "coverage",
+        "avoided losses",
+        "missed winners",
+        "selector complexity"
+      ],
+      "availability_and_data_contract": "All state inputs causal; data-unavailable, risk-blocked and market-skip are separate outcomes.",
+      "test_and_falsifier": "Compare entire meta-policy to frozen baseline on identical eligible population; reject hindsight stitching, tiny selected coverage or unsupported regimes.",
+      "current_readiness": "Depends on validated child policies",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD43",
+      "group": "G08",
+      "name": "Semantic identity and blinded annotation",
+      "kind": "INFERENCE",
+      "components": [
+        "RC04",
+        "RC08"
+      ],
+      "hypothesis_id": "RH43",
+      "hypothesis": "Outcome-blind labels measure whether the machine recognizes our setup rather than hindsight winners.",
+      "measurements": [
+        "dual labels",
+        "disagreement",
+        "adjudication",
+        "precision/recall",
+        "reviewer confidence"
+      ],
+      "availability_and_data_contract": "Review packets cut at decision time; future outcomes hidden; record reviewer exposure and adjudication rationale.",
+      "test_and_falsifier": "Compare inter-reviewer reliability and code agreement; poor agreement blocks definitive setup-accuracy claims and triggers ontology repair.",
+      "current_readiness": "Annotation protocol not implemented",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD44",
+      "group": "G08",
+      "name": "Controls, deduplication and funnel attribution",
+      "kind": "INFERENCE",
+      "components": [
+        "RC04",
+        "RC08"
+      ],
+      "hypothesis_id": "RH44",
+      "hypothesis": "Matched controls and full denominators distinguish setup edge from market drift and selection effects.",
+      "measurements": [
+        "all event/candidate counts",
+        "duplicates",
+        "matched non-EP",
+        "timing placebo",
+        "stage attrition"
+      ],
+      "availability_and_data_contract": "Controls chosen with pre-decision covariates; repeated attempts and shared events remain clustered.",
+      "test_and_falsifier": "Compare against cash, market/exposure matched and simple price/volume baselines; reject setup-specific claim when controls explain it.",
+      "current_readiness": "Pilot outcome-selected; new cohort needed",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD45",
+      "group": "G08",
+      "name": "Uncertainty and generalization",
+      "kind": "INFERENCE",
+      "components": [
+        "RC08",
+        "RC11"
+      ],
+      "hypothesis_id": "RH45",
+      "hypothesis": "Apparent edge needs enough independent evidence across time and issuers to justify deployment.",
+      "measurements": [
+        "clustered intervals",
+        "effective sample",
+        "year/issuer/liquidity support",
+        "loss tails"
+      ],
+      "availability_and_data_contract": "Predeclare sampling units, horizons and censoring; estimate dependence from permitted development evidence.",
+      "test_and_falsifier": "Chronological/issuer tests with block/cluster uncertainty and sensitivity; inconclusive where support is sparse, not automatically passed.",
+      "current_readiness": "Pilot too narrow for inference",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD46",
+      "group": "G08",
+      "name": "Complexity and adaptive multiple testing",
+      "kind": "INFERENCE",
+      "components": [
+        "RC10",
+        "RC11"
+      ],
+      "hypothesis_id": "RH46",
+      "hypothesis": "Trial and information-exposure limits reduce adaptive overfit more reliably than remembering only winning changes.",
+      "measurements": [
+        "all attempted variants",
+        "external peeks",
+        "parameters",
+        "selection process",
+        "holdout consumption"
+      ],
+      "availability_and_data_contract": "Ledger written before evaluation; log human charts, subgroup scans and failed variants; final data isolated from proposer.",
+      "test_and_falsifier": "Replay selection procedure in nested windows and compare simple controls; reject unregistered search or reused final data as fresh validation.",
+      "current_readiness": "No production exposure controller",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD47",
+      "group": "G08",
+      "name": "Freshness, drift and operational reliability",
+      "kind": "OPERATIONS",
+      "components": [
+        "RC01",
+        "RC13"
+      ],
+      "hypothesis_id": "RH47",
+      "hypothesis": "A valid research result can degrade through data changes, implementation mismatch or changing markets.",
+      "measurements": [
+        "staleness",
+        "missingness",
+        "feature drift",
+        "shadow/live-research divergence",
+        "loss process"
+      ],
+      "availability_and_data_contract": "Reference distributions frozen at release; alerts use observed data and scheduled, versioned monitoring rules.",
+      "test_and_falsifier": "Inject stale/revised data and monitor forward shadow without retuning on its final test window; fail stale/incorrect outputs, investigate noisy performance alerts.",
+      "current_readiness": "Forward receipts and monitoring absent",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    },
+    {
+      "id": "RD48",
+      "group": "G08",
+      "name": "Research value, cost and blind spots",
+      "kind": "OPERATIONS",
+      "components": [
+        "RC09",
+        "RC10"
+      ],
+      "hypothesis_id": "RH48",
+      "hypothesis": "Research should allocate effort to plausible, informative and feasible questions instead of repeatedly tuning easy thresholds.",
+      "measurements": [
+        "coverage by dimension",
+        "unresolved assumptions",
+        "information gain proxy",
+        "time/data/compute cost"
+      ],
+      "availability_and_data_contract": "Priority recorded before results; proposals keep ancestry and negative evidence; registry permits new dimensions with review.",
+      "test_and_falsifier": "Compare queue decisions to completed learning and blind-spot closure; never treat a fitted priority score as trading alpha or require all 48 filters in one rule.",
+      "current_readiness": "Planning registry supplied; allocator not built",
+      "status": "PROPOSED_UNTESTED",
+      "observed_result": null,
+      "gate_tunable": true
+    }
+  ]
+}

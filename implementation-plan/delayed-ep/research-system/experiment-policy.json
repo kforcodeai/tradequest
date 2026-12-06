@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "scope": "DESIGN_ONLY",
+  "status": "PROPOSED_ENGINEERING_DEFAULTS_NOT_RESEARCH_RESULTS",
+  "execution_enabled": false,
+  "actual_account_policy": null,
+  "campaign_defaults": {
+    "max_rounds": 10,
+    "max_active_hypotheses_per_round": 3,
+    "max_distinct_trial_specs": 30,
+    "allocation_slots": {
+      "exploit": 21,
+      "explore": 6,
+      "falsification_control": 3
+    },
+    "max_final_evaluation_reveals": 1,
+    "automatic_budget_extension": false,
+    "protected_holdout_required_for_final_claim": true
+  },
+  "budget_semantics": {
+    "unit": "Distinct full TrialSpec including profile, code, data, features, engine, fill/cost, capital, split and seed",
+    "identical_cached_trial": "Return artifact without a new reservation; log access",
+    "failed_or_canceled_after_start": "Retained and charged; no silent refund",
+    "repaired_code_or_changed_inputs": "New TrialSpec and reservation",
+    "integrity_fixtures": "Compute tracked; not alpha-search trials unless outcomes inform selection",
+    "human_or_external_search": "Register exposures and debit comparable experiments; undisclosed search invalidates clean campaign claims",
+    "campaign_reset": "Does not restore a consumed holdout or erase prior exposures",
+    "baseline": "Initial baseline replay consumes an exploit slot; cached pilot import is not a new strategy trial",
+    "fixed_fold_plan": "One preregistered TrialSpec may name a fixed multi-fold plan; all children are logged. Distinct parameter choices or changed fold plans require their own reservations.",
+    "sensitivity_variants": "Distinct cost/fill/risk/profile reruns consume slots. Prespecified descriptive summaries of one unchanged ledger log analysis/exposure, not a free parameter search."
+  },
+  "hypothesis_states": [
+    "DRAFT",
+    "REGISTERED",
+    "RUNNING",
+    "SUPPORTED_ON_DEVELOPMENT",
+    "REJECTED",
+    "INCONCLUSIVE",
+    "DEFERRED_DATA",
+    "SUPERSEDED"
+  ],
+  "job_states": [
+    "PENDING",
+    "RESERVED",
+    "LEASED",
+    "RUNNING",
+    "ARTIFACT_COMMITTED",
+    "VERIFIED",
+    "COMPLETE",
+    "FAILED",
+    "CANCELED"
+  ],
+  "evidence_levels": [
+    "DESIGN",
+    "INTEGRITY_QUALIFIED",
+    "DEVELOPMENT_TESTED",
+    "SELECTION_VALIDATED",
+    "FINAL_EVALUATED",
+    "FORWARD_SHADOWED"
+  ],
+  "final_access": {
+    "proposer_read": false,
+    "coder_read": false,
+    "console_unrestricted_read": false,
+    "evaluator_read": true,
+    "same_host_admin_is_trusted": true,
+    "flag_alone_is_security": false
+  },
+  "promotion": {
+    "objective": "Positive defensible net economics with predeclared win-rate, risk, tail, capacity, coverage, uncertainty and complexity constraints",
+    "numeric_trading_thresholds": null,
+    "insufficient_evidence_verdict": "INCONCLUSIVE",
+    "universal_profitability_guaranteed": false,
+    "automatic_live_promotion": false
+  },
+  "metric_definitions": {
+    "net_win_rate": "Count filled completed episodes with net P&L > 0 / count filled completed episodes; separately show breakevens, open/censored and missing-data counts",
+    "net_expectancy_R": "Mean completed episode net P&L / episode initial planned gross cash risk; adds and aggregate risk shown separately; show INR and funded returns too",
+    "coverage": "Taken eligible event episodes / all eligible event episodes, with trigger, fill, risk and market-skip funnels separately reported",
+    "funded_performance": "Marked portfolio equity including idle cash, costs, entitlements and unresolved positions under frozen capital/settlement policy; never sum independently funded episode returns"
+  },
+  "applies_to": "FULL"
+}

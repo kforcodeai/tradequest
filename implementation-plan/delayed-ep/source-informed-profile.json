@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "as_of": "2026-11-15",
+  "profile_id": "DEP-POST-REACTION-IN-DRAFT-1",
+  "status": "PARTIALLY_SPECIFIED_RESEARCH_DRAFT",
+  "execution_enabled": false,
+  "account_policy": null,
+  "can_compile_as_executable_policy": false,
+  "source_ids": [
+    "USER-HINDI-DEP-01",
+    "SB01",
+    "SB02",
+    "SB03",
+    "SB04",
+    "TM01",
+    "TM02",
+    "TM03",
+    "TM04",
+    "TM05",
+    "TM06",
+    "TM07",
+    "TM08"
+  ],
+  "interpretation": "Delayed entry is an umbrella timing concept; initial reaction need not be quiet",
+  "research_priority": "V04_LONG_POST_REACTION_BASE_CONTINUATION",
+  "separate_extensions": [
+    "V05_PULLBACK",
+    "V06_RESET",
+    "BEARISH_DELAYED_REACTION"
+  ],
+  "legacy_comparator": "DEP-DR-BASE-1",
+  "scope_proposal": {
+    "long_cash_delivery_research": true,
+    "bearish_watchlist_and_alerts": true,
+    "overnight_cash_short_execution": false,
+    "derivatives_execution": false,
+    "one_initial_venue_proposal": "NSE_MAINBOARD_ORDINARY_CASH"
+  },
+  "selection": {
+    "distinct_discovery_methods": [
+      "REACTION_FIRST",
+      "FUNDAMENTALS_FIRST"
+    ],
+    "official_event_authentication_required": true,
+    "fundamental_analysis_required_by_reaction_first_speaker": false,
+    "first_experiment_discovery_method": null,
+    "initial_quiet_response_required": false,
+    "neglect_rubric": null,
+    "initial_response_rule": null,
+    "financial_field_semantics_and_thresholds": null,
+    "ownership_filter": null
+  },
+  "source_parameters": {
+    "hindi_swing_stop_discussion_fraction": [
+      "0.04",
+      "0.06"
+    ],
+    "hindi_RVOL_description": "roughly_3x_50_session_average_with_2x_alternative",
+    "hindi_move_filter": "approximately_6_or_6.5_field_and_operator_need_screen",
+    "hindi_MA_position_required_for_entry": false,
+    "illustrative_durations_are_not_hard_expiry": true,
+    "hindi_gap_fill_may_remain_on_watch": true,
+    "these_source_parameters_are_not_adopted_account_rules": true,
+    "tradetm_delayed_can_begin_next_session": true,
+    "earliest_timing_is_not_sufficient_entry_condition": true
+  },
+  "engineering_feature_proposals": {
+    "RVOL": "current_completed_session_share_volume/mean(prior_50_completed_regular_session_share_volumes)",
+    "revenue_growth": "comparable_same_quarter_prior_year_positive_base_ratio_minus_one",
+    "two_quarter_revenue_growth": "explicit_mean_of_latest_two_comparable_quarterly_YoY_rates",
+    "negative_or_zero_EPS_base": "raw_values_and_sign_transition_not_ordinary_growth_percentage",
+    "same_day_headroom": "effective_upper_bound/proposed_entry_minus_one",
+    "ownership_availability": "max(actual_filing_receipt,validation_completion)",
+    "all_proposals_require_versioned_review_before_use": true
+  },
+  "entry": {
+    "base_structure_grammar": null,
+    "pullback_structure_grammar": null,
+    "confirmation_clock_and_conditions": null,
+    "trigger_buffer": null,
+    "maximum_fill_rule": null,
+    "signal_expiry_and_event_review_age": null,
+    "stop_structure_and_buffer": null,
+    "risk_capacity_cost_and_route_policy": null
+  },
+  "management": {
+    "complete_package": null,
+    "legacy_SMA10_30_session_package_silently_inherited": false,
+    "gap_fill_overrides_working_stop": false,
+    "stops_may_be_loosened_after_entry": false,
+    "watchlist_removal_deletes_position": false
+  },
+  "required_open_decisions": [
+    "DP03",
+    "DP04",
+    "DP05",
+    "DP06",
+    "DP07",
+    "DP08",
+    "DP09",
+    "DP10",
+    "DP11",
+    "DP12"
+  ],
+  "unresolved_reasons": [
+    "SOURCE_VARIANT_AND_DISCOVERY_METHOD_NOT_FROZEN",
+    "NEGLECT_AND_STRONG_RESPONSE_GRAMMAR_INCOMPLETE",
+    "STRUCTURE_ENTRY_STOP_AND_EXPIRY_NOT_FROZEN",
+    "COMPLETE_HOLDING_AND_EXIT_PACKAGE_NOT_FROZEN",
+    "DATA_RIGHTS_HISTORY_AND_AVAILABILITY_NOT_QUALIFIED",
+    "ACCOUNT_COST_CAPACITY_AND_BROKER_ROUTE_UNSET",
+    "NO_STRATEGY_BACKTEST_OR_FORWARD_EXECUTION_EVIDENCE"
+  ],
+  "additional_source_scopes": {
+    "TM01": "DAY0_EXECUTION_AND_SHARED_CONTROLS_ONLY",
+    "TM02": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+    "TM03": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+    "TM04": "MULTI_SESSION_REPLAY_AND_ENTRY_HYPOTHESES_ONLY_NOT_COMPLETE_DAILY_RULESET",
+    "TM05": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+    "TM06": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+    "TM07": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+    "TM08": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS"
+  },
+  "excluded_automatic_inheritance_from_TM01": [
+    "MINUTE_ENTRY_RULES_FOR_DAILY_BASES",
+    "FIXED_PERCENT_STOP_SUBSTITUTION",
+    "FAST_COST_STOP_FOR_LONGER_HOLD",
+    "PYRAMID_PERMISSION_FROM_PAPER_PROFIT",
+    "ANECDOTAL_RETURN_OR_SIZE_DEFAULTS"
+  ],
+  "excluded_automatic_inheritance_from_TM02": [
+    "UNDISCLOSED_PERSISTENCE_FORMULA_OR_UNITS",
+    "GENERIC_MOMENTUM_AS_VERIFIED_EARNINGS_EP",
+    "REVIEW_BUCKET_AS_PYRAMID_ACTION",
+    "CHART_APPEAL_OVERRIDES_CAPACITY"
+  ],
+  "excluded_automatic_inheritance_from_TM03": [
+    "CAPITAL_UTILIZATION_OR_RETURN_QUOTA",
+    "MTF_LEVERAGE_OR_CONCENTRATION_PERMISSION",
+    "GUARANTEED_RETURN_OR_ONE_R_LOSS_BOUND",
+    "RESET_ORIGINAL_R_AFTER_STOP_CHANGE",
+    "HINDSIGHT_OPTIMAL_STOP",
+    "SOURCE_TARIFF_OR_TAX_RATES",
+    "RETROSPECTIVE_EXIT_PACKAGE_SWITCH"
+  ],
+  "excluded_automatic_inheritance_from_TM04": [
+    "DAY_TWO_MINUTE_CLOCK_FOR_DAILY_BASE",
+    "LARGE_RED_BAR_OR_TIGHTNESS_AS_AUTOMATIC_BUY",
+    "UNVERIFIED_INSTITUTIONAL_OR_INSIDER_IDENTITY",
+    "MARKETABLE_LIMIT_AS_CONDITIONAL_BREAKOUT",
+    "INDEFINITE_WAIT_OR_UNLIMITED_RETRY",
+    "STOP_WIDENING_OR_EVENT_BUDGET_RESET",
+    "SELECTED_WINNER_AS_EXPECTANCY_PROOF",
+    "PILOT_WITHOUT_STOP_RISK_OR_CAPACITY_CHECK"
+  ],
+  "excluded_automatic_inheritance_from_TM05": [
+    "RETURN_GOAL_RISK_ALLOCATION_OR_MTF_MANDATE",
+    "OPEN_RISK_COUNT_AS_TOTAL_EXPOSURE_LIMIT",
+    "COST_STOP_AS_ZERO_TAIL_RISK",
+    "AMBIGUOUS_LIQUIDITY_UNITS_OR_SCANNER_FORMULAS",
+    "FIXED_PAUSE_DURATION_OR_SOURCE_R_TARGET",
+    "R_WORD_AS_HOURS_WITHOUT_UNIT_RESOLUTION",
+    "DEFERRED_PROTECTION_FOR_NEW_FILLS",
+    "MARKET_PROTECTION_FOR_UNQUALIFIED_ORDER_TYPE",
+    "UNVERIFIED_CURRENT_WATCHLIST_CAP",
+    "ASYNCHRONOUS_MFE_AS_PORTFOLIO_PEAK",
+    "PERSONAL_COACHING_AS_PROFIT_GUARANTEE"
+  ],
+  "excluded_automatic_inheritance_from_TM06": [
+    "EMA5_EMA21_OR_DECISIVE_EXIT_DEFAULT_WITHOUT_GRAMMAR",
+    "UNBOUNDED_DISCRETION_OR_STOP_LOOSENING",
+    "OPENING_EXIT_DELAY_SUPPRESSES_PROTECTION",
+    "EXIT_REENTRY_ERASES_EVENT_LOSS",
+    "SOURCE_HYPOTHETICAL_R_DISTRIBUTION_AS_PROOF",
+    "SIZE_ALONE_FORCES_FREQUENCY_OR_DYNAMIC_RISK",
+    "RETROSPECTIVE_BEST_EXIT_PACKAGE"
+  ],
+  "excluded_automatic_inheritance_from_TM07": [
+    "DAY_TWO_TIMING_AS_SUFFICIENT_SIGNAL",
+    "RETAIL_RELUCTANCE_AS_INSTITUTIONAL_BUYING_PROOF",
+    "PERSISTENT_HIGH_TRIGGER_WITH_SILENT_STOP_SIZE_DRIFT",
+    "UNQUALIFIED_RESTING_ORDER_OR_UNATTENDED_ROUTE",
+    "FIXED_TIGHT_STOP_OR_MOVING_AVERAGE_BUY_DEFAULT",
+    "DAILY_MA_AS_FIVE_MINUTE_MA",
+    "FUTURE_CONFIRMED_BAR_AS_EARLIER_ENTRY_FEATURE",
+    "ALL_ANCHORS_AS_ADDITIONAL_FUNDED_POSITIONS",
+    "MA50_OR_SELECTED_WINNER_AS_HOLDING_MANDATE"
+  ],
+  "excluded_automatic_inheritance_from_TM08": [
+    "OPENING_MINUTE_GRAMMAR_FOR_DELAYED_DAILY_BASELINE",
+    "PERSONAL_1_5_PERCENT_STOP_AS_STRUCTURAL_OR_ACCOUNT_DEFAULT",
+    "ALL_10_PERCENT_BANDS_AS_IDENTICAL_OR_EXCHANGE_TRADE_BAN",
+    "OBSERVED_STRENGTH_OVERRIDES_MAX_FILL_STOP_OR_CAPACITY",
+    "PAPER_PROFIT_OR_AVERAGE_PRICE_PERMITS_PYRAMID",
+    "R_THRESHOLD_AUTOMATICALLY_VALIDATES_NEW_STRUCTURE",
+    "UNIVERSAL_0945_CUTOFF_OR_GUARANTEED_SECOND_ENTRY",
+    "SELECTED_PANEL_OR_SELF_CRITIQUE_AS_PERFORMANCE_PROOF",
+    "UPLOAD_OR_VIDEO_CLOCK_AS_ACTUAL_MARKET_SESSION",
+    "UNVERIFIED_OI_OR_INSTITUTIONAL_CAUSALITY"
+  ]
+}

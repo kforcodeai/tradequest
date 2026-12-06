@@ -1,0 +1,427 @@
+{
+  "as_of": "2026-11-15",
+  "videos": [
+    {
+      "source_id": "TM01",
+      "video_id": "oE3m5JR-9T0",
+      "title": "How to Trade Earnings | The Complete Earnings Trading Masterclass",
+      "channel": "TradeTM",
+      "url": "https://www.youtube.com/watch?v=oE3m5JR-9T0",
+      "published_on": "2026-07-31",
+      "retrieved_on": "2026-11-09",
+      "directory": "oE3m5JR-9T0",
+      "english_captions_sha256": "ded2c8912c432955880c6a05efabe0dc60f98f3fde790d5e869b45f1d47cb903",
+      "hindi_captions_sha256": "e6ceefcc303179718899afc5fb7c5954c4cb6fbd6d75be73a3dcebf8351ba620",
+      "english_segment_count": 1116,
+      "hindi_segment_count": 1116,
+      "duration_seconds": 5200,
+      "notes": "../../11-tradetm-earnings-masterclass.md",
+      "visual_review": "CAPTION_REVIEW_ONLY_NO_CHART_OR_AUDIO_CERTIFICATION",
+      "scope": "DAY0_SIMULATED_EXECUTION_SHARED_CONTROLS_NOT_COMPLETE_DELAYED_DAILY_RULESET",
+      "same_channel_as_existing_MC_DD": true,
+      "independent_performance_evidence": false,
+      "caption_timing": {
+        "en": {
+          "raw_last_cue_end_seconds": 5201.1990000000005,
+          "overhang_beyond_metadata_seconds": 1.1990000000005239,
+          "disposition": "RAW_TIMING_PRESERVED_DISCREPANCY_DISCLOSED"
+        },
+        "hi": {
+          "raw_last_cue_end_seconds": 5201.1990000000005,
+          "overhang_beyond_metadata_seconds": 1.1990000000005239,
+          "disposition": "RAW_TIMING_PRESERVED_DISCREPANCY_DISCLOSED"
+        }
+      },
+      "observation_file": "observations.json",
+      "observation_id_prefix": "TM-O",
+      "observation_count": 18,
+      "scenario_prefix": "MT",
+      "scenario_count": 8,
+      "profile_scope_guard": "DAY0_EXECUTION_AND_SHARED_CONTROLS_ONLY",
+      "metadata_sha256": "0820910a428feb8bb9c0f12b8161e138ce4f16d398d1169caefcb2e06e0b5e1d",
+      "caption_tracks": [
+        {
+          "language": "en",
+          "file": "captions.json",
+          "text_file": "transcript.md",
+          "generated": false,
+          "sha256": "ded2c8912c432955880c6a05efabe0dc60f98f3fde790d5e869b45f1d47cb903",
+          "segment_count": 1116,
+          "raw_last_cue_end_seconds": 5201.1990000000005,
+          "end_minus_metadata_seconds": 1.1990000000005239,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        },
+        {
+          "language": "hi",
+          "file": "captions.hi.json",
+          "text_file": "transcript.hi.md",
+          "generated": false,
+          "sha256": "e6ceefcc303179718899afc5fb7c5954c4cb6fbd6d75be73a3dcebf8351ba620",
+          "segment_count": 1116,
+          "raw_last_cue_end_seconds": 5201.1990000000005,
+          "end_minus_metadata_seconds": 1.1990000000005239,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        }
+      ]
+    },
+    {
+      "source_id": "TM02",
+      "video_id": "Zo6HxwsetgY",
+      "title": "Beyond the Scanner: How We Select Stocks to Trade",
+      "channel": "TradeTM",
+      "url": "https://www.youtube.com/watch?v=Zo6HxwsetgY",
+      "published_on": "2026-09-11",
+      "retrieved_on": "2026-11-09",
+      "directory": "Zo6HxwsetgY",
+      "duration_seconds": 5035,
+      "notes": "../../12-tradetm-stock-selection.md",
+      "visual_review": "CAPTION_REVIEW_ONLY_NO_CHART_OR_AUDIO_CERTIFICATION",
+      "scope": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "same_channel_as_existing_MC_DD": true,
+      "independent_performance_evidence": false,
+      "observation_file": "observations.json",
+      "observation_id_prefix": "TS-O",
+      "observation_count": 20,
+      "scenario_prefix": "SS",
+      "scenario_count": 10,
+      "profile_scope_guard": "SCANNER_SELECTION_AND_CONDITIONAL_WATCHLIST_ONLY_NOT_EP_AUTHENTICATION",
+      "metadata_sha256": "b349d7c0830309249304a91ccacc73747cdbeb197b3dcfe5267f189342f99725",
+      "caption_tracks": [
+        {
+          "language": "en",
+          "file": "captions.json",
+          "text_file": "transcript.md",
+          "generated": false,
+          "sha256": "a15cc7ce002b2479496ac56aa7346c1d4a45930ece9111bf389cbe9f9f02e74f",
+          "segment_count": 965,
+          "raw_last_cue_end_seconds": 5034.88,
+          "end_minus_metadata_seconds": -0.11999999999989086,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        },
+        {
+          "language": "hi",
+          "file": "captions.hi.json",
+          "text_file": "transcript.hi.md",
+          "generated": false,
+          "sha256": "a437846efeaa697e09abd755f159b1b1bfa59f691f97b9dc15af1057e78701de",
+          "segment_count": 965,
+          "raw_last_cue_end_seconds": 5034.88,
+          "end_minus_metadata_seconds": -0.11999999999989086,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        }
+      ]
+    },
+    {
+      "source_id": "TM03",
+      "video_id": "xOoG0ua6FBQ",
+      "title": "How Professional Traders Think About Risk, Returns & Position Sizing",
+      "channel": "TradeTM",
+      "url": "https://www.youtube.com/watch?v=xOoG0ua6FBQ",
+      "published_on": "2026-09-04",
+      "retrieved_on": "2026-11-09",
+      "directory": "xOoG0ua6FBQ",
+      "duration_seconds": 2129,
+      "notes": "../../13-tradetm-risk-returns-sizing.md",
+      "visual_review": "CAPTION_REVIEW_ONLY_NO_CHART_OR_AUDIO_CERTIFICATION",
+      "scope": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "same_channel_as_existing_MC_DD": true,
+      "independent_performance_evidence": false,
+      "observation_file": "observations.json",
+      "observation_id_prefix": "RK-O",
+      "observation_count": 16,
+      "scenario_prefix": "RR",
+      "scenario_count": 12,
+      "profile_scope_guard": "RISK_METRICS_AND_MANAGEMENT_RESEARCH_ONLY_NO_ACCOUNT_MANDATE",
+      "metadata_sha256": "be05df85ff49b0aea484bf51a6ea25f5a257149a752d596c49c424cb5b912a62",
+      "caption_tracks": [
+        {
+          "language": "en",
+          "file": "captions.json",
+          "text_file": "transcript.md",
+          "generated": true,
+          "sha256": "1c12206212822166b75d96bbe8a0a02f5cfb30e38ea7d9de1038a11bf3703696",
+          "segment_count": 792,
+          "raw_last_cue_end_seconds": 2130.48,
+          "end_minus_metadata_seconds": 1.4800000000000182,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        }
+      ],
+      "unavailable_languages": {
+        "hi": "NO_HINDI_CAPTION_TRACK_AVAILABLE; provider error retained in video.json"
+      }
+    },
+    {
+      "source_id": "TM04",
+      "video_id": "15U7i2wwQlI",
+      "title": "Bar by Bar Replay — What Pros See That Retail Traders Never Will",
+      "channel": "TradeTM",
+      "url": "https://www.youtube.com/watch?v=15U7i2wwQlI",
+      "published_on": "2026-06-19",
+      "retrieved_on": "2026-11-09",
+      "directory": "15U7i2wwQlI",
+      "duration_seconds": 4282,
+      "notes": "../../14-tradetm-bar-by-bar-replay.md",
+      "visual_review": "CAPTION_REVIEW_ONLY_NO_CHART_OR_AUDIO_CERTIFICATION",
+      "scope": "MULTI_SESSION_REPLAY_AND_ENTRY_HYPOTHESES_ONLY_NOT_COMPLETE_DAILY_RULESET",
+      "same_channel_as_existing_MC_DD": true,
+      "independent_performance_evidence": false,
+      "observation_file": "observations.json",
+      "observation_id_prefix": "BR-O",
+      "observation_count": 20,
+      "scenario_prefix": "BR",
+      "scenario_count": 12,
+      "profile_scope_guard": "MULTI_SESSION_REPLAY_AND_ENTRY_HYPOTHESES_ONLY_NOT_COMPLETE_DAILY_RULESET",
+      "metadata_sha256": "a042ee35bd65a7b802a339e92b798f09c3f1489149b1ed7beb468e5da4769ec8",
+      "caption_tracks": [
+        {
+          "language": "en",
+          "file": "captions.json",
+          "text_file": "transcript.md",
+          "generated": false,
+          "sha256": "4d79135bc589d9763cbe901cf4220d51fd34696edc18aa2854df42c04738640a",
+          "segment_count": 857,
+          "raw_last_cue_end_seconds": 4282.76,
+          "end_minus_metadata_seconds": 0.7600000000002183,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        },
+        {
+          "language": "hi",
+          "file": "captions.hi.json",
+          "text_file": "transcript.hi.md",
+          "generated": false,
+          "sha256": "863ad6139ad8584a10065c6660da4d97914ea62c3de707b4c0d9e8b846578933",
+          "segment_count": 857,
+          "raw_last_cue_end_seconds": 4282.76,
+          "end_minus_metadata_seconds": 0.7600000000002183,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        }
+      ]
+    },
+    {
+      "source_id": "TM05",
+      "video_id": "uAL_mrz95z4",
+      "title": "We Built A Personalized Trading System From Scratch | Full Uncut Session | TradeTM",
+      "channel": "TradeTM",
+      "url": "https://www.youtube.com/watch?v=uAL_mrz95z4",
+      "published_on": "2026-06-05",
+      "retrieved_on": "2026-11-09",
+      "directory": "uAL_mrz95z4",
+      "duration_seconds": 9029,
+      "notes": "../../15-tradetm-personalized-system.md",
+      "visual_review": "FULL_AVAILABLE_HINDI_CAPTION_TEXT_REVIEW_WITH_ROMAN_READING_AID_ORIGINAL_SPOTCHECKS_NO_AUDIO_CHART_CERTIFICATION",
+      "scope": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "same_channel_as_existing_MC_DD": true,
+      "independent_performance_evidence": false,
+      "observation_file": "observations.json",
+      "observation_id_prefix": "PS-O",
+      "observation_count": 36,
+      "scenario_prefix": "PS",
+      "scenario_count": 18,
+      "profile_scope_guard": "PERSONALIZATION_AND_WORKFLOW_RESEARCH_ONLY_NO_ACCOUNT_OR_AUTOMATION_MANDATE",
+      "metadata_sha256": "02dae4a86d3ae9aac015b04c235060d448f5426333f80bae5ca110cb0b9730c3",
+      "primary_caption_language": "hi",
+      "primary_caption_file": "captions.json",
+      "caption_tracks": [
+        {
+          "language": "hi",
+          "file": "captions.json",
+          "text_file": "transcript.md",
+          "generated": false,
+          "sha256": "e655a53563f60909dc2912bce2f0b10376b83304e5327995cea5a54935e2ff12",
+          "segment_count": 1882,
+          "raw_last_cue_end_seconds": 9030.880000000001,
+          "end_minus_metadata_seconds": 1.8800000000010186,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        }
+      ],
+      "unavailable_languages": {
+        "en": "NO_ORIGINAL_ENGLISH_TRACK_LISTED; YouTube translation request failed with IpBlocked, retained in translation-attempt.json; no English transcript retrieved"
+      },
+      "retrieval_attempts": [
+        {
+          "file": "translation-attempt.json",
+          "sha256": "002263b4e594e49f055d451bc8720fad99f9d98626577e1b5a8d3b5f8aa1677a",
+          "requested_language": "en",
+          "source_language": "hi",
+          "status": "FAILED"
+        }
+      ]
+    },
+    {
+      "source_id": "TM06",
+      "video_id": "DvJdxlD6VOo",
+      "title": "When to Sell: Rules vs Discretion in Trading",
+      "channel": "TradeTM",
+      "url": "https://www.youtube.com/watch?v=DvJdxlD6VOo",
+      "published_on": "2026-09-25",
+      "retrieved_on": "2026-11-09",
+      "directory": "DvJdxlD6VOo",
+      "duration_seconds": 1363,
+      "notes": "../../16-tradetm-exit-rules-and-discretion.md",
+      "visual_review": "CAPTION_TEXT_REVIEW_WITH_ORIGINAL_HINDI_CHECKS_NO_AUDIO_CHART_OR_FILL_CERTIFICATION",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "same_channel_as_existing_MC_DD": true,
+      "independent_performance_evidence": false,
+      "observation_file": "observations.json",
+      "observation_id_prefix": "EX-O",
+      "observation_count": 18,
+      "scenario_prefix": "EX",
+      "scenario_count": 10,
+      "profile_scope_guard": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "metadata_sha256": "3210c74f5d70b6cca7fcdfb584d82b074c539386d5d87b065ef521e9b0033fbb",
+      "primary_caption_language": "hi",
+      "primary_caption_file": "captions.json",
+      "caption_tracks": [
+        {
+          "language": "hi",
+          "file": "captions.json",
+          "text_file": "transcript.md",
+          "generated": true,
+          "sha256": "7fdb333389aa76bd09c3cc030f3b48f795ebfd46e6f8d4de11f8a6c3d7e73289",
+          "segment_count": 572,
+          "raw_last_cue_end_seconds": 1364.72,
+          "end_minus_metadata_seconds": 1.7200000000000273,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        }
+      ],
+      "unavailable_languages": {
+        "en": "ENGLISH_NOT_RETRIEVED: collector selected Hindi after configured en/en-US/en-IN preferences; no translated English requested"
+      }
+    },
+    {
+      "source_id": "TM07",
+      "video_id": "dasgSFjHIFI",
+      "title": "Bar-by-Bar Analysis: How to Identify Entries That Can Turn Into Big Winners",
+      "channel": "TradeTM",
+      "url": "https://www.youtube.com/watch?v=dasgSFjHIFI",
+      "published_on": "2026-11-05",
+      "retrieved_on": "2026-11-09",
+      "directory": "dasgSFjHIFI",
+      "duration_seconds": 5583,
+      "notes": "../../17-tradetm-anchors-and-entry-timing.md",
+      "visual_review": "CAPTION_TEXT_REVIEW_WITH_ORIGINAL_HINDI_CHECKS_NO_AUDIO_CHART_OR_FILL_CERTIFICATION",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "same_channel_as_existing_MC_DD": true,
+      "independent_performance_evidence": false,
+      "observation_file": "observations.json",
+      "observation_id_prefix": "AN-O",
+      "observation_count": 28,
+      "scenario_prefix": "AN",
+      "scenario_count": 14,
+      "profile_scope_guard": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "metadata_sha256": "7acff04f5ecc0015e09d2e5868005f35669551cc52dac9f372de455f81b40584",
+      "primary_caption_language": "en",
+      "primary_caption_file": "captions.json",
+      "caption_tracks": [
+        {
+          "language": "en",
+          "file": "captions.json",
+          "text_file": "transcript.md",
+          "generated": false,
+          "sha256": "96dc26f985097946784ba695d79912a4b078ee52c5e56433dfd9111acee34227",
+          "segment_count": 1150,
+          "raw_last_cue_end_seconds": 5584.799999999999,
+          "end_minus_metadata_seconds": 1.7999999999992724,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        },
+        {
+          "language": "hi",
+          "file": "captions.hi.json",
+          "text_file": "transcript.hi.md",
+          "generated": false,
+          "sha256": "b2e81fdee828f6d6bf0411fb600ac4878a14b401fece75be992c56f7185fbddc",
+          "segment_count": 1150,
+          "raw_last_cue_end_seconds": 5584.799999999999,
+          "end_minus_metadata_seconds": 1.7999999999992724,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        }
+      ]
+    },
+    {
+      "source_id": "TM08",
+      "video_id": "1Li8jtUP6VI",
+      "title": "The 30-Minute Trading Day: Executing Episodic Pivots Bar by Bar",
+      "channel": "TradeTM",
+      "url": "https://www.youtube.com/watch?v=1Li8jtUP6VI",
+      "published_on": "2026-11-13",
+      "retrieved_on": "2026-11-15",
+      "directory": "1Li8jtUP6VI",
+      "duration_seconds": 3290,
+      "notes": "../../19-tradetm-opening-ep-execution.md",
+      "visual_review": "FULL_AVAILABLE_ENGLISH_AND_CRITICAL_HINDI_CAPTION_REVIEW_NO_AUDIO_CHART_OR_FILL_CERTIFICATION",
+      "scope": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "same_channel_as_existing_MC_DD": true,
+      "independent_performance_evidence": false,
+      "observation_file": "observations.json",
+      "observation_id_prefix": "OE-O",
+      "observation_count": 24,
+      "scenario_prefix": "OE",
+      "scenario_count": 12,
+      "profile_scope_guard": "OPENING_DAY0_EP_EXECUTION_AND_RESEARCH_HYPOTHESES_ONLY_NOT_DELAYED_DAILY_DEFAULTS",
+      "metadata_sha256": "97235ef394d139f41fd1e32bebe84ee23592a5b27bc4db4653477824e0790d11",
+      "primary_caption_language": "en",
+      "primary_caption_file": "captions.json",
+      "caption_tracks": [
+        {
+          "language": "en",
+          "file": "captions.json",
+          "text_file": "transcript.md",
+          "generated": false,
+          "sha256": "aeb537744ee909fca5fb428812e529d0b021abe726c964f20ef9107bf94e24cb",
+          "segment_count": 654,
+          "raw_last_cue_end_seconds": 3291.599,
+          "end_minus_metadata_seconds": 1.59900000000016,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        },
+        {
+          "language": "hi",
+          "file": "captions.hi.json",
+          "text_file": "transcript.hi.md",
+          "generated": false,
+          "sha256": "5042c8c4758db040f28c7da02cbbf8a39ad5961f796720f1be906fd105adba26",
+          "segment_count": 654,
+          "raw_last_cue_end_seconds": 3291.599,
+          "end_minus_metadata_seconds": 1.59900000000016,
+          "timing_disposition": "RAW_TIMING_PRESERVED_DIFFERENCE_DISCLOSED"
+        }
+      ],
+      "observations_sha256": "d58b0f18de5abfb4bf29b8c2853f23682e2aec5890d8f5edeb1837b572eeac5e",
+      "research_hypothesis_count": 6,
+      "auxiliary_evidence": [
+        {
+          "file": "initial-collector-record.json",
+          "sha256": "fc1675c3a930c4d643bd5f3de790de7586f68a3cba76b94953c10970e445da57",
+          "purpose": "Original collector record before public-watch-page enrichment; not a raw oEmbed response"
+        },
+        {
+          "file": "metadata-fetch.json",
+          "sha256": "59aa9d88b87e00a8c6a0b9a5438adf29fe56be286e39f3700bc0a95aed8a7e72",
+          "purpose": "Public-watch-page metadata extraction receipt; raw HTML not retained"
+        }
+      ],
+      "external_primary_references": [
+        {
+          "url": "https://www.nseindia.com/static/products-services/equity-market-price-bands",
+          "reviewed_on": "2026-11-15",
+          "purpose": "Distinguish generic fixed bands from an operating range; not a historical per-instrument qualification"
+        },
+        {
+          "url": "https://www.nseindia.com/static/regulations/daily-price-bands-reports",
+          "reviewed_on": "2026-11-15",
+          "purpose": "Previous-close reference and dynamic-range distinction; actual replay-date restrictions unresolved"
+        }
+      ]
+    }
+  ],
+  "schema_version": "2",
+  "requested_video_ids": [
+    "oE3m5JR-9T0",
+    "Zo6HxwsetgY",
+    "xOoG0ua6FBQ",
+    "15U7i2wwQlI",
+    "uAL_mrz95z4",
+    "DvJdxlD6VOo",
+    "dasgSFjHIFI",
+    "1Li8jtUP6VI"
+  ]
+}

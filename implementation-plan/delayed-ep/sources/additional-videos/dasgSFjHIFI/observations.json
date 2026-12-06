@@ -1,0 +1,1119 @@
+{
+  "as_of": "2026-11-09",
+  "source_id": "TM07",
+  "observations": [
+    {
+      "id": "AN-O01",
+      "source_id": "TM07",
+      "topic": "HISTORICAL_CASE_AND_FAILED_EVENT_RESPONSE",
+      "evidence_start_seconds": 118,
+      "evidence_end_seconds": 248,
+      "first_caption_index": 22,
+      "last_caption_index": 49,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o01",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q02",
+        "DEP-Q03",
+        "DEP-Q04",
+        "DEP-Q06",
+        "DEP-Q08",
+        "DEP-Q12",
+        "DEP-Q49",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP02",
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN01",
+        "AN02",
+        "AN03"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O02",
+      "source_id": "TM07",
+      "topic": "THESIS_ANTITHESIS_COUNTERMOVE",
+      "evidence_start_seconds": 264,
+      "evidence_end_seconds": 375,
+      "first_caption_index": 52,
+      "last_caption_index": 76,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o02",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q31",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O03",
+      "source_id": "TM07",
+      "topic": "CONDITIONAL_HIGH_REFERENCE",
+      "evidence_start_seconds": 375,
+      "evidence_end_seconds": 528,
+      "first_caption_index": 76,
+      "last_caption_index": 108,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o03",
+      "affected_questions": [
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q22",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q40",
+        "DEP-Q42",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP08",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "AN04",
+        "AN05",
+        "AN08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O04",
+      "source_id": "TM07",
+      "topic": "ANTICIPATION_CONFIRMATION_TRADEOFF",
+      "evidence_start_seconds": 528,
+      "evidence_end_seconds": 680,
+      "first_caption_index": 108,
+      "last_caption_index": 140,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o04",
+      "affected_questions": [
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q45",
+        "DEP-Q48",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "AN03",
+        "AN04",
+        "AN11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O05",
+      "source_id": "TM07",
+      "topic": "WEAK_CONSOLIDATION_AND_INTRADAY_EVIDENCE",
+      "evidence_start_seconds": 680,
+      "evidence_end_seconds": 852,
+      "first_caption_index": 140,
+      "last_caption_index": 177,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o05",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q21",
+        "DEP-Q25",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP04",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN03",
+        "AN05",
+        "AN09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O06",
+      "source_id": "TM07",
+      "topic": "GAP_NOT_COMPLETE_REVERSAL",
+      "evidence_start_seconds": 852,
+      "evidence_end_seconds": 1125,
+      "first_caption_index": 177,
+      "last_caption_index": 227,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o06",
+      "affected_questions": [
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q20",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q29",
+        "DEP-Q42"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "AN04",
+        "AN05",
+        "AN06",
+        "AN08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O07",
+      "source_id": "TM07",
+      "topic": "ANCHOR_AS_RESPONSE_REFERENCE",
+      "evidence_start_seconds": 1125,
+      "evidence_end_seconds": 1260,
+      "first_caption_index": 227,
+      "last_caption_index": 254,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o07",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q38",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O08",
+      "source_id": "TM07",
+      "topic": "SUPPLEMENTARY_IREDA_WINNER",
+      "evidence_start_seconds": 1260,
+      "evidence_end_seconds": 1440,
+      "first_caption_index": 254,
+      "last_caption_index": 283,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o08",
+      "affected_questions": [
+        "DEP-Q06",
+        "DEP-Q17",
+        "DEP-Q29",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q36",
+        "DEP-Q47",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP03",
+        "DP04",
+        "DP06",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN12",
+        "AN14"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O09",
+      "source_id": "TM07",
+      "topic": "ANCHOR_QUANTIFICATION_AND_WATCH_SELECTION",
+      "evidence_start_seconds": 1440,
+      "evidence_end_seconds": 1627,
+      "first_caption_index": 283,
+      "last_caption_index": 318,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o09",
+      "affected_questions": [
+        "DEP-Q05",
+        "DEP-Q08",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q38",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP05",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN05",
+        "AN12"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O10",
+      "source_id": "TM07",
+      "topic": "DELAYED_EP_CAN_BEGIN_NEXT_SESSION",
+      "evidence_start_seconds": 1627,
+      "evidence_end_seconds": 1705,
+      "first_caption_index": 318,
+      "last_caption_index": 334,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o10",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q02",
+        "DEP-Q03",
+        "DEP-Q05",
+        "DEP-Q06",
+        "DEP-Q08",
+        "DEP-Q11",
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q36",
+        "DEP-Q58",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP01",
+        "DP02",
+        "DP03",
+        "DP04"
+      ],
+      "acceptance_ids": [
+        "AN01",
+        "AN02",
+        "AN05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O11",
+      "source_id": "TM07",
+      "topic": "STRUCTURAL_DISTANCE_AND_TWO_LAYER_FEASIBILITY",
+      "evidence_start_seconds": 1705,
+      "evidence_end_seconds": 1946,
+      "first_caption_index": 334,
+      "last_caption_index": 384,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o11",
+      "affected_questions": [
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q22",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q29"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN04",
+        "AN05",
+        "AN11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O12",
+      "source_id": "TM07",
+      "topic": "VOLUME_AND_CONFIRMED_CHARACTER",
+      "evidence_start_seconds": 1946,
+      "evidence_end_seconds": 2098,
+      "first_caption_index": 384,
+      "last_caption_index": 414,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o12",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q21",
+        "DEP-Q49",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O13",
+      "source_id": "TM07",
+      "topic": "NEXT_OPEN_SCENARIOS",
+      "evidence_start_seconds": 2098,
+      "evidence_end_seconds": 2245,
+      "first_caption_index": 414,
+      "last_caption_index": 445,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o13",
+      "affected_questions": [
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q20",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q30",
+        "DEP-Q42"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "AN04",
+        "AN05",
+        "AN08",
+        "AN11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O14",
+      "source_id": "TM07",
+      "topic": "INACTIVITY_AFTER_EXPECTED_URGENCY",
+      "evidence_start_seconds": 2245,
+      "evidence_end_seconds": 2385,
+      "first_caption_index": 445,
+      "last_caption_index": 474,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o14",
+      "affected_questions": [
+        "DEP-Q03",
+        "DEP-Q12",
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q20",
+        "DEP-Q21",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q34",
+        "DEP-Q42"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07"
+      ],
+      "acceptance_ids": [
+        "AN05",
+        "AN10",
+        "AN13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O15",
+      "source_id": "TM07",
+      "topic": "CONTEXTUAL_ORB_NOT_GENERIC_TRIGGER",
+      "evidence_start_seconds": 2385,
+      "evidence_end_seconds": 2550,
+      "first_caption_index": 474,
+      "last_caption_index": 511,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o15",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q19",
+        "DEP-Q21",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP03",
+        "DP04",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN03",
+        "AN05",
+        "AN09",
+        "AN11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O16",
+      "source_id": "TM07",
+      "topic": "MARKET_RELATIVE_RESILIENCE_AND_NARRATIVE",
+      "evidence_start_seconds": 2550,
+      "evidence_end_seconds": 2878,
+      "first_caption_index": 511,
+      "last_caption_index": 578,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o16",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q09",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q21",
+        "DEP-Q23",
+        "DEP-Q49",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP03",
+        "DP04",
+        "DP05",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN05",
+        "AN14"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O17",
+      "source_id": "TM07",
+      "topic": "WHOLESALE_RETAIL_LABELS_AND_RETRY",
+      "evidence_start_seconds": 2878,
+      "evidence_end_seconds": 3118,
+      "first_caption_index": 578,
+      "last_caption_index": 628,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o17",
+      "affected_questions": [
+        "DEP-Q13",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q20",
+        "DEP-Q25",
+        "DEP-Q29",
+        "DEP-Q34",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN10",
+        "AN11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O18",
+      "source_id": "TM07",
+      "topic": "ORIGIN_ANCHOR_AND_PULLBACK_DEGREES",
+      "evidence_start_seconds": 3118,
+      "evidence_end_seconds": 3228,
+      "first_caption_index": 629,
+      "last_caption_index": 650,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o18",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q15",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q25",
+        "DEP-Q38",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN05",
+        "AN11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O19",
+      "source_id": "TM07",
+      "topic": "ENTRY_FAILURE_VERSUS_SURVIVING_THESIS",
+      "evidence_start_seconds": 3228,
+      "evidence_end_seconds": 3420,
+      "first_caption_index": 650,
+      "last_caption_index": 693,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o19",
+      "affected_questions": [
+        "DEP-Q12",
+        "DEP-Q16",
+        "DEP-Q20",
+        "DEP-Q25",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q34",
+        "DEP-Q42",
+        "DEP-Q49",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN04",
+        "AN05",
+        "AN10",
+        "AN13"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O20",
+      "source_id": "TM07",
+      "topic": "RESTING_ENTRY_THROUGH_BREAKDOWN",
+      "evidence_start_seconds": 3420,
+      "evidence_end_seconds": 3668,
+      "first_caption_index": 693,
+      "last_caption_index": 747,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o20",
+      "affected_questions": [
+        "DEP-Q10",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q20",
+        "DEP-Q22",
+        "DEP-Q24",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q38",
+        "DEP-Q40",
+        "DEP-Q41",
+        "DEP-Q42",
+        "DEP-Q43",
+        "DEP-Q44",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP08",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "AN04",
+        "AN06",
+        "AN07",
+        "AN08",
+        "AN11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O21",
+      "source_id": "TM07",
+      "topic": "TIGHT_STOP_AND_SAME_PRICE_DIFFERENT_PATH",
+      "evidence_start_seconds": 3668,
+      "evidence_end_seconds": 3940,
+      "first_caption_index": 747,
+      "last_caption_index": 803,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o21",
+      "affected_questions": [
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q27",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN03",
+        "AN04",
+        "AN05",
+        "AN11"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O22",
+      "source_id": "TM07",
+      "topic": "EARLIER_ENTRY_HINDSIGHT",
+      "evidence_start_seconds": 3940,
+      "evidence_end_seconds": 4094,
+      "first_caption_index": 803,
+      "last_caption_index": 835,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o22",
+      "affected_questions": [
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q23",
+        "DEP-Q29",
+        "DEP-Q36",
+        "DEP-Q45",
+        "DEP-Q47",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "AN03",
+        "AN04",
+        "AN11",
+        "AN14"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O23",
+      "source_id": "TM07",
+      "topic": "UNATTENDED_ORDER_MONITORING_PACKAGE",
+      "evidence_start_seconds": 4094,
+      "evidence_end_seconds": 4276,
+      "first_caption_index": 835,
+      "last_caption_index": 873,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o23",
+      "affected_questions": [
+        "DEP-Q17",
+        "DEP-Q20",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q28",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q36",
+        "DEP-Q43",
+        "DEP-Q44",
+        "DEP-Q45",
+        "DEP-Q48"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP08",
+        "DP09",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "AN04",
+        "AN08",
+        "AN10",
+        "AN11",
+        "AN12",
+        "AN14"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O24",
+      "source_id": "TM07",
+      "topic": "DAILY_MA_ON_INTRADAY_CLOCK",
+      "evidence_start_seconds": 4276,
+      "evidence_end_seconds": 4378,
+      "first_caption_index": 874,
+      "last_caption_index": 897,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o24",
+      "affected_questions": [
+        "DEP-Q04",
+        "DEP-Q10",
+        "DEP-Q11",
+        "DEP-Q14",
+        "DEP-Q16",
+        "DEP-Q37",
+        "DEP-Q38",
+        "DEP-Q39",
+        "DEP-Q40",
+        "DEP-Q46",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP02",
+        "DP04",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN05",
+        "AN09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O25",
+      "source_id": "TM07",
+      "topic": "EXTENDED_VELOCITY_AND_WICK_CONTEXT",
+      "evidence_start_seconds": 4378,
+      "evidence_end_seconds": 4804,
+      "first_caption_index": 897,
+      "last_caption_index": 990,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o25",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q09",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q19",
+        "DEP-Q21",
+        "DEP-Q25",
+        "DEP-Q26",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q36"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN04",
+        "AN05",
+        "AN11",
+        "AN13",
+        "AN14"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O26",
+      "source_id": "TM07",
+      "topic": "MULTIPLE_POSSIBLE_ENTRIES_NOT_PERFECTION",
+      "evidence_start_seconds": 4804,
+      "evidence_end_seconds": 5155,
+      "first_caption_index": 991,
+      "last_caption_index": 1066,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o26",
+      "affected_questions": [
+        "DEP-Q16",
+        "DEP-Q17",
+        "DEP-Q18",
+        "DEP-Q20",
+        "DEP-Q23",
+        "DEP-Q24",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q36",
+        "DEP-Q41",
+        "DEP-Q45",
+        "DEP-Q47",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "AN03",
+        "AN04",
+        "AN10",
+        "AN12",
+        "AN14"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O27",
+      "source_id": "TM07",
+      "topic": "MAGNITUDE_HOLD_VERSUS_MICRO_ENTRY",
+      "evidence_start_seconds": 5155,
+      "evidence_end_seconds": 5320,
+      "first_caption_index": 1067,
+      "last_caption_index": 1096,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o27",
+      "affected_questions": [
+        "DEP-Q25",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q32",
+        "DEP-Q33",
+        "DEP-Q36",
+        "DEP-Q38",
+        "DEP-Q43",
+        "DEP-Q48",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP08",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "AN03",
+        "AN04",
+        "AN13",
+        "AN14"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "AN-O28",
+      "source_id": "TM07",
+      "topic": "ROUND_NUMBERS_MA_TOUCHES_AND_REPLAY_LIMITS",
+      "evidence_start_seconds": 5320,
+      "evidence_end_seconds": 5583,
+      "first_caption_index": 1096,
+      "last_caption_index": 1149,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "POINT_IN_TIME_ANCHOR_AND_EARLY_DELAYED_ENTRY_RESEARCH_ONLY",
+      "notes": "../../../17-tradetm-anchors-and-entry-timing.md#an-o28",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q13",
+        "DEP-Q14",
+        "DEP-Q21",
+        "DEP-Q30",
+        "DEP-Q34",
+        "DEP-Q36",
+        "DEP-Q37",
+        "DEP-Q45",
+        "DEP-Q46",
+        "DEP-Q47",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q55",
+        "DEP-Q56",
+        "DEP-Q57",
+        "DEP-Q58",
+        "DEP-Q59",
+        "DEP-Q60"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP07",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "AN02",
+        "AN03",
+        "AN05",
+        "AN09",
+        "AN12",
+        "AN13",
+        "AN14"
+      ],
+      "chart_prices_and_fills_verified": false
+    }
+  ]
+}

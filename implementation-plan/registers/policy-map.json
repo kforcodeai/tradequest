@@ -1,0 +1,426 @@
+{
+  "as_of": "2026-11-08",
+  "executable_configuration": false,
+  "parameters": [
+    {
+      "parameter_id": "entry_variant",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "playbook_id_and_version",
+      "questions": [
+        "Q033",
+        "Q769",
+        "Q770"
+      ],
+      "decision_id": "D11",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Signed research manifest with source claims, required inputs and all branches; no source conflict unresolved inside one variant."
+    },
+    {
+      "parameter_id": "holding_objective_and_management",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "playbook_id_and_version",
+      "questions": [
+        "Q545",
+        "Q769",
+        "Q983"
+      ],
+      "decision_id": "D12",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Complete state transitions including flat/no-follow-through scenarios and residual quantity rules."
+    },
+    {
+      "parameter_id": "risk_base_definition",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "reconciled_NAV_policy",
+      "questions": [
+        "Q417",
+        "Q447"
+      ],
+      "decision_id": "D25",
+      "owner_role": "AO",
+      "status": "UNSET",
+      "closure_evidence": "All relevant register fields complete with units, effective dates, scenario references and risk-base reconciliation."
+    },
+    {
+      "parameter_id": "attempt_risk_fraction",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "fraction_of_risk_base",
+      "questions": [
+        "Q418",
+        "Q419"
+      ],
+      "decision_id": "D25",
+      "owner_role": "AO",
+      "status": "UNSET",
+      "closure_evidence": "All relevant register fields complete with units, effective dates, scenario references and risk-base reconciliation."
+    },
+    {
+      "parameter_id": "event_loss_budget",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "INR_or_explicit_risk_base_fraction",
+      "questions": [
+        "Q430",
+        "Q666"
+      ],
+      "decision_id": "D25",
+      "owner_role": "AO",
+      "status": "UNSET",
+      "closure_evidence": "All relevant register fields complete with units, effective dates, scenario references and risk-base reconciliation."
+    },
+    {
+      "parameter_id": "event_attempt_and_add_limits",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "counts_and_parent_event_rules",
+      "questions": [
+        "Q430",
+        "Q666"
+      ],
+      "decision_id": "D30",
+      "owner_role": "AO + QR + BE",
+      "status": "UNSET",
+      "closure_evidence": "Cross-venue issuer totals, settlement/sell authorization and event rollover reconciliation."
+    },
+    {
+      "parameter_id": "issuer_notional_cap",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "fraction_of_marked_NAV",
+      "questions": [
+        "Q423",
+        "Q447"
+      ],
+      "decision_id": "D25",
+      "owner_role": "AO",
+      "status": "UNSET",
+      "closure_evidence": "All relevant register fields complete with units, effective dates, scenario references and risk-base reconciliation."
+    },
+    {
+      "parameter_id": "portfolio_planned_loss_cap",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "fraction_of_risk_base_with_costs",
+      "questions": [
+        "Q433",
+        "Q441"
+      ],
+      "decision_id": "D25",
+      "owner_role": "AO",
+      "status": "UNSET",
+      "closure_evidence": "All relevant register fields complete with units, effective dates, scenario references and risk-base reconciliation."
+    },
+    {
+      "parameter_id": "portfolio_stress_loss_cap",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "fraction_of_current_NAV_with_scenario_definition",
+      "questions": [
+        "Q431",
+        "Q441"
+      ],
+      "decision_id": "D26",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Empirical cost/capacity curves, no-buyer scenarios, minimum executable quantity and sensitivity report."
+    },
+    {
+      "parameter_id": "sector_and_theme_caps",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "exposure_and_joint_stress_policy",
+      "questions": [
+        "Q433",
+        "Q441"
+      ],
+      "decision_id": "D25",
+      "owner_role": "AO",
+      "status": "UNSET",
+      "closure_evidence": "All relevant register fields complete with units, effective dates, scenario references and risk-base reconciliation."
+    },
+    {
+      "parameter_id": "drawdown_and_session_loss_actions",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "measured_thresholds_and_actions",
+      "questions": [
+        "Q673",
+        "Q675"
+      ],
+      "decision_id": "D25",
+      "owner_role": "AO",
+      "status": "UNSET",
+      "closure_evidence": "All relevant register fields complete with units, effective dates, scenario references and risk-base reconciliation."
+    },
+    {
+      "parameter_id": "cash_and_charge_reserves",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "INR_and_cash_availability_policy",
+      "questions": [
+        "Q417",
+        "Q424",
+        "Q459"
+      ],
+      "decision_id": "D27",
+      "owner_role": "AO + BE",
+      "status": "UNSET",
+      "closure_evidence": "Actual tariff schedule, fee rounding examples and ledger/contract-note reconciliation."
+    },
+    {
+      "parameter_id": "universe_eligibility_policy",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "security_segment_surveillance_and_account_rules",
+      "questions": [
+        "Q225",
+        "Q968",
+        "Q970",
+        "Q971"
+      ],
+      "decision_id": "D02",
+      "owner_role": "AO + QR",
+      "status": "UNSET",
+      "closure_evidence": "Named universe and exclusions; test dual listings, SME/illiquid segments and special auctions separately."
+    },
+    {
+      "parameter_id": "event_authenticity_and_materiality",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "evidence_and_review_rules",
+      "questions": [
+        "Q065",
+        "Q915",
+        "Q919"
+      ],
+      "decision_id": "D04",
+      "owner_role": "DE",
+      "status": "UNSET",
+      "closure_evidence": "Sample ingestion plus official reconciliation, revision coverage, delivery semantics and agreement."
+    },
+    {
+      "parameter_id": "market_context_permission",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "versioned_regime_rules_and_unknown_action",
+      "questions": [
+        "Q161",
+        "Q181",
+        "Q199"
+      ],
+      "decision_id": "D14",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Versioned formula/universe/windows and downgrade actions for new versus existing risk."
+    },
+    {
+      "parameter_id": "gap_discovery_threshold",
+      "requirement": "variant_dependent",
+      "current_value": null,
+      "unit": "fraction_with_reference_price_and_session",
+      "questions": [
+        "Q197",
+        "Q924",
+        "Q1001"
+      ],
+      "decision_id": "D11",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Signed research manifest with source claims, required inputs and all branches; no source conflict unresolved inside one variant."
+    },
+    {
+      "parameter_id": "earnings_feature_thresholds",
+      "requirement": "variant_dependent",
+      "current_value": null,
+      "unit": "growth_surprise_sign_and_seasonality_rules",
+      "questions": [
+        "Q091",
+        "Q929",
+        "Q934"
+      ],
+      "decision_id": "D32",
+      "owner_role": "DE + QR",
+      "status": "UNSET",
+      "closure_evidence": "Stratified gold set, held-out field/error report, unit/period/sector cases and calibrated review thresholds."
+    },
+    {
+      "parameter_id": "volume_and_RVOL_policy",
+      "requirement": "variant_dependent",
+      "current_value": null,
+      "unit": "shares_turnover_baseline_and_observation_clock",
+      "questions": [
+        "Q280",
+        "Q885"
+      ],
+      "decision_id": "D26",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Empirical cost/capacity curves, no-buyer scenarios, minimum executable quantity and sensitivity report."
+    },
+    {
+      "parameter_id": "breadth_and_VIX_policy",
+      "requirement": "variant_dependent",
+      "current_value": null,
+      "unit": "formula_universe_lookback_and_as_of",
+      "questions": [
+        "Q181",
+        "Q199"
+      ],
+      "decision_id": "D14",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Versioned formula/universe/windows and downgrade actions for new versus existing risk."
+    },
+    {
+      "parameter_id": "trigger_and_invalidation",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "price_bar_session_and_stop_rules",
+      "questions": [
+        "Q305",
+        "Q385",
+        "Q961"
+      ],
+      "decision_id": "D18",
+      "owner_role": "QR + BE",
+      "status": "UNSET",
+      "closure_evidence": "Positive, boundary and reject fixtures for every permitted opening path."
+    },
+    {
+      "parameter_id": "entry_slippage_and_max_fill",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "INR_per_share_or_explicit_price_fraction",
+      "questions": [
+        "Q419",
+        "Q422"
+      ],
+      "decision_id": "D19",
+      "owner_role": "AO + BE + QR",
+      "status": "UNSET",
+      "closure_evidence": "Tick-valid geometry, supported session/order type and stale-signal/cancel-race tests."
+    },
+    {
+      "parameter_id": "exit_allowance_and_gap_stress",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "INR_per_share_and_multi_session_scenarios",
+      "questions": [
+        "Q406",
+        "Q415",
+        "Q431"
+      ],
+      "decision_id": "D26",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Empirical cost/capacity curves, no-buyer scenarios, minimum executable quantity and sensitivity report."
+    },
+    {
+      "parameter_id": "cost_model_version",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "effective_dated_quantity_dependent_INR_cost_function",
+      "questions": [
+        "Q419",
+        "Q459"
+      ],
+      "decision_id": "D27",
+      "owner_role": "AO + BE",
+      "status": "UNSET",
+      "closure_evidence": "Actual tariff schedule, fee rounding examples and ledger/contract-note reconciliation."
+    },
+    {
+      "parameter_id": "liquidity_and_exit_capacity",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "quantity_spread_participation_impact_and_time_horizon",
+      "questions": [
+        "Q261",
+        "Q424"
+      ],
+      "decision_id": "D26",
+      "owner_role": "QR + AO",
+      "status": "UNSET",
+      "closure_evidence": "Empirical cost/capacity curves, no-buyer scenarios, minimum executable quantity and sensitivity report."
+    },
+    {
+      "parameter_id": "quote_and_feature_freshness",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "milliseconds_by_feed_feature_and_session",
+      "questions": [
+        "Q657",
+        "Q665"
+      ],
+      "decision_id": "D09",
+      "owner_role": "DE + BE + QR",
+      "status": "UNSET",
+      "closure_evidence": "Latency distribution on burst sessions; outage tests and no trade with stale required inputs."
+    },
+    {
+      "parameter_id": "order_expiry_and_unknown_state_actions",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "session_aware_timeouts_and_reconciliation_procedure",
+      "questions": [
+        "Q411",
+        "Q662",
+        "Q665"
+      ],
+      "decision_id": "D19",
+      "owner_role": "AO + BE + QR",
+      "status": "UNSET",
+      "closure_evidence": "Tick-valid geometry, supported session/order type and stale-signal/cancel-race tests."
+    },
+    {
+      "parameter_id": "protective_order_capability",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "broker_product_session_and_validity_matrix",
+      "questions": [
+        "Q402",
+        "Q408",
+        "Q452"
+      ],
+      "decision_id": "D28",
+      "owner_role": "BE + OP",
+      "status": "UNSET",
+      "closure_evidence": "Controlled order lifecycle evidence; rejected/triggered-unfilled/expired stop and oversell prevention tests."
+    },
+    {
+      "parameter_id": "incident_and_new_risk_kill_policy",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "trigger_action_owner_and_recovery_evidence",
+      "questions": [
+        "Q412",
+        "Q667"
+      ],
+      "decision_id": "D29",
+      "owner_role": "BE + OP + AO",
+      "status": "UNSET",
+      "closure_evidence": "Fault-injection and operator drill; no duplicate send or double exit; recovery ownership proved."
+    },
+    {
+      "parameter_id": "readiness_evidence_and_review",
+      "requirement": "required",
+      "current_value": null,
+      "unit": "data_replay_forward_execution_and_mandate_criteria",
+      "questions": [
+        "Q614",
+        "Q617",
+        "Q780"
+      ],
+      "decision_id": "D35",
+      "owner_role": "AO + QR + BE",
+      "status": "UNSET",
+      "closure_evidence": "Reproducible evaluation, uncertainty/tail analysis, forward reconciliation and verified broker controls."
+    }
+  ]
+}

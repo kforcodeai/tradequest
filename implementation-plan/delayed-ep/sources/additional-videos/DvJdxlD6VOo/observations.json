@@ -1,0 +1,654 @@
+{
+  "as_of": "2026-11-09",
+  "source_id": "TM06",
+  "observations": [
+    {
+      "id": "EX-O01",
+      "source_id": "TM06",
+      "topic": "FIXED_EXIT_PACKAGES_AND_HYPOTHETICAL_R",
+      "evidence_start_seconds": 101,
+      "evidence_end_seconds": 198,
+      "first_caption_index": 35,
+      "last_caption_index": 79,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o01",
+      "affected_questions": [
+        "DEP-Q14",
+        "DEP-Q25",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q33",
+        "DEP-Q36",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX01",
+        "EX07",
+        "EX08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O02",
+      "source_id": "TM06",
+      "topic": "PER_TRADE_DISCRETION_QUESTION",
+      "evidence_start_seconds": 198,
+      "evidence_end_seconds": 225,
+      "first_caption_index": 78,
+      "last_caption_index": 92,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o02",
+      "affected_questions": [
+        "DEP-Q30",
+        "DEP-Q33",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX02",
+        "EX07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O03",
+      "source_id": "TM06",
+      "topic": "REGIME_CHANGE_AND_SAMPLE_AVERAGE",
+      "evidence_start_seconds": 225,
+      "evidence_end_seconds": 310,
+      "first_caption_index": 91,
+      "last_caption_index": 128,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o03",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX02",
+        "EX04",
+        "EX07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O04",
+      "source_id": "TM06",
+      "topic": "CATALYST_MANAGEMENT_COHORTS",
+      "evidence_start_seconds": 310,
+      "evidence_end_seconds": 359,
+      "first_caption_index": 127,
+      "last_caption_index": 148,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o04",
+      "affected_questions": [
+        "DEP-Q01",
+        "DEP-Q02",
+        "DEP-Q06",
+        "DEP-Q07",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q36",
+        "DEP-Q49"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX01",
+        "EX07",
+        "EX09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O05",
+      "source_id": "TM06",
+      "topic": "TAIL_CONCENTRATION_AND_QUARTERLY_RESULTS",
+      "evidence_start_seconds": 359,
+      "evidence_end_seconds": 406,
+      "first_caption_index": 147,
+      "last_caption_index": 167,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o05",
+      "affected_questions": [
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q59"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O06",
+      "source_id": "TM06",
+      "topic": "CONSISTENCY_SAMPLE_AND_SELLING_REGRET",
+      "evidence_start_seconds": 406,
+      "evidence_end_seconds": 473,
+      "first_caption_index": 166,
+      "last_caption_index": 193,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o06",
+      "affected_questions": [
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q45",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP07",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "EX02",
+        "EX07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O07",
+      "source_id": "TM06",
+      "topic": "FAST_EP_EXAMPLES_AND_PARTIALS",
+      "evidence_start_seconds": 473,
+      "evidence_end_seconds": 515,
+      "first_caption_index": 192,
+      "last_caption_index": 212,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o07",
+      "affected_questions": [
+        "DEP-Q25",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q33",
+        "DEP-Q36",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX01",
+        "EX02",
+        "EX08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O08",
+      "source_id": "TM06",
+      "topic": "EARLY_EXIT_VERSUS_HOLD_COST",
+      "evidence_start_seconds": 515,
+      "evidence_end_seconds": 551,
+      "first_caption_index": 211,
+      "last_caption_index": 226,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o08",
+      "affected_questions": [
+        "DEP-Q20",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q48",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP10",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX02",
+        "EX07",
+        "EX08"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O09",
+      "source_id": "TM06",
+      "topic": "STOCK_LEVEL_VERSUS_MARKET_LEVEL_ADJUSTMENT",
+      "evidence_start_seconds": 551,
+      "evidence_end_seconds": 630,
+      "first_caption_index": 225,
+      "last_caption_index": 261,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o09",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q32",
+        "DEP-Q33",
+        "DEP-Q38",
+        "DEP-Q42",
+        "DEP-Q46"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP07",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "EX02",
+        "EX03",
+        "EX10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O10",
+      "source_id": "TM06",
+      "topic": "OBJECTIVE_BEFORE_CONTINUOUS_RECONSIDERATION",
+      "evidence_start_seconds": 630,
+      "evidence_end_seconds": 647,
+      "first_caption_index": 260,
+      "last_caption_index": 268,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o10",
+      "affected_questions": [
+        "DEP-Q24",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q38",
+        "DEP-Q42",
+        "DEP-Q45",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "EX03",
+        "EX10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O11",
+      "source_id": "TM06",
+      "topic": "STRATEGY_SITUATION_AND_SPIKY_ACTION",
+      "evidence_start_seconds": 647,
+      "evidence_end_seconds": 788,
+      "first_caption_index": 268,
+      "last_caption_index": 325,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o11",
+      "affected_questions": [
+        "DEP-Q02",
+        "DEP-Q09",
+        "DEP-Q14",
+        "DEP-Q25",
+        "DEP-Q30",
+        "DEP-Q32",
+        "DEP-Q36",
+        "DEP-Q43"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP07",
+        "DP08",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX01",
+        "EX03",
+        "EX09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O12",
+      "source_id": "TM06",
+      "topic": "STYLE_ACCOUNT_SIZE_AND_SEPARATE_PLANS",
+      "evidence_start_seconds": 788,
+      "evidence_end_seconds": 904,
+      "first_caption_index": 324,
+      "last_caption_index": 385,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o12",
+      "affected_questions": [
+        "DEP-Q09",
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q41",
+        "DEP-Q45",
+        "DEP-Q48",
+        "DEP-Q58"
+      ],
+      "decision_ids": [
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "EX09"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O13",
+      "source_id": "TM06",
+      "topic": "DECISIVE_EXIT_GRAMMAR",
+      "evidence_start_seconds": 904,
+      "evidence_end_seconds": 972,
+      "first_caption_index": 384,
+      "last_caption_index": 411,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o13",
+      "affected_questions": [
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q27",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q33",
+        "DEP-Q43",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP07",
+        "DP08",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "EX01",
+        "EX04",
+        "EX05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O14",
+      "source_id": "TM06",
+      "topic": "EXIT_THEN_FRESH_REENTRY",
+      "evidence_start_seconds": 972,
+      "evidence_end_seconds": 1035,
+      "first_caption_index": 410,
+      "last_caption_index": 438,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o14",
+      "affected_questions": [
+        "DEP-Q18",
+        "DEP-Q20",
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q33",
+        "DEP-Q34",
+        "DEP-Q35",
+        "DEP-Q38",
+        "DEP-Q40",
+        "DEP-Q41",
+        "DEP-Q43",
+        "DEP-Q44"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07",
+        "DP08",
+        "DP09"
+      ],
+      "acceptance_ids": [
+        "EX05",
+        "EX06",
+        "EX10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O15",
+      "source_id": "TM06",
+      "topic": "REVERSAL_TIME_REGIME_HYPOTHESIS",
+      "evidence_start_seconds": 1035,
+      "evidence_end_seconds": 1087,
+      "first_caption_index": 437,
+      "last_caption_index": 461,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o15",
+      "affected_questions": [
+        "DEP-Q07",
+        "DEP-Q14",
+        "DEP-Q19",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q49",
+        "DEP-Q50",
+        "DEP-Q54"
+      ],
+      "decision_ids": [
+        "DP03",
+        "DP04",
+        "DP07",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX02",
+        "EX04",
+        "EX07"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O16",
+      "source_id": "TM06",
+      "topic": "DEFERRED_EXIT_AND_RECOGNIZED_DOWNSIDE",
+      "evidence_start_seconds": 1087,
+      "evidence_end_seconds": 1161,
+      "first_caption_index": 460,
+      "last_caption_index": 490,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o16",
+      "affected_questions": [
+        "DEP-Q19",
+        "DEP-Q22",
+        "DEP-Q25",
+        "DEP-Q27",
+        "DEP-Q30",
+        "DEP-Q31",
+        "DEP-Q33",
+        "DEP-Q43",
+        "DEP-Q44",
+        "DEP-Q50",
+        "DEP-Q51",
+        "DEP-Q52"
+      ],
+      "decision_ids": [
+        "DP04",
+        "DP06",
+        "DP07",
+        "DP08",
+        "DP09",
+        "DP11"
+      ],
+      "acceptance_ids": [
+        "EX03",
+        "EX04",
+        "EX05"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O17",
+      "source_id": "TM06",
+      "topic": "BASE_STYLE_AND_BOUNDED_ADAPTATION",
+      "evidence_start_seconds": 1161,
+      "evidence_end_seconds": 1278,
+      "first_caption_index": 489,
+      "last_caption_index": 537,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o17",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q37",
+        "DEP-Q38",
+        "DEP-Q39",
+        "DEP-Q42",
+        "DEP-Q45",
+        "DEP-Q46",
+        "DEP-Q56",
+        "DEP-Q57",
+        "DEP-Q58",
+        "DEP-Q60"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP08",
+        "DP09",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "EX03",
+        "EX09",
+        "EX10"
+      ],
+      "chart_prices_and_fills_verified": false
+    },
+    {
+      "id": "EX-O18",
+      "source_id": "TM06",
+      "topic": "INTUITION_DYNAMIC_SIZE_AND_EVIDENCE_LIMIT",
+      "evidence_start_seconds": 1278,
+      "evidence_end_seconds": 1363,
+      "first_caption_index": 536,
+      "last_caption_index": 571,
+      "caption_file": "captions.json",
+      "interpretation": "SOURCE_PARAPHRASE_WITH_SEPARATE_ENGINEERING_PROPOSAL",
+      "scope": "EXIT_PACKAGE_SELECTION_AND_BOUNDED_REVIEW_ONLY_NO_ACCOUNT_MANDATE",
+      "notes": "../../../16-tradetm-exit-rules-and-discretion.md#ex-o18",
+      "affected_questions": [
+        "DEP-Q28",
+        "DEP-Q29",
+        "DEP-Q30",
+        "DEP-Q36",
+        "DEP-Q45",
+        "DEP-Q46",
+        "DEP-Q47",
+        "DEP-Q48",
+        "DEP-Q49",
+        "DEP-Q53",
+        "DEP-Q54",
+        "DEP-Q55",
+        "DEP-Q56",
+        "DEP-Q57",
+        "DEP-Q58",
+        "DEP-Q59",
+        "DEP-Q60"
+      ],
+      "decision_ids": [
+        "DP06",
+        "DP07",
+        "DP11",
+        "DP12"
+      ],
+      "acceptance_ids": [
+        "EX02",
+        "EX07",
+        "EX09",
+        "EX10"
+      ],
+      "chart_prices_and_fills_verified": false
+    }
+  ]
+}

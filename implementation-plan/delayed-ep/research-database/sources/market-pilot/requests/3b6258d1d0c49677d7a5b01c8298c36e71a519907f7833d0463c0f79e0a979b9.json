@@ -1,0 +1,10 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/TCS.NS?period1=1745971200&period2=1746057600&interval=1m&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:19:23.003273+00:00",
+  "rights_status": "UNVERIFIED",
+  "status": 422,
+  "error": "HTTP Error 422: Unprocessable Entity",
+  "sha256": "3b520d11d479b2d93a9ba3c6129b37d6743ff4b082c7578e96635df62c0a38bc",
+  "bytes": 205,
+  "object_path": "objects/3b520d11d479b2d93a9ba3c6129b37d6743ff4b082c7578e96635df62c0a38bc"
+}

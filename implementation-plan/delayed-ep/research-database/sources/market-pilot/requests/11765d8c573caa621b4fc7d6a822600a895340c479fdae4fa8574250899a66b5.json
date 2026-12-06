@@ -1,0 +1,10 @@
+{
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/INFY.NS?period1=1722470400&period2=1722556800&interval=1m&events=div%2Csplits",
+  "captured_at": "2026-11-09T16:19:24.197526+00:00",
+  "rights_status": "UNVERIFIED",
+  "status": 422,
+  "error": "HTTP Error 422: Unprocessable Entity",
+  "sha256": "6961ec553caf02e6b3416252b49b6a141d63486975d4756e7299974ad62319fb",
+  "bytes": 205,
+  "object_path": "objects/6961ec553caf02e6b3416252b49b6a141d63486975d4756e7299974ad62319fb"
+}
