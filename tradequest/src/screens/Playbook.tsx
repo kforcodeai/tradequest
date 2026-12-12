@@ -4,6 +4,8 @@ import { VIDEOS, type VideoKey } from '../lib/refs'
 import { rupees } from '../lib/format'
 import { Refs } from '../components/ui'
 
+const OPENING_SOURCES: VideoKey[] = ['MC', 'DD', 'OE', 'MT', 'QR', 'AM']
+
 export function Playbook() {
   const gates = (Object.keys(LEAKS) as LeakId[]).filter((k) => LEAKS[k].gate)
   const leaks = (Object.keys(LEAKS) as LeakId[]).filter((k) => !LEAKS[k].gate)
@@ -14,7 +16,10 @@ export function Playbook() {
       <p className="muted mt8">
         These rules grade the opening earnings-gap scenarios. Each rule links to its source in the trading notes.
       </p>
-      <a className="btn ghost mt12" href="#/playbook">End-of-day swing rules</a>
+      <div className="row wrap mt12">
+        <a className="btn ghost" href="#/playbook">End-of-day swing rules</a>
+        <a className="btn ghost" href="#/lessons/intraday-vwap">VWAP reclaim lesson</a>
+      </div>
       <div className="card mt16">
         <div className="section-title">The numbers</div>
         <dl className="given">
@@ -78,7 +83,7 @@ export function Playbook() {
         <h3>Sources</h3>
         <p className="small muted">The rules are distilled from these sessions. The game’s coaches are fictional; no speaker appears as a character.</p>
         <div className="col gap6 mt8">
-          {(Object.keys(VIDEOS) as VideoKey[]).map((k) => (
+          {OPENING_SOURCES.map((k) => (
             <a key={k} href={`https://youtu.be/${VIDEOS[k].id}`} target="_blank" rel="noreferrer" className="ref" style={{ alignSelf: 'flex-start' }}>
               <span className="play">▶</span> {k} · {VIDEOS[k].title}
             </a>

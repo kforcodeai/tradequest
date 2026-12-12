@@ -51,6 +51,7 @@ export interface Save {
   seasons: SeasonSummary[]
   swing: SwingProgress | null
   swingPractice: SwingPracticeProgress
+  lessonScores: Record<string, number>
 }
 
 const KEY = 'tradequest.v1'
@@ -66,6 +67,7 @@ const fresh = (): Save => ({
   seasons: [],
   swing: null,
   swingPractice: {},
+  lessonScores: {},
 })
 
 function load(): Save {

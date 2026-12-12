@@ -51,6 +51,7 @@ interface Props {
   lines?: PriceLine[]
   markers?: Marker[]
   paths?: StepPath[]
+  overlay?: { prices: number[]; color: string }
   xLabel?: (i: number) => string
   xTickEvery?: number
   onPick?: (idx: number, price: number) => void
@@ -77,6 +78,7 @@ export function CandleChart({
   lines = [],
   markers = [],
   paths = [],
+  overlay,
   xLabel = (i) => String(i),
   xTickEvery = 15,
   onPick,
@@ -135,6 +137,7 @@ export function CandleChart({
   const x = (i: number) => M.l + (i - from + 0.5) * slotW
   const yInv = (py: number) => hi - ((py - M.t) / priceH) * (hi - lo)
   const volTop = M.t + priceH + 6
+  const overlayPoints = overlay?.prices.slice(from, from + visible.length).map((value, i) => `${x(from + i)},${y(value)}`).join(' ')
 
   const step = niceStep(hi - lo, 5)
   const ticks: number[] = []
@@ -237,6 +240,8 @@ export function CandleChart({
             </g>
           )
         })}
+
+        {overlay && <polyline points={overlayPoints} fill="none" stroke={overlay.color} strokeWidth={2} pointerEvents="none" />}
 
         {/* stop paths */}
         {paths.map((p, pi) => {

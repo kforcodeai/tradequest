@@ -37,9 +37,12 @@ export function Home() {
         <div className="card col gap16">
           <div>
             <h2>Practise the routine</h2>
-            <p className="muted mt8">Work through six short missions on screening, position size, orders, exits and running a small swing portfolio.</p>
+            <p className="muted mt8">Study EP entries, VWAP, market selection and risk, or apply the swing routine in six practice missions.</p>
           </div>
-          <div className="row"><button className="btn" onClick={() => navigate('/swing/practice')}>Swing practice →</button></div>
+          <div className="row wrap">
+            <button className="btn" onClick={() => navigate('/lessons')}>Trading lessons →</button>
+            <button className="btn ghost" onClick={() => navigate('/swing/practice')}>Swing practice</button>
+          </div>
         </div>
       </div>
 

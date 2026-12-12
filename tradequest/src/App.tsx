@@ -15,6 +15,7 @@ import { Playbook, SwingPlaybook } from './screens/Playbook'
 import { Settings } from './screens/Settings'
 import { Swing } from './screens/Swing'
 import { SwingPractice } from './screens/SwingPractice'
+import { Lessons } from './screens/Lessons'
 
 function Onboarding() {
   const { update } = useSave()
@@ -67,6 +68,8 @@ function Locked() {
 
 function Screen({ route }: { route: string }) {
   const { save } = useSave()
+  const lesson = route.match(/^\/lessons(?:\/([^/]+))?$/)
+  if (lesson) return <Lessons id={lesson[1]} />
   const m = route.match(/^\/level\/(L\d)$/)
   if (m) {
     const lv = LEVELS.find((l) => l.id === m[1])
@@ -113,6 +116,7 @@ export function App() {
   const { save } = useSave()
   const nav: [string, string][] = [
     ['/', 'Career'],
+    ['/lessons', 'Lessons'],
     ['/journal', 'Journal'],
     ['/playbook', 'Playbook'],
     ['/settings', 'Settings'],
@@ -125,11 +129,10 @@ export function App() {
           <span className="brand-name">TradeQuest</span>
         </a>
         <nav className="nav">
-          {nav.map(([p, l]) => (
-            <a key={p} href={`#${p}`} className={route === p || (p === '/' && /^\/(level|swing|free)(\/|$)/.test(route)) || (p === '/playbook' && route.startsWith('/playbook/')) ? 'active' : ''}>
-              {l}
-            </a>
-          ))}
+          {nav.map(([path, label]) => {
+            const active = route === path || route.startsWith(`${path}/`) || (path === '/' && /^\/(level|swing|free)(\/|$)/.test(route))
+            return <a key={path} href={`#${path}`} className={active ? 'active' : ''} aria-current={active ? 'page' : undefined}>{label}</a>
+          })}
         </nav>
       </header>
       <main className="container">

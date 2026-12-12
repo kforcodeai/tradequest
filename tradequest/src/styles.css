@@ -283,6 +283,11 @@ button { font-family: inherit; }
 .choice:disabled { cursor: default; }
 .progress { height: 6px; background: var(--surface-3); border-radius: 3px; overflow: hidden; }
 .progress > div { height: 100%; background: var(--accent); transition: width 0.2s; }
+.lesson-screen { padding: 0; }
+.lesson-back { align-self: flex-start; }
+.lesson-tile { min-height: 144px; }
+.lesson-chart { margin: 0; }
+.lesson-feedback { background: var(--surface-2); }
 .board-row td { vertical-align: middle; }
 .board-row.picked td { background: rgba(51, 140, 237, 0.09); }
 .board-row.flawed-reveal td { background: rgba(239, 83, 84, 0.06); }

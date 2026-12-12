@@ -1,7 +1,7 @@
 // Every coach line and playbook rule cites the video moment it comes from.
 // Rule IDs match the notes in the EP knowledge base (videos/<slug>/notes.md).
 
-export type VideoKey = 'MC' | 'DD' | 'OE' | 'MT' | 'QR' | 'AM'
+export type VideoKey = 'MC' | 'DD' | 'OE' | 'MT' | 'QR' | 'AM' | 'AP' | 'SR'
 
 export const VIDEOS: Record<VideoKey, { id: string; title: string }> = {
   MC: { id: 'okLjHxgiDqE', title: 'TradeTM · Episodic Pivots Masterclass' },
@@ -10,6 +10,8 @@ export const VIDEOS: Record<VideoKey, { id: string; title: string }> = {
   MT: { id: 'Uh0nThqk0Uo', title: 'TradeTM · 3 Kinds of Momentum Stocks' },
   QR: { id: 'MF_zZo1fxTs', title: 'TradeTM · Qualcomm 1999 Bar-by-Bar Replay' },
   AM: { id: 'GGB8oweq64A', title: 'TradeTM · Adapting to Changing Markets' },
+  AP: { id: 'CaZdeNq-n-4', title: 'Ankur Patel · How I Plan and Execute an Intraday Trade' },
+  SR: { id: 'DUurWT_UHJU', title: 'TradeTM · How to Find the Top 2% Stocks' },
 }
 
 export interface Ref {
@@ -31,6 +33,7 @@ export const REFS = {
   'MC P3-R3': R('MC', 'P3-R3', 3084, 'Avoid stocks in strong downtrends: too much overhead supply.'),
   'MC P3-R26': R('MC', 'P3-R26', 3942, 'Study the ~20 trading days before results. A quiet base with a mild change in behaviour is good.'),
   'MC P3-R32': R('MC', 'P3-R32', 4066, 'A steep move in the last ~4–7 days before results kills the gap.'),
+  'MC P3-R43': R('MC', 'P3-R43', 4434, 'A follow-through EP can form a fresh base after the original move.'),
   'MC P4-R18': R('MC', 'P4-R18', 5344, 'When a hyped stock everyone is rooting for keeps failing, be scared. Stop re-buying it.'),
   'MC P4-R29': R('MC', 'P4-R29', 5849, 'After a strong first bar, wait for a small pause near the highs (minutes 2–4) before entering. Don’t chase.'),
   'MC P4-R33': R('MC', 'P4-R33', 5971, 'Pre-compute size ("flat mathematics"). There is no time to calculate at 9:16.'),
@@ -101,6 +104,11 @@ export const REFS = {
   'QR R2': R('QR', 'R2', 610, 'Before the next bar, plan for gap-up, flat and gap-down opens.'),
   'QR WAIT': R('QR', 'Waiting', 2993, 'The stock nearly doubled while the group waited for a perfect entry.'),
   'AM R5': R('AM', 'R5', 684, 'Judge an expansion by persistence after the first push, and the room left when you enter.'),
+  'AP ORB': R('AP', 'Opening range', 512, 'Patel discusses the first-bar breakout as an alternative he usually passes on.'),
+  'AP VWAP': R('AP', 'VWAP pause', 555, 'Watch for a tight pause or pullback close to VWAP after the gap.'),
+  'AP RECLAIM': R('AP', 'VWAP reclaim', 895, 'After a reclaim, a fresh tight range can give a new trigger.'),
+  'AP STOP': R('AP', 'Initial stop', 1104, 'Patel describes an initial stop around 1–2% for his intraday trades.'),
+  'SR BREADTH': R('SR', 'Sector participation', 592, 'Inspect the constituent charts. One or two heavyweights can drive a sector index.'),
 } as const satisfies Record<string, Ref>
 
 export type RefId = keyof typeof REFS
