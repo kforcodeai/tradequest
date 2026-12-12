@@ -2,6 +2,8 @@
 
 [Read the complete study notes](notes.md) or jump to the [open questions](open-questions.md). Ankur Patel hosts and Nitin Ranjan presents his swing and positional trading process. The combined upload runs 3:05:47 and was published on 21 August 2025. [Watch the combined upload](https://youtu.be/_G508yzwhWg)
 
+The [X post study notes](tweet-study-notes.md) cover selection and execution, supply bars, re-entry, portfolio risk and exits. They include the [anti-FOMO manifesto](tweet-study-notes.md#anti-fomo-manifesto) and the [stop-out decision tree](tweet-study-notes.md#when-several-stops-hit-in-a-row).
+
 | Part | Time | Coverage |
 |---|---|---|
 | [1](notes/part1.md) | 0:00:00–0:32:55 | Trading horizon, bar charts, contraction and volume signatures |

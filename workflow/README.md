@@ -1,5 +1,7 @@
 # EP workflow
 
+For a daily routine drawn from the broader collection, use the [small-account trading workflow](small-account-trading-workflow.md) and its [cross-trader source comparison](cross-trader-study.md).
+
 Start with the [operating guide](operating-guide.md), then use the [session checklist](session-checklist.md) for replay and the [236-question walkthrough](ep-workflow.md) for source detail. The workflow remains a research specification; the [parameter register](../answers/policy-parameters.json) is incomplete and authorises no live execution.
 
 The [review](review.md) records the trading and engineering findings, corrections, source checks and remaining limits.

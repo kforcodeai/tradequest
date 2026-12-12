@@ -13,6 +13,8 @@ The public checkout contains the study notes, research documentation and code. R
 
 **[Workflow](workflow/README.md):** [ep-workflow.md](workflow/ep-workflow.md) walks the masterclass's EP process in 15 stages (season database → evening prep → 9:08 screen → entry, stop, management, carry → follow-through → review). It poses each stage's decision questions (`W<stage>.<n>`) and answers them with citations, plus a live stage card, conflicts and gaps.
 
+**[Small-account trading workflow](workflow/small-account-trading-workflow.md)** has a daily checklist for one swing setup and an opening VWAP alternative to test. The [cross-trader study](workflow/cross-trader-study.md) traces the decisions to the video and blog notes.
+
 The [agent-focused answer index](answers/README.md) links all topics, the [decision contract](answers/agent-contract.md), the [dated Indian-market reference](answers/india-market-reference.md) and the [parameter register](answers/policy-parameters.json). These distinguish source teachings and research defaults from rules ready for execution. The enrichment is saved locally; the legacy shared-doc link above is not a synchronised copy of these changes.
 
 ## Videos
@@ -24,6 +26,7 @@ The [agent-focused answer index](answers/README.md) links all topics, the [decis
 | `nitin-ranjan-swing-trading` | [Swing Trading Masterclass](https://youtu.be/_G508yzwhWg) — Nitin Ranjan with Ankur Patel on market timing, setups, sizing and trade management | 3:05:47 | 54 | [notes.md](videos/nitin-ranjan-swing-trading/notes.md) |
 | `manas-arora-trading-execution` | [Why Execution Beats Analysis in Trading](https://www.youtube.com/watch?v=ZxeaNvB6JNQ) — Ankur Patel interviews Manas Arora about continuation and reversal swing trades | 1:21:39 | 38 | [notes.md](videos/manas-arora-trading-execution/notes.md) |
 | `kiran-bhosale-techno-funda-trading` | [Kiran Bhosale’s Techno Funda Trading Masterclass](https://youtu.be/QXve5QBA5jY) — Ankur Patel interviews Kiran Bhosale about screening, forward P/E and trading earnings and sector catalysts | 2:48:03 | 71 | [notes.md](videos/kiran-bhosale-techno-funda-trading/notes.md) |
+| `ankur-patel-intraday-trade` | [How I Plan and Execute an Intraday Trade](https://youtu.be/CaZdeNq-n-4) — Ankur Patel on watchlist preparation, VWAP entries and intraday risk | 25:41 | — | [notes.md](videos/ankur-patel-intraday-trade/notes.md) |
 
 ### TradeTM study notes
 
@@ -33,6 +36,7 @@ The [agent-focused answer index](answers/README.md) links all topics, the [decis
 | [How to Adapt Your Trading Strategy to Changing Markets](videos/adapting-to-changing-markets/notes.md) | 19:10 | News and gap discovery, expansion days, and the Jupiter Wagons first-minute trade. |
 | [Qualcomm 1999 Bar-by-Bar Replay](videos/qualcomm-1999-replay/notes.md) | 1:21:11 | Plan for nine opening paths, enter extended momentum and decide how much of the trend to hold. |
 | [The 30-Minute Trading Day](videos/opening-ep-execution/notes.md) | 54:50 | Rank opening earnings gaps, choose an anchor, manage stops and assess second entries. |
+| [How to Find the Top 2% Stocks](videos/sector-rotation-top-down-scan/notes.md) | 1:02:38 | Rank sectors and themes, verify participation, and choose an entry that fits the holding period. |
 
 ## Layout per video — `videos/<slug>/`
 
